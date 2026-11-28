@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T16:46:21.000Z",
+  "updatedAt": "2026-11-28T17:08:59.000Z",
   "history": [
     {
       "id": 1795884381296,
       "simId": "sim_general_20261127_5_100",
       "fecha": "28/11/2026, 08:45",
       "titulo": "Simulacro General Residencia #5 (100 preguntas · Word)",
-      "pct": 55,
-      "ok": 55,
-      "bad": 45,
+      "pct": 57,
+      "ok": 57,
+      "bad": 43,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -255,8 +255,8 @@
           "total": 20
         },
         "6": {
-          "ok": 10,
-          "bad": 10,
+          "ok": 12,
+          "bad": 8,
           "un": 0,
           "total": 20
         }
@@ -1367,5 +1367,71 @@
     "q10829",
     "q14463"
   ],
-  "savedCount": 0
+  "savedCount": 0,
+  "questionEdits": {
+    "q15284": {
+      "text": "LOS ESTRÓGENOS TIENEN RECEPTORES EN EL",
+      "options": [
+        {
+          "id": 76421,
+          "text": "Hígado, riñón, suprarrenales",
+          "correct": false
+        },
+        {
+          "id": 76422,
+          "text": "Útero, vagina, mama",
+          "correct": false
+        },
+        {
+          "id": 76423,
+          "text": "(A y B son correctos)",
+          "correct": false
+        },
+        {
+          "id": 76424,
+          "text": "Todos.",
+          "correct": true
+        },
+        {
+          "id": 76425,
+          "text": "Testículo, epidídimo",
+          "correct": false
+        }
+      ],
+      "explanation": "Los estrógenos poseen receptores en útero, vagina, mama, hígado, riñón, suprarrenales y aparato reproductor masculino (testículo/epidídimo): Todos.",
+      "updatedAt": "2026-11-28T17:08:59.000Z"
+    },
+    "q16702": {
+      "text": "Sobre la pubertad y la adolescencia, es INCORRECTO que:",
+      "options": [
+        {
+          "id": 83511,
+          "text": "La mayoría de los cambios somáticos se relacionan con la producción de esteroides",
+          "correct": false
+        },
+        {
+          "id": 83512,
+          "text": "Luego de la menarquia los primeros ciclos sexuales son generalmente anovulatorios",
+          "correct": false
+        },
+        {
+          "id": 83513,
+          "text": "El despertar sexual se presenta usualmente entre los 9–10 años",
+          "correct": false
+        },
+        {
+          "id": 83514,
+          "text": "La mujer alcanza la madurez sexual más rápido que el varón",
+          "correct": false
+        },
+        {
+          "id": 83515,
+          "text": "La telarquia es lo último que se presenta en el desarrollo físico",
+          "correct": true
+        }
+      ],
+      "explanation": "La telarquia es habitualmente el PRIMER signo del desarrollo puberal femenino, no el último.",
+      "updatedAt": "2026-11-28T17:08:59.000Z"
+    }
+  }
 }
