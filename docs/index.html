@@ -72,6 +72,13 @@ main{max-width:1020px;margin:auto;padding:.6rem 1rem 6rem}
 .runner-nav button{flex:1;padding:.72rem .9rem;font-weight:700}
 .qnav{scroll-behavior:auto;-webkit-overflow-scrolling:touch}
 main{padding-bottom:6.8rem}
+.modal-bg{position:fixed;inset:0;background:#000b;z-index:90;display:flex;align-items:center;justify-content:center;padding:.8rem}
+.modal-box{background:var(--panel);border:1px solid #444;border-radius:1.15rem;width:min(680px,100%);max-height:90vh;overflow:auto;padding:1.1rem}
+.modal-box textarea{width:100%;min-height:4.8rem;resize:vertical;line-height:1.4}
+.edit-opt-row{display:flex;align-items:center;gap:.5rem;padding:.45rem .55rem;background:var(--panel2);border:1px solid #38383d;border-radius:.75rem;margin-bottom:.45rem}
+.edit-opt-row.is-correct{border-color:var(--teal);background:#1b3331}
+.edit-opt-row input[type=radio]{accent-color:var(--teal);width:1.1rem;height:1.1rem;flex-shrink:0}
+.edit-opt-row input[type=text]{flex:1;min-width:0;padding:.45rem .6rem}
 #toast{position:fixed;bottom:5.2rem;left:50%;transform:translateX(-50%);background:#3a3047;color:#fff;padding:.7rem 1.1rem;border-radius:.8rem;box-shadow:0 8px 24px #0008;z-index:100;display:none;max-width:90vw;font-size:.86rem}
 @media(max-width:740px){.grid{grid-template-columns:repeat(2,1fr)}.stat-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:460px){.grid{grid-template-columns:1fr}.stat-grid{grid-template-columns:1fr 1fr}.brand small{display:none}}
@@ -102,6 +109,7 @@ main{padding-bottom:6.8rem}
   <button data-tab="history" onclick="setTab('history')"><span>◷</span>Historial</button>
   <button data-tab="stats" onclick="setTab('stats')"><span>▥</span>Stats</button>
 </nav>
+<div id="qEditModal" class="modal-bg" style="display:none" onclick="if(event.target===this)closeQuestionEditor()"></div>
 <div id="toast"></div>
 <script>
 const REPO = 'drcarlosperseverance-beep/iResidencia-Gemini';
@@ -124,6 +132,7 @@ const state = {
   deletedHistoryIds:JSON.parse(localStorage.getItem('ires_del_hist')||'[]'),
   deletedSimIds:JSON.parse(localStorage.getItem('ires_del_sims')||'[]'),
   deletedMarkIds:JSON.parse(localStorage.getItem('ires_del_marks')||'[]'),
+  questionEdits:JSON.parse(localStorage.getItem('ires_q_edits')||'{}'),
   ghToken:localStorage.getItem('ires_gh_token')||'',
   pendingSync:localStorage.getItem('ires_pending')==='1',
   offlineReady:IS_APK || localStorage.getItem('ires_offline_ready')==='1',
@@ -134,6 +143,28 @@ const state = {
   reviewFilter:'all',
   activeQuiz:null, timer:null, catCache:{}, examsCache:null
 };
+
+function applyQuestionEdit(q){
+  if(!q) return q;
+  const ed = state.questionEdits && state.questionEdits[String(q.id)];
+  if(!ed) return q;
+  const origOpts = Array.isArray(q.options) ? q.options : [];
+  const newOpts = Array.isArray(ed.options) && ed.options.length
+    ? ed.options.map((eo, i) => ({
+        id: eo.id != null ? eo.id : (origOpts[i] ? origOpts[i].id : i + 1),
+        text: eo.text,
+        correct: !!eo.correct
+      }))
+    : origOpts;
+  return {
+    ...q,
+    text: ed.text != null ? ed.text : q.text,
+    options: newOpts,
+    explanation: ed.explanation !== undefined ? ed.explanation : q.explanation,
+    _edited: true
+  };
+}
+
 function saveLocal(markPending){
   localStorage.setItem('ires_saved',JSON.stringify(state.savedQuizzes));
   localStorage.setItem('ires_hist',JSON.stringify(state.history));
@@ -142,6 +173,7 @@ function saveLocal(markPending){
   localStorage.setItem('ires_del_hist',JSON.stringify(state.deletedHistoryIds));
   localStorage.setItem('ires_del_sims',JSON.stringify(state.deletedSimIds));
   localStorage.setItem('ires_del_marks',JSON.stringify(state.deletedMarkIds));
+  localStorage.setItem('ires_q_edits',JSON.stringify(state.questionEdits));
   localStorage.setItem('ires_meta',JSON.stringify(state.meta));
   localStorage.setItem('ires_gemini',JSON.stringify(state.gemini));
   if(markPending){ state.pendingSync=true; localStorage.setItem('ires_pending','1'); }
@@ -326,6 +358,17 @@ async function syncAll(showMsg){
         state.marks = mergedMarks;
       }
       if(remote.planDone) state.planDone = Object.assign({}, remote.planDone, state.planDone);
+      if(remote.questionEdits && typeof remote.questionEdits==='object'){
+        const mergedEdits = Object.assign({}, state.questionEdits||{});
+        Object.entries(remote.questionEdits).forEach(([qid, red])=>{
+          if(!red) return;
+          const loc = mergedEdits[qid];
+          if(!loc || (red.updatedAt && (!loc.updatedAt || red.updatedAt > loc.updatedAt))){
+            mergedEdits[qid] = red;
+          }
+        });
+        state.questionEdits = mergedEdits;
+      }
     }
     saveLocal(false);
     if(state.pendingSync && state.ghToken) await pushUserSyncToGitHub(true);
@@ -352,6 +395,7 @@ async function pushUserSyncToGitHub(silent, retry){
       history:state.history.slice(0,150),
       marks:state.marks,
       planDone:state.planDone,
+      questionEdits:state.questionEdits||{},
       deletedHistoryIds:state.deletedHistoryIds.slice(-300),
       deletedSimIds:state.deletedSimIds.slice(-100),
       deletedMarkIds:state.deletedMarkIds.slice(-500),
@@ -465,7 +509,7 @@ async function launchCustom(saveOnly){
       const pool=await loadCat(cid);
       res=res.concat(shuffle(pool).slice(0,counts[cidStr]).map(q=>({...q,categoryName:catName})));
     }
-    const qs=shuffle(res);
+    const qs=shuffle(res).map(q=>applyQuestionEdit(q));
     if(saveOnly){
       const qz={id:'qz_'+Date.now(),title:'Simulacro ('+qs.length+')',mode,questions:qs,index:0,answers:{},checked:{},elapsed:0,status:'ongoing'};
       upsertSavedQuiz(qz);
@@ -529,7 +573,8 @@ async function startExam(id,name){
 }
 
 function beginQuiz(title,mode,questions,customId){
-  const qz={id:customId||('qz_'+Date.now()),title,mode,questions,index:0,answers:{},checked:{},elapsed:0,status:'ongoing'};
+  const applied=(questions||[]).map(q=>applyQuestionEdit(q));
+  const qz={id:customId||('qz_'+Date.now()),title,mode,questions:applied,index:0,answers:{},checked:{},elapsed:0,status:'ongoing'};
   state.activeQuiz=qz;
   upsertSavedQuiz(qz);
   startQuizTimer();
@@ -540,6 +585,7 @@ function beginQuiz(title,mode,questions,customId){
 function resumeSavedQuiz(id){
   const found=state.savedQuizzes.find(x=>x.id===id);
   if(!found){toast('No se encontró el simulacro guardado.');return;}
+  found.questions=(found.questions||[]).map(q=>applyQuestionEdit(q));
   state.activeQuiz=found;
   startQuizTimer();
   document.getElementById('sectionName').textContent='→ En curso';
@@ -662,7 +708,7 @@ function renderRunner(root){
   ${filterHtml}
   <div class="qnav">${nav}</div>
   <div id="swipeArea">
-    <div class="question-box">${esc(q.text)}<div><span class="tag">${esc(q.categoryName||'Residencia')}</span><span class="tag">${esc(q.id)}</span>${q.origin?`<span class="tag">✦ ${esc(q.origin)}</span>`:''}</div></div>
+    <div class="question-box">${esc(q.text)}<div><span class="tag">${esc(q.categoryName||'Residencia')}</span><span class="tag">${esc(q.id)}</span>${q.origin?`<span class="tag">✦ ${esc(q.origin)}</span>`:''}${q._edited?`<span class="tag" style="background:#51b9b044;color:#d6faf7">✏️ Editada</span>`:''}</div></div>
     <div class="answers">${ans}</div>
     ${rev&&q.explanation?`<div class="explain"><strong>Explicación:</strong> ${esc(q.explanation)}</div>`:''}
   </div>
@@ -674,6 +720,7 @@ function renderRunner(root){
     <button class="${mk.fav?'teal':'ghost'} btn-sm" onclick="toggleMk('${esc(q.id)}','fav')">${mk.fav?'★ Favorito':'☆ Favorito'}</button>
     <button class="${mk.doubt?'danger':'ghost'} btn-sm" onclick="toggleMk('${esc(q.id)}','doubt')">${mk.doubt?'? Dudosa ✓':'? Dudosa'}</button>
     <button class="ghost btn-sm" onclick="editNote('${esc(q.id)}')">✎ ${mk.note?'Ver nota':'Nota'}</button>
+    <button class="ghost btn-sm" onclick="openQuestionEditor('${esc(q.id)}')">✏️ Editar</button>
   </div>`;
 
   // Mantener centrada la burbuja activa para que no salte al #1
@@ -739,11 +786,11 @@ async function openHistoryReview(histId){
       pool.forEach(q=>{ byId[String(q.id)]={...q,categoryName:catName}; });
     }
     (state.gemini.preguntasExtra||[]).forEach(q=>{ byId[String(q.id)]=q; });
-    const qs=item.questionIds.map(id=>byId[String(id)]).filter(Boolean);
+    const qs=item.questionIds.map(id=>byId[String(id)]).filter(Boolean).map(q=>applyQuestionEdit(q));
     if(!qs.length) throw new Error('Descargá el banco offline primero para revisar este simulacro.');
     clearInterval(state.timer);
     state.showSummary=false; state.reviewFilter='all';
-    state.activeQuiz={id:'rev_'+item.id,title:item.titulo,mode:'final',questions:qs,index:0,answers:item.answers||{},checked:{},elapsed:item.elapsed||0,status:'completed'};
+    state.activeQuiz={id:'rev_'+item.id,histId:item.id,title:item.titulo,mode:'final',questions:qs,index:0,answers:item.answers||{},checked:{},elapsed:item.elapsed||0,status:'completed'};
     document.getElementById('sectionName').textContent='→ Revisión';
     render();
   }catch(e){ toast(e.message); render(); }
@@ -775,6 +822,136 @@ function editNote(id){
     state.deletedMarkIds=state.deletedMarkIds.filter(x=>x!==qid);
   }
   saveLocal(true); pushUserSyncToGitHub(true); render();
+}
+
+function openQuestionEditor(qid){
+  const qz=state.activeQuiz;
+  if(!qz) return;
+  const q=qz.questions.find(x=>String(x.id)===String(qid));
+  if(!q) return;
+  const letters=['A','B','C','D','E','F'];
+  const isEdited=!!(state.questionEdits && state.questionEdits[String(q.id)]);
+  const optRows=(q.options||[]).map((o,i)=>`
+    <div class="edit-opt-row ${o.correct?'is-correct':''}" id="eqRow_${i}">
+      <input type="radio" name="eq_correct" value="${i}" ${o.correct?'checked':''} onchange="highlightCorrectEditRow(${i})" title="Marcar como respuesta correcta">
+      <strong style="min-width:1.2rem">${letters[i]||i+1})</strong>
+      <input type="text" id="eqOpt_${i}" data-oid="${o.id}" value="${esc(o.text)}">
+    </div>`).join('');
+  const modal=document.getElementById('qEditModal');
+  modal.innerHTML=`<div class="modal-box">
+    <div class="row" style="margin-bottom:.75rem">
+      <div><h3 style="margin:0">✏️ Editar pregunta</h3><span class="muted" style="font-size:.78rem">${esc(q.id)} · ${esc(q.categoryName||'Residencia')}</span></div>
+      <button class="ghost btn-sm" onclick="closeQuestionEditor()">✕</button>
+    </div>
+    <label class="muted" style="font-size:.8rem;display:block;margin-bottom:.25rem">Enunciado:</label>
+    <textarea id="eqText">${esc(q.text)}</textarea>
+    <label class="muted" style="font-size:.8rem;display:block;margin:.75rem 0 .35rem">Opciones <span style="color:var(--teal)">(marcá el círculo de la opción correcta)</span>:</label>
+    <div id="eqOptsWrap">${optRows}</div>
+    <label class="muted" style="font-size:.8rem;display:block;margin:.65rem 0 .25rem">Explicación / corrección (opcional):</label>
+    <textarea id="eqExp" style="min-height:3rem" placeholder="Ej: Según guía actualizada, la primera línea es Noradrenalina...">${esc(q.explanation||'')}</textarea>
+    <div class="row" style="margin-top:.85rem">
+      <div>${isEdited?`<button class="danger btn-sm" onclick="restoreQuestionEdit('${esc(q.id)}')">Restaurar original</button>`:''}</div>
+      <div class="row" style="gap:.45rem">
+        <button class="ghost btn-sm" onclick="closeQuestionEditor()">Cancelar</button>
+        <button class="primary btn-sm" onclick="saveQuestionEdit('${esc(q.id)}')">Guardar cambios ✓</button>
+      </div>
+    </div>
+  </div>`;
+  modal.style.display='flex';
+}
+function highlightCorrectEditRow(idx){
+  document.querySelectorAll('#eqOptsWrap .edit-opt-row').forEach((el,i)=>{
+    el.classList.toggle('is-correct', i===idx);
+  });
+}
+function closeQuestionEditor(){
+  const modal=document.getElementById('qEditModal');
+  if(modal){ modal.style.display='none'; modal.innerHTML=''; }
+}
+function recalcHistoryIfReviewing(){
+  const qz=state.activeQuiz;
+  if(!qz || qz.status!=='completed') return;
+  const histId = qz.histId || (String(qz.id).startsWith('rev_') ? String(qz.id).slice(4) : null);
+  const item = histId
+    ? state.history.find(x=>String(x.id)===String(histId))
+    : state.history.find(x=>x.simId===qz.id && x.answers);
+  if(item){
+    const sc=scoreQz(qz);
+    item.ok=sc.ok; item.bad=sc.bad; item.un=sc.un; item.pct=sc.pct;
+    item.byCategory=computeCategoryBreakdown(qz.questions, qz.answers);
+  }
+}
+function saveQuestionEdit(qid){
+  const id=String(qid);
+  const text=(document.getElementById('eqText')?.value||'').trim();
+  if(!text){ toast('El enunciado no puede quedar vacío.'); return; }
+  const checkedRadio=document.querySelector('input[name="eq_correct"]:checked');
+  const corrIdx=checkedRadio ? Number(checkedRadio.value) : -1;
+  if(corrIdx<0){ toast('Seleccioná cuál es la opción correcta.'); return; }
+  const optInputs=Array.from(document.querySelectorAll('#eqOptsWrap input[type="text"]'));
+  const options=optInputs.map((inp,i)=>({
+    id: Number(inp.dataset.oid) || (i+1),
+    text: inp.value.trim(),
+    correct: i===corrIdx
+  }));
+  if(options.some(o=>!o.text)){ toast('Ninguna opción puede quedar vacía.'); return; }
+  const explanation=(document.getElementById('eqExp')?.value||'').trim();
+
+  state.questionEdits[id]={
+    text,
+    options,
+    explanation,
+    updatedAt:new Date().toISOString()
+  };
+
+  if(state.activeQuiz && Array.isArray(state.activeQuiz.questions)){
+    state.activeQuiz.questions=state.activeQuiz.questions.map(q=>String(q.id)===id ? applyQuestionEdit(q) : q);
+    if(state.activeQuiz.status==='ongoing') upsertSavedQuiz(state.activeQuiz);
+    recalcHistoryIfReviewing();
+  }
+  state.savedQuizzes.forEach(sq=>{
+    if(Array.isArray(sq.questions)){
+      sq.questions=sq.questions.map(q=>String(q.id)===id ? applyQuestionEdit(q) : q);
+    }
+  });
+
+  saveLocal(true);
+  pushUserSyncToGitHub(true);
+  closeQuestionEditor();
+  render();
+  toast('Pregunta editada y guardada ✓');
+}
+async function restoreQuestionEdit(qid){
+  const id=String(qid);
+  if(!confirm('¿Restaurar esta pregunta a su versión original del banco?')) return;
+  delete state.questionEdits[id];
+
+  // Buscar original en cache/banco si estamos en un quiz activo
+  let orig=null;
+  if(state.activeQuiz){
+    const cur=state.activeQuiz.questions.find(q=>String(q.id)===id);
+    if(cur){
+      try{
+        if(String(id).startsWith('e')){
+          const ex=await loadExams();
+          orig=ex.find(x=>String(x.id)===id);
+        }else if(cur.category){
+          const pool=await loadCat(cur.category);
+          orig=pool.find(x=>String(x.id)===id);
+        }
+      }catch(_){}
+      if(orig){
+        const restored={...orig, categoryName:cur.categoryName};
+        state.activeQuiz.questions=state.activeQuiz.questions.map(q=>String(q.id)===id ? restored : q);
+        recalcHistoryIfReviewing();
+      }
+    }
+  }
+  saveLocal(true);
+  pushUserSyncToGitHub(true);
+  closeQuestionEditor();
+  render();
+  toast('Pregunta restaurada al original ✓');
 }
 
 function renderGemini(root){
@@ -839,16 +1016,16 @@ async function ensureHistoryCategoryStats(){
     if(needsExams){
       try{
         const exPool=await loadExams();
-        exPool.forEach(q=>{ byId[String(q.id)]=q; });
+        exPool.forEach(q=>{ byId[String(q.id)]=applyQuestionEdit(q); });
       }catch(_){}
     }
     for(const cid of neededCats){
       try{
         const pool=await loadCat(cid);
-        pool.forEach(q=>{ byId[String(q.id)]=q; });
+        pool.forEach(q=>{ byId[String(q.id)]=applyQuestionEdit(q); });
       }catch(_){}
     }
-    (state.gemini.preguntasExtra||[]).forEach(q=>{ byId[String(q.id)]=q; });
+    (state.gemini.preguntasExtra||[]).forEach(q=>{ byId[String(q.id)]=applyQuestionEdit(q); });
     let updated=false;
     missing.forEach(item=>{
       const qs=item.questionIds.map(id=>byId[String(id)]).filter(Boolean);
@@ -929,22 +1106,34 @@ function renderStats(root){
   </div>`;
 }
 
+function deleteQuestionEditFromSettings(qid){
+  const id=String(qid);
+  if(!confirm('¿Restaurar '+id+' al original?')) return;
+  delete state.questionEdits[id];
+  saveLocal(true);
+  pushUserSyncToGitHub(true);
+  render();
+  toast('Pregunta restaurada ✓');
+}
 function renderSettings(root){
+  const editEntries=Object.entries(state.questionEdits||{});
+  const editsHtml=editEntries.length?`<div class="card"><h3>✏️ Preguntas editadas (${editEntries.length})</h3><p class="muted" style="font-size:.82rem">Tus correcciones de enunciado, opciones o respuesta correcta se aplican en toda la app y se sincronizan con GitHub.</p>${editEntries.map(([id,ed])=>`<div class="config-row"><div style="min-width:0;flex:1"><strong>${esc(id)}</strong><div class="muted" style="font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc((ed.text||'').slice(0,95))}</div></div><button class="danger btn-sm" title="Restaurar original" onclick="deleteQuestionEditFromSettings('${esc(id)}')">Restaurar</button></div>`).join('')}</div>`:'';
   root.innerHTML=`<h2>Ajustes y Modo Offline</h2>
   <div class="card"><h3>Modo sin internet (Offline)</h3>
   <p class="muted" style="font-size:.86rem">Estado actual: <strong>${IS_APK?'✓ APK con banco completo integrado (18.074 preguntas + 5 exámenes sin internet)':(state.offlineReady?'✓ Banco completo descargado en este dispositivo':'Pendiente de descarga')}</strong></p>
   ${!IS_APK?`<button class="teal" ${state.downloadingOffline?'disabled':''} onclick="downloadOfflinePack(false)">${state.downloadingOffline?'Descargando…':'Descargar / actualizar banco offline'}</button>`:''}</div>
   <div class="card"><h3>Sincronización automática APK ↔ GitHub</h3>
-  <p class="muted" style="font-size:.86rem">Tus resultados y eliminaciones se guardan sin internet en el dispositivo y se sincronizan solos con GitHub apenas vuelve la conexión si pegás aquí tu Personal Access Token (<code>Contents: Read & Write</code>):</p>
+  <p class="muted" style="font-size:.86rem">Tus resultados, ediciones de preguntas y eliminaciones se guardan sin internet en el dispositivo y se sincronizan solos con GitHub apenas vuelve la conexión si pegás aquí tu Personal Access Token (<code>Contents: Read & Write</code>):</p>
   <input id="tkIn" type="password" value="${esc(state.ghToken)}" placeholder="github_pat_..." style="width:100%;margin-bottom:.7rem">
   <div class="row"><button class="primary" onclick="state.ghToken=document.getElementById('tkIn').value.trim();localStorage.setItem('ires_gh_token',state.ghToken);toast('Token guardado');pushUserSyncToGitHub(false)">Guardar y sincronizar</button>
   <button class="teal" onclick="syncAll(true)">Sincronizar ahora ↻</button>
   <button class="ghost" onclick="exportBackup()">Exportar JSON</button></div></div>
+  ${editsHtml}
   ${state.deletedSimIds.length?`<div class="card"><h3>Simulacros de Gemini ocultos</h3><p class="muted" style="font-size:.84rem">Eliminaste ${state.deletedSimIds.length} simulacro(s) de Gemini.</p><button class="ghost" onclick="restoreDeletedSims()">Restaurar todos</button></div>`:''}`;
 }
 
 function exportBackup(){
-  const blob=new Blob([JSON.stringify({savedQuizzes:state.savedQuizzes,history:state.history,marks:state.marks,planDone:state.planDone,deletedHistoryIds:state.deletedHistoryIds,deletedSimIds:state.deletedSimIds},null,2)],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({savedQuizzes:state.savedQuizzes,history:state.history,marks:state.marks,planDone:state.planDone,questionEdits:state.questionEdits,deletedHistoryIds:state.deletedHistoryIds,deletedSimIds:state.deletedSimIds},null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='iresidencia-backup.json';a.click();
 }
 
