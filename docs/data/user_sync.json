@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-30T02:51:05.201Z",
+  "updatedAt": "2026-11-30T03:21:34.000Z",
   "history": [
     {
       "id": 1796007065201,
       "simId": "sim_general_20261129_6_100",
       "fecha": "29/11/2026, 23:51",
       "titulo": "Simulacro General Residencia #6 (100 preguntas · Word)",
-      "pct": 49,
-      "ok": 49,
-      "bad": 51,
+      "pct": 50,
+      "ok": 50,
+      "bad": 50,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -255,8 +255,8 @@
           "total": 20
         },
         "6": {
-          "ok": 12,
-          "bad": 8,
+          "ok": 13,
+          "bad": 7,
           "un": 0,
           "total": 20
         }
@@ -1693,6 +1693,102 @@
       ],
       "explanation": "La telarquia es habitualmente el PRIMER signo del desarrollo puberal femenino, no el último.",
       "updatedAt": "2026-11-28T17:08:59.000Z"
+    },
+    "q104": {
+      "text": "¿Cuál de los siguientes tratamientos se recomienda en pacientes con Ca. intraductal puro?",
+      "options": [
+        {
+          "id": 516,
+          "text": "Ninguno de los anteriores",
+          "correct": false
+        },
+        {
+          "id": 517,
+          "text": "Mastectomía radical modificada.",
+          "correct": false
+        },
+        {
+          "id": 518,
+          "text": "Resección tumoral con márgenes libres seguidos de observación.",
+          "correct": false
+        },
+        {
+          "id": 519,
+          "text": "Biopsia incisional con márgenes comprometidos seguido de radioterapia.",
+          "correct": false
+        },
+        {
+          "id": 520,
+          "text": "Biopsia excisional para limpiar márgenes seguido de radioterapia.",
+          "correct": true
+        }
+      ],
+      "explanation": "En el carcinoma ductal in situ (CDIS) puro se indica cirugía conservadora con márgenes libres seguida de radioterapia (o mastectomía simple sin vaciamiento axilar); nunca biopsia incisional con márgenes comprometidos.",
+      "updatedAt": "2026-11-30T03:21:34.000Z"
+    },
+    "q15167": {
+      "text": "Todas las siguientes son modificaciones en la actitud y la marcha de la embarazada, EXCEPTO.",
+      "options": [
+        {
+          "id": 75836,
+          "text": "Modificación del centro de gravedad.",
+          "correct": false
+        },
+        {
+          "id": 75837,
+          "text": "Acentuación de la lordosis lumbo-sacra.",
+          "correct": false
+        },
+        {
+          "id": 75838,
+          "text": "Proyección de la cabeza y tronco hacia adelante.",
+          "correct": true
+        },
+        {
+          "id": 75839,
+          "text": "Actitud de “orgullo” de la embarazada",
+          "correct": false
+        },
+        {
+          "id": 75840,
+          "text": "Marcha lenta y pesada.",
+          "correct": false
+        }
+      ],
+      "explanation": "Durante el embarazo se acentúa la lordosis lumbosacra y se proyectan la cabeza y el tronco hacia ATRÁS (actitud de orgullo), no hacia adelante.",
+      "updatedAt": "2026-11-30T03:21:34.000Z"
+    },
+    "q13900": {
+      "text": "Una mujer de 28 años sufre una cefalea intensa de instauración brusca. Pocos minutos después pierde la conciencia y cae al suelo, respondiendo sólo a estímulos dolorosos. Al llegar al hospital está estuporosa, persiste la cefalea y presenta vómitos y rigidez de nuca sin focalidad neurológica. ¿Cuál de las siguientes afirmaciones es INCORRECTA?",
+      "options": [
+        {
+          "id": 69501,
+          "text": "La causa más probable del cuadro es rotura de aneurisma intracraneal.",
+          "correct": false
+        },
+        {
+          "id": 69502,
+          "text": "Una causa menos probable podría ser la rotura de una malformación arteriovenosa.",
+          "correct": false
+        },
+        {
+          "id": 69503,
+          "text": "La pérdida transitoria de conciencia podría explicarse por un incremento brusco de la presión intracraneal por el sangrado",
+          "correct": false
+        },
+        {
+          "id": 69504,
+          "text": "La punción lumbar para objetivar sangrado es la primera prueba a efectuar.",
+          "correct": true
+        },
+        {
+          "id": 69505,
+          "text": "Si una TC demostrara hemorragia subaracnoidea, la siguiente prueba diagnóstica a solicitar es una angiografía cerebral.",
+          "correct": false
+        }
+      ],
+      "explanation": "Enunciado completado (estaba truncado a 255 caracteres). En sospecha de hemorragia subaracnoidea la primera prueba es siempre la TC craneal sin contraste; la punción lumbar solo se realiza si la TC es negativa.",
+      "updatedAt": "2026-11-30T03:21:34.000Z"
     }
   }
 }
