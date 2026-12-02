@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-02T01:33:42.270Z",
+  "updatedAt": "2026-12-02T02:17:22.000Z",
   "history": [
     {
       "id": 1796175222270,
       "simId": "sim_general_20261201_7_100",
       "fecha": "01/12/2026, 22:33",
       "titulo": "Simulacro General Residencia #7 (100 preguntas · Word)",
-      "pct": 54,
-      "ok": 54,
-      "bad": 46,
+      "pct": 55,
+      "ok": 55,
+      "bad": 45,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -237,8 +237,8 @@
           "total": 10
         },
         "3": {
-          "ok": 4,
-          "bad": 6,
+          "ok": 5,
+          "bad": 5,
           "un": 0,
           "total": 10
         },
@@ -2050,6 +2050,294 @@
       ],
       "explanation": "Enunciado completado (estaba truncado a 255 caracteres). En sospecha de hemorragia subaracnoidea la primera prueba es siempre la TC craneal sin contraste; la punción lumbar solo se realiza si la TC es negativa.",
       "updatedAt": "2026-11-30T03:21:34.000Z"
+    },
+    "q1716": {
+      "text": "¿Cuál es el valor de la agudeza visual que determina que un paciente sea considerado como ciego (criterio OMS)?",
+      "options": [
+        {
+          "id": 8576,
+          "text": "0.1",
+          "correct": false
+        },
+        {
+          "id": 8577,
+          "text": "0.2",
+          "correct": false
+        },
+        {
+          "id": 8578,
+          "text": "0.02",
+          "correct": false
+        },
+        {
+          "id": 8579,
+          "text": "0.5",
+          "correct": false
+        },
+        {
+          "id": 8580,
+          "text": "0.05",
+          "correct": true
+        }
+      ],
+      "explanation": "Según la OMS (CIE-10/11), la ceguera se define como una agudeza visual inferior a 3/60 (0,05) en el mejor ojo con la mejor corrección.",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q7718": {
+      "text": "Las actividades de vigilancia epidemiológica incluye, EXCEPTO:",
+      "options": [
+        {
+          "id": 38588,
+          "text": "Contar los casos",
+          "correct": false
+        },
+        {
+          "id": 38589,
+          "text": "Estandarización de registros",
+          "correct": false
+        },
+        {
+          "id": 38590,
+          "text": "Tener un sistema de salud",
+          "correct": false
+        },
+        {
+          "id": 38591,
+          "text": "Tratamiento masivo",
+          "correct": false
+        },
+        {
+          "id": 38592,
+          "text": "Información sin acción",
+          "correct": true
+        }
+      ],
+      "explanation": "La definición clásica de vigilancia epidemiológica es 'información para la acción'; por lo tanto, 'Información sin acción' contradice directamente el concepto de vigilancia epidemiológica.",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q10172": {
+      "text": "¿Cuál es el volumen circulante ventilatorio en un niño eutrófico de 10 Kg de peso?:",
+      "options": [
+        {
+          "id": 50860,
+          "text": "60 mL.",
+          "correct": true
+        },
+        {
+          "id": 50861,
+          "text": "10 mL.",
+          "correct": false
+        },
+        {
+          "id": 50862,
+          "text": "20 mL .",
+          "correct": false
+        },
+        {
+          "id": 50863,
+          "text": "30mL.",
+          "correct": false
+        },
+        {
+          "id": 50864,
+          "text": "100 mL",
+          "correct": false
+        }
+      ],
+      "explanation": "Corregido error de OCR ('60 rnL.' → '60 mL.'). El volumen corriente (tidal) es 6–8 mL/kg (en 10 kg ≈ 60 mL).",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q11073": {
+      "text": "En el sarampión, es falso que:",
+      "options": [
+        {
+          "id": 55365,
+          "text": "La vacuna es preparada con virus atenuado.",
+          "correct": false
+        },
+        {
+          "id": 55366,
+          "text": "Produce exantema máculopapular confluente.",
+          "correct": false
+        },
+        {
+          "id": 55367,
+          "text": "El sarampión modificado se presenta antes del año de edad.",
+          "correct": false
+        },
+        {
+          "id": 55368,
+          "text": "Si se vacuna antes de los 9 meses, se debe aplicar refuerzo a los 15 meses.",
+          "correct": false
+        },
+        {
+          "id": 55369,
+          "text": "Ninguna anterior.",
+          "correct": true
+        }
+      ],
+      "explanation": "Todas las afirmaciones A–D son verdaderas respecto al sarampión (vacuna a virus vivo atenuado, exantema maculopapular confluente, sarampión modificado en <1 año y refuerzo a los 12–15 meses si se vacuna antes de los 9 meses). La clave correcta es E) Ninguna anterior.",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q12427": {
+      "text": "¿Cuál de estos criterios debe seguirse en el tratamiento de una ascitis cirrótica?",
+      "options": [
+        {
+          "id": 62135,
+          "text": "La pérdida diaria de peso no debe exceder 500 g/día en los pacientes sin edemas.",
+          "correct": true
+        },
+        {
+          "id": 62136,
+          "text": "Conviene asegurar una diuresis superior a 1,5 L/día.",
+          "correct": false
+        },
+        {
+          "id": 62137,
+          "text": "Siempre debe asociarse un diurético de asa y otro distal.",
+          "correct": false
+        },
+        {
+          "id": 62138,
+          "text": "No debe sustituirse el diurético que no ejerce un efecto adecuado hasta transcurrida una semana de tratamiento.",
+          "correct": false
+        },
+        {
+          "id": 62139,
+          "text": "Se debe siempre prescribir un suplemento de magnesio.",
+          "correct": false
+        }
+      ],
+      "explanation": "Actualizado el límite de pérdida ponderal en ascitis cirrótica sin edemas a 500 g/día (0,5 kg/día) según guías actuales y corregidos errores de OCR.",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q13563": {
+      "text": "La mejor manera de definir shock es:",
+      "options": [
+        {
+          "id": 67816,
+          "text": "Disminución del volumen sanguíneo",
+          "correct": false
+        },
+        {
+          "id": 67817,
+          "text": "Hipotensión arterial",
+          "correct": false
+        },
+        {
+          "id": 67818,
+          "text": "Disminución de la excreción urinaria",
+          "correct": false
+        },
+        {
+          "id": 67819,
+          "text": "Disminución del gasto cardiaco",
+          "correct": false
+        },
+        {
+          "id": 67820,
+          "text": "Disminución del riego hístico (tisular)",
+          "correct": true
+        }
+      ],
+      "explanation": "Corregido error de OCR ('riego místico' → 'riego hístico/tisular'). El shock se define por hipoperfusión tisular inadecuada para las demandas metabólicas celulares.",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q15743": {
+      "text": "Dentro de la histogénesis de la endometriosis, todas las teorías son correctas, EXCEPTO:",
+      "options": [
+        {
+          "id": 78716,
+          "text": "Metaplasia celómica",
+          "correct": false
+        },
+        {
+          "id": 78717,
+          "text": "Creciente intracelular celómico",
+          "correct": true
+        },
+        {
+          "id": 78718,
+          "text": "Implantación directa",
+          "correct": false
+        },
+        {
+          "id": 78719,
+          "text": "Diseminación vascular",
+          "correct": false
+        },
+        {
+          "id": 78720,
+          "text": "Ninguna de las anteriores",
+          "correct": false
+        }
+      ],
+      "explanation": "Enunciado completado (faltaba especificar 'de la endometriosis'). Las teorías clásicas son metaplasia celómica, implantación directa y diseminación vascular/linfática.",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q16515": {
+      "text": "La eritroplasia de Queyrat o epitelioma papilar desnudo de Darier es considerado una variedad de la enfermedad de:",
+      "options": [
+        {
+          "id": 82576,
+          "text": "Bowen",
+          "correct": true
+        },
+        {
+          "id": 82577,
+          "text": "Paget",
+          "correct": false
+        },
+        {
+          "id": 82578,
+          "text": "Lumping",
+          "correct": false
+        },
+        {
+          "id": 82579,
+          "text": "Collins",
+          "correct": false
+        },
+        {
+          "id": 82580,
+          "text": "Ninguna de las anteriores",
+          "correct": false
+        }
+      ],
+      "explanation": "Corregidos errores de OCR ('Eritoplasia Queysat' → 'Eritroplasia de Queyrat' y 'Pager' → 'Paget'). Es una variante de la enfermedad de Bowen (carcinoma in situ en mucosas).",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q17578": {
+      "text": "El diámetro más pequeño de la circunferencia fetal normal es:",
+      "options": [
+        {
+          "id": 87891,
+          "text": "Occipito - frontal.",
+          "correct": false
+        },
+        {
+          "id": 87892,
+          "text": "Temporo - temporal.",
+          "correct": false
+        },
+        {
+          "id": 87893,
+          "text": "Occípito-bregmático.",
+          "correct": false
+        },
+        {
+          "id": 87894,
+          "text": "Suboccipito - bregmático.",
+          "correct": true
+        },
+        {
+          "id": 87895,
+          "text": "Ninguno.",
+          "correct": false
+        }
+      ],
+      "explanation": "Corregido error de OCR ('Occipito -bregnático' → 'Occípito-bregmático'). El diámetro menor es el suboccípito-bregmático (9,5 cm).",
+      "updatedAt": "2026-12-02T02:17:22.000Z"
     }
   }
 }
