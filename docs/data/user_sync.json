@@ -6,9 +6,9 @@
       "simId": "sim_general_20261201_8_100",
       "fecha": "02/12/2026, 10:28",
       "titulo": "Simulacro General Residencia #8 (100 preguntas · Word)",
-      "pct": 49,
-      "ok": 49,
-      "bad": 51,
+      "pct": 51,
+      "ok": 51,
+      "bad": 49,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -237,8 +237,8 @@
           "total": 10
         },
         "3": {
-          "ok": 4,
-          "bad": 6,
+          "ok": 6,
+          "bad": 4,
           "un": 0,
           "total": 10
         },
