@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:03:52.000Z",
+  "updatedAt": "2026-12-03T21:37:57.000Z",
   "history": [
     {
       "id": 1796323802724,
@@ -3322,6 +3322,36 @@
           "id": 39527,
           "text": "72,0%.",
           "correct": true
+        }
+      ]
+    },
+    "q196": {
+      "text": "A la desviación ocular manifiesta se le denomina:",
+      "options": [
+        {
+          "id": 976,
+          "text": "Ortoforia.",
+          "correct": false
+        },
+        {
+          "id": 977,
+          "text": "Heterotropía.",
+          "correct": true
+        },
+        {
+          "id": 978,
+          "text": "Ambliopía.",
+          "correct": false
+        },
+        {
+          "id": 979,
+          "text": "Hipotropía.",
+          "correct": false
+        },
+        {
+          "id": 980,
+          "text": "Heteroforia.",
+          "correct": false
         }
       ]
     }
