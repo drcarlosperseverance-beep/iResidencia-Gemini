@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T18:28:34.000Z",
+  "updatedAt": "2026-12-03T12:20:37.000Z",
   "history": [
     {
       "id": 1796236114785,
@@ -2599,6 +2599,230 @@
       ],
       "explanation": "Corregido error de OCR ('Occipito -bregnático' → 'Occípito-bregmático'). El diámetro menor es el suboccípito-bregmático (9,5 cm).",
       "updatedAt": "2026-12-02T02:17:22.000Z"
+    },
+    "q7715": {
+      "text": "En la Historia Natural de la Enfermedad, la etapa subclínica del período patogénico se caracteriza por:",
+      "options": [
+        {
+          "id": 38573,
+          "text": "Presencia de Síntomas patognomónicos.",
+          "correct": false
+        },
+        {
+          "id": 38574,
+          "text": "Interacción entre el huésped y el medio ambiente.",
+          "correct": false
+        },
+        {
+          "id": 38575,
+          "text": "Relación causa efecto.",
+          "correct": false
+        },
+        {
+          "id": 38576,
+          "text": "Latencia de la enfermedad.",
+          "correct": true
+        },
+        {
+          "id": 38577,
+          "text": "No presenta signos ni síntomas específicos.",
+          "correct": false
+        }
+      ],
+      "explanation": "Clave corregida (antes marcaba erróneamente 'Relación causa efecto'). En la Historia Natural de la Enfermedad (Leavell y Clark), la etapa subclínica del período patogénico corresponde a la latencia de la enfermedad sin manifestaciones clínicas.",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q7535": {
+      "text": "La reducción de la violencia de género es parte de actividades que corresponden a:",
+      "options": [
+        {
+          "id": 37673,
+          "text": "Prevención",
+          "correct": true
+        },
+        {
+          "id": 37674,
+          "text": "Promoción",
+          "correct": false
+        },
+        {
+          "id": 37675,
+          "text": "Rehabilitación",
+          "correct": false
+        },
+        {
+          "id": 37676,
+          "text": "Prevención secundaria",
+          "correct": false
+        },
+        {
+          "id": 37677,
+          "text": "Acuerdos externos",
+          "correct": false
+        }
+      ],
+      "explanation": "Clave corregida (antes marcaba 'Acuerdos externos'). La reducción de la violencia de género corresponde a actividades de Prevención en Salud Pública.",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q6680": {
+      "text": "Acerca de las determinantes de la recuperación tubular:",
+      "options": [
+        {
+          "id": 33398,
+          "text": "La presión coloidosmótica capilar es mayor en los capilares glomerulares",
+          "correct": false
+        },
+        {
+          "id": 33399,
+          "text": "La presión capilar media es mayor en los capilares sistémicos que en los glomerulares",
+          "correct": false
+        },
+        {
+          "id": 33400,
+          "text": "La presión intersticial es igual en el riñón que en el resto de los tejidos",
+          "correct": false
+        },
+        {
+          "id": 33401,
+          "text": "Todas son verdaderas",
+          "correct": false
+        },
+        {
+          "id": 33402,
+          "text": "Todas son falsas",
+          "correct": true
+        }
+      ],
+      "explanation": "Clave corregida: todas son falsas. La presión coloidosmótica capilar es mayor en los capilares peritubulares (tras la filtración), la presión hidrostática capilar es mayor en los glomerulares que en los sistémicos, y la presión intersticial renal difiere del resto de los tejidos.",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q2000": {
+      "text": "Respecto al tratamiento de la esclerosis sistémica, señale la afirmación correcta:",
+      "options": [
+        {
+          "id": 9996,
+          "text": "Los glucocorticoides inducen una respuesta clínica excelente cuando se administran en fases iniciales de la enfermedad",
+          "correct": false
+        },
+        {
+          "id": 9997,
+          "text": "La colquicina ofrece buenos resultados en los casos que no responden a los corticoides",
+          "correct": false
+        },
+        {
+          "id": 9998,
+          "text": "La ciclofosfamida está especialmente indicada en casos de afectación gastrointestinal",
+          "correct": false
+        },
+        {
+          "id": 9999,
+          "text": "La D-penicilamina es el fármaco más utilizado y parece ser más útil en las fases iniciales de la enfermedad",
+          "correct": false
+        },
+        {
+          "id": 10000,
+          "text": "Todas las anteriores son falsas",
+          "correct": true
+        }
+      ],
+      "explanation": "Clave actualizada: todas las anteriores son falsas. La D-penicilamina es un concepto obsoleto en esclerosis sistémica (no demostró beneficio frente a placebo y hoy se usan micofenolato/ciclofosfamida para compromiso pulmonar intersticial).",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q10508": {
+      "text": "El agente etiológico más frecuente de meningitis en lactantes es:",
+      "options": [
+        {
+          "id": 52540,
+          "text": "Haemophilus influenzae.",
+          "correct": false
+        },
+        {
+          "id": 52541,
+          "text": "Estreptococo B hemolítico.",
+          "correct": false
+        },
+        {
+          "id": 52542,
+          "text": "Estafilococo aureus.",
+          "correct": false
+        },
+        {
+          "id": 52543,
+          "text": "Pseudomonas.",
+          "correct": false
+        },
+        {
+          "id": 52544,
+          "text": "Ninguna de las Anteriores",
+          "correct": true
+        }
+      ],
+      "explanation": "Corregido OCR ('Haemophilus influenzae') y clave actualizada a 'Ninguna de las Anteriores'. En la era posvacuna Hib, los agentes más frecuentes de meningitis en lactantes (>3 meses) son Streptococcus pneumoniae y Neisseria meningitidis (en RN <1 mes predomina S. agalactiae / Estreptococo grupo B).",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q8335": {
+      "text": "SON DIAGNÓSTICOS DIFERENCIALES DE LA POLIOMIELITIS, EXCEPTO:",
+      "options": [
+        {
+          "id": 41673,
+          "text": "TODOS.",
+          "correct": false
+        },
+        {
+          "id": 41674,
+          "text": "SÍNDROME DE GUILLAIN-BARRÉ.",
+          "correct": false
+        },
+        {
+          "id": 41675,
+          "text": "LA NEURITIS TRAUMÁTICA.",
+          "correct": false
+        },
+        {
+          "id": 41676,
+          "text": "LA MIELITIS TRANSVERSA.",
+          "correct": false
+        },
+        {
+          "id": 41677,
+          "text": "NINGUNO.",
+          "correct": true
+        }
+      ],
+      "explanation": "Corregido OCR ('POLIOMIELITIS'). Síndrome de Guillain-Barré, neuritis traumática y mielitis transversa son todos diagnósticos diferenciales de parálisis flácida aguda / poliomielitis, por lo que la respuesta al EXCEPTO es Ninguno.",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q17227": {
+      "text": "Paciente de 22 años con amenorrea secundaria tiene: TSH y Prolactina normales y test de Gambrell ( - ). Histeroscopia normal. FSH y LH que resultan elevadas. El dx probable es:",
+      "options": [
+        {
+          "id": 86136,
+          "text": "Síndrome de Savage",
+          "correct": true
+        },
+        {
+          "id": 86137,
+          "text": "Síndrome de Asherman",
+          "correct": false
+        },
+        {
+          "id": 86138,
+          "text": "Síndrome de Turner",
+          "correct": false
+        },
+        {
+          "id": 86139,
+          "text": "Síndrome de Rosle",
+          "correct": false
+        },
+        {
+          "id": 86140,
+          "text": "Todas",
+          "correct": false
+        }
+      ],
+      "explanation": "Enunciado corregido ('FSH y LH que resultan elevadas'). El síndrome de Savage (ovario resistente a gonadotrofinas) cursa con amenorrea secundaria e hipogonadismo hipergonadotrófico (FSH y LH elevadas).",
+      "updatedAt": "2026-12-03T12:20:37.000Z"
     }
   }
 }
