@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-03T18:50:02.000Z",
+  "updatedAt": "2026-12-03T19:03:52.000Z",
   "history": [
     {
       "id": 1796323802724,
       "simId": "sim_general_20261203_9_100",
       "fecha": "03/12/2026, 10:49",
       "titulo": "Simulacro General Residencia #9 (100 preguntas · Word)",
-      "pct": 44,
-      "ok": 44,
-      "bad": 56,
+      "pct": 48,
+      "ok": 48,
+      "bad": 52,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -255,8 +255,8 @@
           "total": 20
         },
         "6": {
-          "ok": 9,
-          "bad": 11,
+          "ok": 13,
+          "bad": 7,
           "un": 0,
           "total": 20
         }
@@ -3084,6 +3084,246 @@
       ],
       "explanation": "Enunciado corregido ('FSH y LH que resultan elevadas'). El síndrome de Savage (ovario resistente a gonadotrofinas) cursa con amenorrea secundaria e hipogonadismo hipergonadotrófico (FSH y LH elevadas).",
       "updatedAt": "2026-12-03T12:20:37.000Z"
+    },
+    "q17499": {
+      "text": "En la clasificación BI-RADS de las mamografías, BI-RADS 2 significa:",
+      "options": [
+        {
+          "id": 87496,
+          "text": "Hallazgos benignos",
+          "correct": true
+        },
+        {
+          "id": 87497,
+          "text": "Hallazgos probablemente benignos",
+          "correct": false
+        },
+        {
+          "id": 87498,
+          "text": "Hallazgos probablemente malignos",
+          "correct": false
+        },
+        {
+          "id": 87499,
+          "text": "Hallazgos altamente sospechosos",
+          "correct": false
+        },
+        {
+          "id": 87500,
+          "text": "Estudio incompleto para su valoración",
+          "correct": false
+        }
+      ]
+    },
+    "q15373": {
+      "text": "Amenorrea primaria es:",
+      "options": [
+        {
+          "id": 76866,
+          "text": "Ausencia de menstruación cada 28 a 30 días.",
+          "correct": false
+        },
+        {
+          "id": 76867,
+          "text": "Ausencia de la menstruación, después de 6 meses de la telarca.",
+          "correct": false
+        },
+        {
+          "id": 76868,
+          "text": "Cuando la menstruación se produce en un intervalo que excede los 35 días.",
+          "correct": false
+        },
+        {
+          "id": 76869,
+          "text": "Ausencia de menarca a los 16.5 años.",
+          "correct": true
+        },
+        {
+          "id": 76870,
+          "text": "Ausencia de menstruación durante 6 meses o más en una mujer que presenta menstruación normal o se ha establecido el ciclo.",
+          "correct": false
+        }
+      ]
+    },
+    "q15736": {
+      "text": "La adenomiosis cuando se torna sintomática se caracteriza por lo siguiente, EXCEPTO:",
+      "options": [
+        {
+          "id": 78681,
+          "text": "Hipermenorrea",
+          "correct": false
+        },
+        {
+          "id": 78682,
+          "text": "Metrorragia o dismenorrea",
+          "correct": false
+        },
+        {
+          "id": 78683,
+          "text": "Dispareunia",
+          "correct": false
+        },
+        {
+          "id": 78684,
+          "text": "Esterilidad",
+          "correct": true
+        },
+        {
+          "id": 78685,
+          "text": "Ninguna de las anteriores",
+          "correct": false
+        }
+      ]
+    },
+    "q15335": {
+      "text": "La sangre menstrual tiene la característica de ser incoagulable debido a la enzima:",
+      "options": [
+        {
+          "id": 76676,
+          "text": "Plasminógeno",
+          "correct": false
+        },
+        {
+          "id": 76677,
+          "text": "Plasmina",
+          "correct": true
+        },
+        {
+          "id": 76678,
+          "text": "reductasa",
+          "correct": false
+        },
+        {
+          "id": 76679,
+          "text": "prostaglandina",
+          "correct": false
+        },
+        {
+          "id": 76680,
+          "text": "ciclooxigenasa",
+          "correct": false
+        }
+      ]
+    },
+    "q15040": {
+      "text": "Constituyen diagnóstico certero de trabajo de parto verdadero, EXCEPTO:",
+      "options": [
+        {
+          "id": 75201,
+          "text": "La intensidad de las contracciones aumentan de manera progresiva.",
+          "correct": false
+        },
+        {
+          "id": 75202,
+          "text": "Las contracciones separadas por intervalos regulares.",
+          "correct": false
+        },
+        {
+          "id": 75203,
+          "text": "Los intervalos entre las contracciones se acortan progresivamente.",
+          "correct": false
+        },
+        {
+          "id": 75204,
+          "text": "El dolor asociado se localiza en la espalda y abdomen.",
+          "correct": false
+        },
+        {
+          "id": 75205,
+          "text": "Ausencia de dilatación del cuello uterino.",
+          "correct": true
+        }
+      ]
+    },
+    "q8172": {
+      "text": "En relación a la dentición de leche todo es verdadero, EXCEPTO:",
+      "options": [
+        {
+          "id": 40858,
+          "text": "Aparecen primero los incisivos centrales inferiores",
+          "correct": false
+        },
+        {
+          "id": 40859,
+          "text": "Son 20 piezas",
+          "correct": false
+        },
+        {
+          "id": 40860,
+          "text": "Existen 8 molares",
+          "correct": false
+        },
+        {
+          "id": 40861,
+          "text": "No tiene caninos",
+          "correct": true
+        },
+        {
+          "id": 40862,
+          "text": "Guarda relación con el crecimiento",
+          "correct": false
+        }
+      ]
+    },
+    "q12231": {
+      "text": "¿Cuál de las siguientes Hepatitis tiene posibilidad de prevenirse mediante vacunación:",
+      "options": [
+        {
+          "id": 61155,
+          "text": "Hepatitis “A”",
+          "correct": false
+        },
+        {
+          "id": 61156,
+          "text": "Hepatitis “A” y “B”",
+          "correct": true
+        },
+        {
+          "id": 61157,
+          "text": "Hepatitis “B”",
+          "correct": false
+        },
+        {
+          "id": 61158,
+          "text": "Todas",
+          "correct": false
+        },
+        {
+          "id": 61159,
+          "text": "Hepatitis “C” y “D”",
+          "correct": false
+        }
+      ]
+    },
+    "q7905": {
+      "text": "Si para el diagnóstico de una enfermedad con prevalencia en la población del 60%, tenemos un test de despistaje con sensibilidad y especificidad del 80% y 85% respectivamente, y un test diagnóstico con sensibilidad y especificidad del 90% y 95% respectivamente, ¿cuál es la sensibilidad neta (en serie) de ambos tests?",
+      "options": [
+        {
+          "id": 39523,
+          "text": "27,2%.",
+          "correct": false
+        },
+        {
+          "id": 39524,
+          "text": "40,8%.",
+          "correct": false
+        },
+        {
+          "id": 39525,
+          "text": "57,6%.",
+          "correct": false
+        },
+        {
+          "id": 39526,
+          "text": "68,0%.",
+          "correct": false
+        },
+        {
+          "id": 39527,
+          "text": "72,0%.",
+          "correct": true
+        }
+      ]
     }
   }
 }
