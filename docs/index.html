@@ -113,13 +113,15 @@ main{padding-bottom:6.8rem}
 <div id="toast"></div>
 <script>
 const REPO = 'drcarlosperseverance-beep/iResidencia-Gemini';
-const CACHE_NAME = 'iresidencia-offline-v7';
+const CACHE_NAME = 'iresidencia-offline-v8';
 const IS_APK = /iResidenciaAPK/i.test(navigator.userAgent||'');
-const CAT_ICONS = {0:'📝',1:'🩺',2:'🧬',3:'🏥',4:'👶',5:'🫀',6:'🤰'};
+const CAT_ICONS = {0:'📝',1:'🩺',2:'🧬',3:'🏥',4:'👶',5:'🫀',6:'🤰',7:'🚑',8:'👁️',9:'🧠'};
 const DEFAULT_CATS = [
   {id:1,name:'Cirugía General',count:1839},{id:2,name:'Ciencias Básicas',count:5345},
   {id:3,name:'Salud Pública',count:976},{id:4,name:'Pediatría',count:4186},
-  {id:5,name:'Medicina Interna',count:2603},{id:6,name:'Ginecología y Obstetricia',count:2634}
+  {id:5,name:'Medicina Interna',count:2603},{id:6,name:'Ginecología y Obstetricia',count:2634},
+  {id:7,name:'Urgencias y Emergencias',count:10},{id:8,name:'Especialidades (Derma, Oftalmo, ORL)',count:10},
+  {id:9,name:'Psiquiatría',count:5}
 ];
 const state = {
   tab:'quiz', zoom:Number(localStorage.getItem('ires_zoom')||1),
@@ -289,7 +291,7 @@ async function downloadOfflinePack(silent){
   if(!('caches' in window)){ if(!silent) toast('Este navegador no soporta caché offline.'); return; }
   if(!navigator.onLine){ if(!silent) toast('Necesitás internet la primera vez para descargar el banco.'); return; }
   state.downloadingOffline=true; render();
-  const files=['./','./index.html','./data/meta.json','./data/gemini_sync.json','./data/exams.json','./data/cat_1.json','./data/cat_2.json','./data/cat_3.json','./data/cat_4.json','./data/cat_5.json','./data/cat_6.json'];
+  const files=['./','./index.html','./data/meta.json','./data/gemini_sync.json','./data/exams.json','./data/cat_1.json','./data/cat_2.json','./data/cat_3.json','./data/cat_4.json','./data/cat_5.json','./data/cat_6.json','./data/cat_7.json','./data/cat_8.json','./data/cat_9.json'];
   try{
     const cache=await caches.open(CACHE_NAME);
     let ok=0;
@@ -734,7 +736,7 @@ function renderRunner(root){
 function getCatName(cid){
   const id=Number(cid);
   if(id===0) return 'Exámenes de Residencia';
-  return ((state.meta.categories||DEFAULT_CATS).find(x=>Number(x.id)===id)||{}).name||('Materia '+id);
+  return ((state.meta.categories||[]).find(x=>Number(x.id)===id)||DEFAULT_CATS.find(x=>Number(x.id)===id)||{}).name||('Materia '+id);
 }
 async function loadExams(){
   if(state.examsCache) return state.examsCache;
@@ -782,9 +784,14 @@ async function openHistoryReview(histId){
     for(const cid of (item.categories||[1,2,3,4,5,6])){
       if(Number(cid)===0) continue;
       const catName=getCatName(cid);
-      const pool=await loadCat(cid);
-      pool.forEach(q=>{ byId[String(q.id)]={...q,categoryName:catName}; });
+      try{
+        const pool=await loadCat(cid);
+        pool.forEach(q=>{ byId[String(q.id)]={...q,categoryName:catName}; });
+      }catch(_){}
     }
+    (state.gemini.simulacrosGemini||[]).forEach(s=>{
+      (s.questions||[]).forEach(q=>{ byId[String(q.id)]={...q,categoryName:q.categoryName||getCatName(q.category)}; });
+    });
     (state.gemini.preguntasExtra||[]).forEach(q=>{ byId[String(q.id)]=q; });
     const qs=item.questionIds.map(id=>byId[String(id)]).filter(Boolean).map(q=>applyQuestionEdit(q));
     if(!qs.length) throw new Error('Descargá el banco offline primero para revisar este simulacro.');
@@ -1025,6 +1032,9 @@ async function ensureHistoryCategoryStats(){
         pool.forEach(q=>{ byId[String(q.id)]=applyQuestionEdit(q); });
       }catch(_){}
     }
+    (state.gemini.simulacrosGemini||[]).forEach(s=>{
+      (s.questions||[]).forEach(q=>{ byId[String(q.id)]=applyQuestionEdit(q); });
+    });
     (state.gemini.preguntasExtra||[]).forEach(q=>{ byId[String(q.id)]=applyQuestionEdit(q); });
     let updated=false;
     missing.forEach(item=>{
@@ -1053,7 +1063,9 @@ function renderStats(root){
   if(needCompute && !state.statsComputing) ensureHistoryCategoryStats();
 
   const agg={};
-  (state.meta.categories||DEFAULT_CATS).forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,un:0,total:0}; });
+  const baseCats=(state.meta.categories&&state.meta.categories.length)?state.meta.categories:DEFAULT_CATS;
+  DEFAULT_CATS.forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,un:0,total:0}; });
+  baseCats.forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,un:0,total:0}; });
   state.history.forEach(item=>{
     if(item.byCategory){
       Object.entries(item.byCategory).forEach(([cidStr,st])=>{
@@ -1074,7 +1086,8 @@ function renderStats(root){
     }
   });
 
-  const catList=[1,2,3,4,5,6].map(id=>agg[id]).filter(Boolean);
+  const catIds=Object.keys(agg).map(Number).filter(id=>id>0).sort((a,b)=>a-b);
+  const catList=catIds.map(id=>agg[id]).filter(Boolean);
   if(agg[0] && agg[0].total>0) catList.push(agg[0]);
 
   const catRows=catList.map(c=>{

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'iresidencia-offline-v7';
+const CACHE_NAME = 'iresidencia-offline-v8';
 const CORE_FILES = [
   './',
   './index.html',
@@ -12,7 +12,10 @@ const BANK_FILES = [
   './data/cat_3.json',
   './data/cat_4.json',
   './data/cat_5.json',
-  './data/cat_6.json'
+  './data/cat_6.json',
+  './data/cat_7.json',
+  './data/cat_8.json',
+  './data/cat_9.json'
 ];
 
 self.addEventListener('install', event => {
