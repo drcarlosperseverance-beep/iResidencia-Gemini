@@ -2,6 +2,3911 @@
   "updatedAt": "2026-12-03",
   "simulacrosGemini": [
     {
+      "id": "sim_oficial_2027_2_105_mix",
+      "fecha": "2026-12-03",
+      "titulo": "Simulacro Temario Oficial 2027 #2 (105 preguntas · Mezclado)",
+      "categoria": "Temario 2027 (15/15/15/15/10/10/10/10/5)",
+      "mode": "final",
+      "categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "questions": [
+        {
+          "id": "g27b_094",
+          "text": "Agente más frecuente del impétigo:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Staphylococcus aureus",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Candida albicans",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Malassezia furfur",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Streptococcus pyogenes",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Pseudomonas aeruginosa",
+              "correct": false
+            }
+          ],
+          "explanation": "S. aureus es el principal agente.",
+          "number": 1
+        },
+        {
+          "id": "g27b_074",
+          "text": "Bacilo gramnegativo espiral, productor de ureasa, asociado a úlcera péptica:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Vibrio cholerae",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Escherichia coli",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Campylobacter jejuni",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Proteus mirabilis",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Helicobacter pylori",
+              "correct": true
+            }
+          ],
+          "explanation": "H. pylori produce ureasa que le permite sobrevivir en el estómago.",
+          "number": 2
+        },
+        {
+          "id": "g27b_090",
+          "text": "En la emergencia hipertensiva, la presión arterial media debe reducirse en la primera hora:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "No más del 25%",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Hasta el 50%",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Hasta normalizarla",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Menos del 5%",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Hasta el 75%",
+              "correct": false
+            }
+          ],
+          "explanation": "Reducción no mayor al 25% en la primera hora para evitar isquemia.",
+          "number": 3
+        },
+        {
+          "id": "g27b_030",
+          "text": "Causa más frecuente de hemorragia digestiva alta:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Síndrome de Mallory-Weiss",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Cáncer gástrico",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Úlcera péptica",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Várices esofágicas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Esofagitis erosiva",
+              "correct": false
+            }
+          ],
+          "explanation": "La úlcera péptica es la causa más frecuente de HDA.",
+          "number": 4
+        },
+        {
+          "id": "g27b_007",
+          "text": "En la anemia perniciosa se encuentran anticuerpos contra:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Tiroperoxidasa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Mitocondrias",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Factor intrínseco",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Transglutaminasa",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Músculo liso",
+              "correct": false
+            }
+          ],
+          "explanation": "La anemia perniciosa es autoinmune con anticuerpos anti factor intrínseco y anti célula parietal.",
+          "number": 5
+        },
+        {
+          "id": "g27b_076",
+          "text": "Enzima limitante de la síntesis de colesterol:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Glucógeno fosforilasa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Fosfofructocinasa 1",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "HMG-CoA reductasa",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Acetil-CoA carboxilasa",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Carnitina aciltransferasa",
+              "correct": false
+            }
+          ],
+          "explanation": "La HMG-CoA reductasa es el blanco de las estatinas (Harper).",
+          "number": 6
+        },
+        {
+          "id": "g27b_029",
+          "text": "Respecto al cáncer de próstata:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Predomina en la zona periférica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "El tipo más común es el adenocarcinoma",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "La biopsia confirma el diagnóstico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "Las tres afirmaciones son correctas.",
+          "number": 7
+        },
+        {
+          "id": "g27b_060",
+          "text": "Esquema ambulatorio de la enfermedad pélvica inflamatoria:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fluconazol más clindamicina",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ceftriaxona más doxiciclina",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Penicilina más gentamicina",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Ciprofloxacino más fluconazol",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Azitromicina más nitrofurantoína",
+              "correct": false
+            }
+          ],
+          "explanation": "Ceftriaxona IM más doxiciclina, con o sin metronidazol.",
+          "number": 8
+        },
+        {
+          "id": "g27b_071",
+          "text": "Son derivados del mesodermo, excepto:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bazo",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Riñón",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Epidermis",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Músculo esquelético",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Corazón",
+              "correct": false
+            }
+          ],
+          "explanation": "La epidermis deriva del ectodermo (Langman).",
+          "number": 9
+        },
+        {
+          "id": "g27b_049",
+          "text": "Es criterio de Rotterdam para síndrome de ovario poliquístico:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hiperprolactinemia",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Hiperandrogenismo",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Hipotiroidismo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Rotterdam: oligoanovulación, hiperandrogenismo y ovarios poliquísticos (2 de 3).",
+          "number": 10
+        },
+        {
+          "id": "g27b_027",
+          "text": "Edad recomendada para la orquidopexia en criptorquidia:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Al inicio de la pubertad",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Después de los 10 años",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Entre 3 y 5 años",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "En el primer mes",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Entre 6 y 18 meses",
+              "correct": true
+            }
+          ],
+          "explanation": "Se recomienda antes de los 18 meses para preservar fertilidad.",
+          "number": 11
+        },
+        {
+          "id": "g27b_075",
+          "text": "Célula productora de surfactante pulmonar:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Neumocito tipo II",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Célula ciliada",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Macrófago alveolar",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Célula caliciforme",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Neumocito tipo I",
+              "correct": false
+            }
+          ],
+          "explanation": "El neumocito tipo II produce surfactante (Ross).",
+          "number": 12
+        },
+        {
+          "id": "g27b_023",
+          "text": "Son signos de apendicitis aguda, excepto:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Signo de Blumberg",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Signo de Rovsing",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Signo de Murphy",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Signo del obturador",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Signo del psoas",
+              "correct": false
+            }
+          ],
+          "explanation": "El signo de Murphy corresponde a colecistitis aguda.",
+          "number": 13
+        },
+        {
+          "id": "g27b_093",
+          "text": "Son criterios ABCDE de melanoma, excepto:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bordes irregulares",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Descamación superficial",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Color heterogéneo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Asimetría",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Diámetro mayor de 6 mm",
+              "correct": false
+            }
+          ],
+          "explanation": "La E corresponde a evolución.",
+          "number": 14
+        },
+        {
+          "id": "g27b_018",
+          "text": "Según la regla de los nueve en el adulto, un miembro inferior completo corresponde a:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "27%",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "9%",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "18%",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "1%",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "36%",
+              "correct": false
+            }
+          ],
+          "explanation": "Cada miembro inferior equivale al 18% de la superficie corporal.",
+          "number": 15
+        },
+        {
+          "id": "g27b_009",
+          "text": "Paciente con potasio de 7.2 mEq/L y ondas T picudas en el ECG. ¿Cuál es la primera medida?",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Insulina con glucosa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Furosemida",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Salbutamol nebulizado",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Gluconato de calcio",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Resinas de intercambio",
+              "correct": false
+            }
+          ],
+          "explanation": "El calcio estabiliza la membrana miocárdica y es lo primero ante cambios en el ECG.",
+          "number": 16
+        },
+        {
+          "id": "g27b_001",
+          "text": "Paciente con dolor torácico opresivo y elevación del ST en DII, DIII y aVF. ¿Qué arteria está ocluida con mayor frecuencia?",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Circunfleja",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Coronaria derecha",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Tronco coronario izquierdo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Primera diagonal",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Descendente anterior",
+              "correct": false
+            }
+          ],
+          "explanation": "El IAM inferior (DII, DIII, aVF) se debe en la mayoría de los casos a oclusión de la coronaria derecha.",
+          "number": 17
+        },
+        {
+          "id": "g27b_102",
+          "text": "Tríada de la encefalopatía de Wernicke:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Confusión, ataxia y oftalmoplejía",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Cefalea, vómitos y papiledema",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Fiebre, rigidez y confusión",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Amnesia, afasia y apraxia",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Temblor, rigidez y bradicinesia",
+              "correct": false
+            }
+          ],
+          "explanation": "Por déficit de tiamina; se trata con tiamina antes de la glucosa.",
+          "number": 18
+        },
+        {
+          "id": "g27b_015",
+          "text": "En insuficiencia cardiaca con fracción de eyección reducida, disminuye la mortalidad:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Furosemida",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Digoxina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Betabloqueantes",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Betabloqueantes reducen mortalidad. Furosemida y digoxina mejoran síntomas sin reducir mortalidad.",
+          "number": 19
+        },
+        {
+          "id": "g27b_096",
+          "text": "Hallazgo que define la retinopatía diabética proliferativa:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hemorragias en llama",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Microaneurismas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Exudados duros",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Neovascularización",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Manchas algodonosas",
+              "correct": false
+            }
+          ],
+          "explanation": "La neovascularización define la forma proliferativa.",
+          "number": 20
+        },
+        {
+          "id": "g27b_019",
+          "text": "Volumen de la fórmula de Parkland para las primeras 24 horas:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "6 mL por kg por %SCQ",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "2 mL por kg por %SCQ",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "1 mL por kg por %SCQ",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "3 mL por kg por %SCQ",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "4 mL por kg por %SCQ",
+              "correct": true
+            }
+          ],
+          "explanation": "Parkland: 4 mL × kg × %SCQ; la mitad en las primeras 8 horas.",
+          "number": 21
+        },
+        {
+          "id": "g27b_012",
+          "text": "Hallazgo típico del LCR en meningitis bacteriana:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Proteínas normales y linfocitos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Glucosa normal sin células",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Glucosa baja y neutrófilos",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Glucosa normal y linfocitos",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Glucosa baja y linfocitos",
+              "correct": false
+            }
+          ],
+          "explanation": "La meningitis bacteriana muestra hipoglucorraquia, proteínas altas y predominio de neutrófilos.",
+          "number": 22
+        },
+        {
+          "id": "g27b_091",
+          "text": "Tratamiento de elección de la escabiosis:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Mupirocina al 2% en crema",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Clotrimazol al 1% en crema",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Hidrocortisona al 1% en crema",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Permetrina al 5% en crema",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Ketoconazol al 2% en crema",
+              "correct": false
+            }
+          ],
+          "explanation": "Permetrina al 5% en todo el cuerpo, repitiendo a la semana.",
+          "number": 23
+        },
+        {
+          "id": "g27b_068",
+          "text": "Esquema de tratamiento de malaria por Plasmodium vivax en Bolivia:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Mefloquina más artesunato",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Artemeter más lumefantrina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Cloroquina más primaquina",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Quinina más doxiciclina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Atovacuona más proguanil",
+              "correct": false
+            }
+          ],
+          "explanation": "Cloroquina 3 días más primaquina 7 días para eliminar hipnozoítos.",
+          "number": 24
+        },
+        {
+          "id": "g27b_026",
+          "text": "Manifestación más temprana del síndrome compartimental:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Palidez",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ausencia de pulsos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Parálisis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Dolor desproporcionado",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Frialdad distal",
+              "correct": false
+            }
+          ],
+          "explanation": "El dolor desproporcionado y al estiramiento pasivo es el signo más precoz; la ausencia de pulso es tardía.",
+          "number": 25
+        },
+        {
+          "id": "g27b_038",
+          "text": "Tratamiento de la enfermedad de Kawasaki:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Corticoides y paracetamol",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ibuprofeno y loratadina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Penicilina benzatínica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Ceftriaxona y vancomicina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Inmunoglobulina IV y aspirina",
+              "correct": true
+            }
+          ],
+          "explanation": "IGIV más aspirina reduce el riesgo de aneurismas coronarios.",
+          "number": 26
+        },
+        {
+          "id": "g27b_002",
+          "text": "Son criterios de la escala CURB-65, excepto:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fiebre mayor a 39 °C",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Frecuencia respiratoria ≥30",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Confusión",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Presión arterial baja",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Urea elevada",
+              "correct": false
+            }
+          ],
+          "explanation": "CURB-65: confusión, urea, FR ≥30, PA baja y edad ≥65. La fiebre no forma parte.",
+          "number": 27
+        },
+        {
+          "id": "g27b_056",
+          "text": "Manifestación más frecuente del cáncer de endometrio:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Masa abdominal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Dispareunia",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Dolor pélvico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Flujo purulento",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Sangrado posmenopáusico",
+              "correct": true
+            }
+          ],
+          "explanation": "El sangrado posmenopáusico es el síntoma principal.",
+          "number": 28
+        },
+        {
+          "id": "g27b_077",
+          "text": "Los cuerpos hialinos de Mallory se observan con mayor frecuencia en:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hepatitis A",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Hepatitis autoinmune",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Colangitis biliar primaria",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Hepatitis alcohólica",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Hemocromatosis",
+              "correct": false
+            }
+          ],
+          "explanation": "Típicos de la hepatitis alcohólica (Robbins).",
+          "number": 29
+        },
+        {
+          "id": "g27b_095",
+          "text": "Conjuntivitis con secreción acuosa, folículos y adenopatía preauricular. Etiología más probable:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Gonocócica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Viral",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Química",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Bacteriana",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Alérgica",
+              "correct": false
+            }
+          ],
+          "explanation": "Típico de conjuntivitis por adenovirus.",
+          "number": 30
+        },
+        {
+          "id": "g27b_051",
+          "text": "Gestante de 9 semanas con sangrado leve, cuello cerrado y embrión con latido en la ecografía. Diagnóstico:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Aborto retenido",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Aborto incompleto",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Aborto inevitable",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Amenaza de aborto",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Aborto completo",
+              "correct": false
+            }
+          ],
+          "explanation": "Cuello cerrado con embrión vivo define amenaza de aborto.",
+          "number": 31
+        },
+        {
+          "id": "g27b_058",
+          "text": "Respecto al DIU de cobre:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Sirve como anticoncepción de emergencia",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Puede durar hasta 10 años",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Está contraindicado en EPI activa",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "Las tres afirmaciones son correctas.",
+          "number": 32
+        },
+        {
+          "id": "g27b_059",
+          "text": "Hallazgo de laboratorio que apoya el diagnóstico de menopausia:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "FSH elevada",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Prolactina elevada",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Progesterona elevada",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Inhibina elevada",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Estradiol elevado",
+              "correct": false
+            }
+          ],
+          "explanation": "La falla ovárica eleva la FSH.",
+          "number": 33
+        },
+        {
+          "id": "g27b_072",
+          "text": "Principal hormona que regula la reabsorción de agua en el túbulo colector:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hormona antidiurética",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Péptido natriurético",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Angiotensina II",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Aldosterona",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Parathormona",
+              "correct": false
+            }
+          ],
+          "explanation": "La ADH inserta acuaporinas 2 en el túbulo colector (Guyton).",
+          "number": 34
+        },
+        {
+          "id": "g27b_053",
+          "text": "Tratamiento de la sífilis en la gestante:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Penicilina benzatínica IM",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Ceftriaxona intramuscular",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Azitromicina por vía oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Doxiciclina por vía oral",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Eritromicina por vía oral",
+              "correct": false
+            }
+          ],
+          "explanation": "La penicilina benzatínica es el único tratamiento que previene sífilis congénita.",
+          "number": 35
+        },
+        {
+          "id": "g27b_079",
+          "text": "Pueden producir síndrome de Löffler:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ascaris lumbricoides",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ancylostoma duodenale",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Strongyloides stercoralis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "Los tres tienen ciclo pulmonar y pueden causar Löffler (Atías).",
+          "number": 36
+        },
+        {
+          "id": "g27b_042",
+          "text": "No corresponde a una convulsión febril simple:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Duración menor de 15 minutos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Crisis generalizada",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Recurrencia en las primeras 24 horas",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Si se repite en 24 horas es una convulsión febril compleja.",
+          "number": 37
+        },
+        {
+          "id": "g27b_084",
+          "text": "Profundidad de las compresiones torácicas en el adulto:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "5 a 6 cm",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "7 a 8 cm",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "3 a 4 cm",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "2 a 3 cm",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "8 a 10 cm",
+              "correct": false
+            }
+          ],
+          "explanation": "AHA: al menos 5 cm sin superar 6 cm.",
+          "number": 38
+        },
+        {
+          "id": "g27b_085",
+          "text": "Tratamiento de primera línea del golpe de calor:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Paracetamol intravenoso",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Dantroleno",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Ácido acetilsalicílico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "La prioridad es el enfriamiento físico rápido; los antipiréticos no son útiles.",
+          "number": 39
+        },
+        {
+          "id": "g27b_025",
+          "text": "Nervio lesionado con mayor frecuencia en la luxación anterior de hombro:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Radial",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Musculocutáneo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Mediano",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cubital",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Axilar",
+              "correct": true
+            }
+          ],
+          "explanation": "El nervio axilar rodea el cuello quirúrgico del húmero y es el más afectado.",
+          "number": 40
+        },
+        {
+          "id": "g27b_003",
+          "text": "Fármaco de primera línea en diabetes mellitus tipo 2 sin contraindicaciones:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Metformina",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Acarbosa",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Insulina NPH",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Glibenclamida",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Pioglitazona",
+              "correct": false
+            }
+          ],
+          "explanation": "La metformina es el fármaco inicial en DM2 si no hay contraindicación.",
+          "number": 41
+        },
+        {
+          "id": "g27b_035",
+          "text": "Según AIEPI, en un niño de 2 a 11 meses se considera respiración rápida:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "40 o más por minuto",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "50 o más por minuto",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "70 o más por minuto",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "60 o más por minuto",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "30 o más por minuto",
+              "correct": false
+            }
+          ],
+          "explanation": "2-11 meses: ≥50; 1-4 años: ≥40; menor de 2 meses: ≥60.",
+          "number": 42
+        },
+        {
+          "id": "g27b_011",
+          "text": "Respecto a la fibrilación auricular, es correcto:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Es la arritmia sostenida más frecuente",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "La orejuela derecha es la principal fuente de trombos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Siempre requiere cardioversión eléctrica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "B y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "La FA es la arritmia sostenida más frecuente; los trombos se forman en la orejuela izquierda.",
+          "number": 43
+        },
+        {
+          "id": "g27b_065",
+          "text": "Principal vector de la enfermedad de Chagas en Bolivia:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Culex quinquefasciatus",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Triatoma infestans",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Lutzomyia",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Anopheles darlingi",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Aedes aegypti",
+              "correct": false
+            }
+          ],
+          "explanation": "La vinchuca, Triatoma infestans.",
+          "number": 44
+        },
+        {
+          "id": "g27b_103",
+          "text": "En el trastorno de adaptación, los síntomas aparecen dentro de los siguientes tras el estresor:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "30 días",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "6 meses",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "3 meses",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "7 días",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "12 meses",
+              "correct": false
+            }
+          ],
+          "explanation": "DSM-5: dentro de los 3 meses del estresor.",
+          "number": 45
+        },
+        {
+          "id": "g27b_033",
+          "text": "Son características del kwashiorkor, excepto:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Edema bilateral con fóvea",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Emaciación grave sin edema",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Hígado graso con hepatomegalia",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cambios en piel y cabello",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Albúmina sérica disminuida",
+              "correct": false
+            }
+          ],
+          "explanation": "La emaciación grave sin edema corresponde al marasmo.",
+          "number": 46
+        },
+        {
+          "id": "g27b_016",
+          "text": "Imagen radiográfica característica del vólvulo de sigmoides:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Pila de monedas",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Doble burbuja",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Tiro al blanco",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Grano de café",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Signo de la cuerda",
+              "correct": false
+            }
+          ],
+          "explanation": "El vólvulo de sigmoides da la imagen en grano de café o U invertida; frecuente en la altura.",
+          "number": 47
+        },
+        {
+          "id": "g27b_017",
+          "text": "La tríada de Charcot está compuesta por:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fiebre, dolor y masa palpable",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Fiebre, ictericia y dolor abdominal",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Ictericia, prurito y coluria",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Dolor, vómitos y distensión",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Fiebre, ictericia e hipotensión",
+              "correct": false
+            }
+          ],
+          "explanation": "Charcot: fiebre, ictericia y dolor en hipocondrio derecho (colangitis).",
+          "number": 48
+        },
+        {
+          "id": "g27b_032",
+          "text": "La sonrisa social aparece aproximadamente a los:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "4 meses",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "12 meses",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "6 meses",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "9 meses",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "2 meses",
+              "correct": true
+            }
+          ],
+          "explanation": "La sonrisa social aparece alrededor de las 6-8 semanas.",
+          "number": 49
+        },
+        {
+          "id": "g27b_045",
+          "text": "Prueba de tamizaje neonatal para hipotiroidismo congénito:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Anticuerpos antitiroideos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ecografía tiroidea",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "TSH en sangre de talón",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Gammagrafía tiroidea",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "T3 en sangre de cordón",
+              "correct": false
+            }
+          ],
+          "explanation": "Se mide TSH en papel filtro de sangre de talón.",
+          "number": 50
+        },
+        {
+          "id": "g27b_070",
+          "text": "Son vías de transmisión del virus Zika, excepto:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Transfusión sanguínea",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Vía respiratoria",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Vía sexual",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Vía vertical",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Picadura de Aedes",
+              "correct": false
+            }
+          ],
+          "explanation": "Zika se transmite por vector, vía sexual, vertical y transfusional.",
+          "number": 51
+        },
+        {
+          "id": "g27b_100",
+          "text": "Agente más frecuente de la otitis externa aguda:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Moraxella catarrhalis",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Haemophilus influenzae",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Candida albicans",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Pseudomonas aeruginosa",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Streptococcus pneumoniae",
+              "correct": false
+            }
+          ],
+          "explanation": "Pseudomonas y S. aureus son los principales.",
+          "number": 52
+        },
+        {
+          "id": "g27b_022",
+          "text": "Causa más frecuente de obstrucción de intestino delgado en el adulto:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bridas posoperatorias",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Hernias",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Íleo biliar",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Invaginación",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Neoplasias",
+              "correct": false
+            }
+          ],
+          "explanation": "Las adherencias posoperatorias son la primera causa.",
+          "number": 53
+        },
+        {
+          "id": "g27b_066",
+          "text": "La sensibilidad de una prueba diagnóstica es:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Probabilidad de estar sano con prueba negativa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Proporción total de resultados correctos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Proporción de sanos con prueba negativa",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Proporción de enfermos con prueba positiva",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Probabilidad de enfermar con prueba positiva",
+              "correct": false
+            }
+          ],
+          "explanation": "Sensibilidad: verdaderos positivos entre todos los enfermos.",
+          "number": 54
+        },
+        {
+          "id": "g27b_082",
+          "text": "Paciente diabético inconsciente por hipoglucemia, sin acceso venoso. Conducta:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Glucosa por vía oral",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Glucagón intramuscular",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Hidrocortisona intramuscular",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Octreotida subcutánea",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Tiamina intramuscular",
+              "correct": false
+            }
+          ],
+          "explanation": "Sin vía venosa y sin poder deglutir, se usa glucagón IM.",
+          "number": 55
+        },
+        {
+          "id": "g27b_010",
+          "text": "Estudio de elección para confirmar tromboembolia pulmonar en paciente estable:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Angiotomografía pulmonar",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Dímero D",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Radiografía de tórax",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Gammagrafía pulmonar",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ecocardiograma",
+              "correct": false
+            }
+          ],
+          "explanation": "La angio-TC pulmonar es el estudio de elección en el paciente estable.",
+          "number": 56
+        },
+        {
+          "id": "g27b_057",
+          "text": "La primera maniobra de Leopold identifica:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Grado de encajamiento",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Posición del dorso",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Actitud de la cabeza",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Presentación en pelvis",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Polo fetal en el fondo",
+              "correct": true
+            }
+          ],
+          "explanation": "La primera maniobra palpa el fondo uterino para identificar el polo fetal.",
+          "number": 57
+        },
+        {
+          "id": "g27b_067",
+          "text": "Estudio que compara la exposición previa entre personas con una enfermedad y personas sin ella:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Casos y controles",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Transversal",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Ecológico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cohorte",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ensayo clínico",
+              "correct": false
+            }
+          ],
+          "explanation": "El estudio de casos y controles parte del efecto y busca la exposición.",
+          "number": 58
+        },
+        {
+          "id": "g27b_039",
+          "text": "Son criterios mayores de Jones, excepto:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Corea de Sydenham",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Poliartritis migratoria",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Eritema marginado",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Fiebre",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Carditis",
+              "correct": false
+            }
+          ],
+          "explanation": "La fiebre es un criterio menor.",
+          "number": 59
+        },
+        {
+          "id": "g27b_006",
+          "text": "Son manifestaciones de la enfermedad de Graves:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Exoftalmos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Mixedema pretibial",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Bocio difuso",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "La tríada de Graves es bocio difuso, oftalmopatía y dermopatía (mixedema pretibial).",
+          "number": 60
+        },
+        {
+          "id": "g27b_005",
+          "text": "Causa más frecuente de pancreatitis aguda:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hipertrigliceridemia",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Fármacos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Litiasis biliar",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Post CPRE",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Consumo de alcohol",
+              "correct": false
+            }
+          ],
+          "explanation": "La litiasis biliar es la primera causa, seguida del alcohol.",
+          "number": 61
+        },
+        {
+          "id": "g27b_013",
+          "text": "Causa más frecuente de síndrome de Cushing endógeno:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Carcinoma suprarrenal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Adenoma hipofisario",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Hiperplasia suprarrenal",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "ACTH ectópica",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Adenoma suprarrenal",
+              "correct": false
+            }
+          ],
+          "explanation": "La enfermedad de Cushing (adenoma hipofisario productor de ACTH) es la causa endógena más frecuente.",
+          "number": 62
+        },
+        {
+          "id": "g27b_044",
+          "text": "Germen más frecuente de infección urinaria en el lactante:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Klebsiella pneumoniae",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Proteus mirabilis",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Enterococcus faecalis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Escherichia coli",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Pseudomonas aeruginosa",
+              "correct": false
+            }
+          ],
+          "explanation": "E. coli causa la mayoría de las ITU pediátricas.",
+          "number": 63
+        },
+        {
+          "id": "g27b_062",
+          "text": "Temperatura de conservación de las vacunas en la cadena de frío:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "0 a 4 °C",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "10 a 15 °C",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "8 a 12 °C",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "2 a 8 °C",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "-15 a -25 °C",
+              "correct": false
+            }
+          ],
+          "explanation": "Las vacunas del PAI se conservan entre +2 y +8 °C.",
+          "number": 64
+        },
+        {
+          "id": "g27b_028",
+          "text": "La vena gonadal izquierda drena en:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Vena ilíaca común",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Vena cava inferior",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Vena ilíaca interna",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Vena mesentérica inferior",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Vena renal izquierda",
+              "correct": true
+            }
+          ],
+          "explanation": "Por eso el varicocele es más frecuente del lado izquierdo.",
+          "number": 65
+        },
+        {
+          "id": "g27b_031",
+          "text": "Recién nacido con FC 80 lpm, respiración irregular, cierta flexión de extremidades, muecas y acrocianosis. Puntaje APGAR:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "3",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "4",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "7",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "5",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "6",
+              "correct": false
+            }
+          ],
+          "explanation": "Cada parámetro suma 1 punto: total 5.",
+          "number": 66
+        },
+        {
+          "id": "g27b_024",
+          "text": "Son factores de riesgo para cáncer gástrico:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Helicobacter pylori",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Gastritis atrófica",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Dieta rica en fibra",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "H. pylori y gastritis atrófica son factores de riesgo; la fibra no lo es.",
+          "number": 67
+        },
+        {
+          "id": "g27b_034",
+          "text": "Cantidad de SRO en el Plan B de AIEPI:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "100 mL/kg en 6 horas",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "50 mL/kg en 2 horas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "20 mL/kg en 1 hora",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "150 mL/kg en 24 horas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "75 mL/kg en 4 horas",
+              "correct": true
+            }
+          ],
+          "explanation": "Plan B: 75 mL/kg de SRO en 4 horas.",
+          "number": 68
+        },
+        {
+          "id": "g27b_052",
+          "text": "Son criterios de severidad de preeclampsia, excepto:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "PA mayor o igual a 160/110",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Cefalea persistente",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Creatinina mayor de 1.1 mg/dL",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Plaquetas menores de 100 000",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Edema de miembros inferiores",
+              "correct": true
+            }
+          ],
+          "explanation": "El edema no es criterio diagnóstico ni de severidad.",
+          "number": 69
+        },
+        {
+          "id": "g27b_104",
+          "text": "Tratamiento de elección de la fobia específica:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Terapia electroconvulsiva",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Terapia de exposición",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Litio por vía oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Benzodiacepinas diarias",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Antipsicóticos atípicos",
+              "correct": false
+            }
+          ],
+          "explanation": "La exposición gradual es el tratamiento de elección.",
+          "number": 70
+        },
+        {
+          "id": "g27b_008",
+          "text": "Anticuerpo más específico del lupus eritematoso sistémico:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Antinucleares",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Factor reumatoide",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Antihistona",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Anti-Ro",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Anti-Sm",
+              "correct": true
+            }
+          ],
+          "explanation": "Los anti-Sm son muy específicos de LES; los ANA son sensibles pero poco específicos.",
+          "number": 71
+        },
+        {
+          "id": "g27b_081",
+          "text": "Paciente estuporoso con miosis puntiforme y frecuencia respiratoria de 6 por minuto. Antídoto indicado:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fisostigmina",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Atropina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Glucagón",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Flumazenil",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Naloxona",
+              "correct": true
+            }
+          ],
+          "explanation": "Miosis, depresión respiratoria y del sensorio: intoxicación por opioides.",
+          "number": 72
+        },
+        {
+          "id": "g27b_092",
+          "text": "Signo característico de la psoriasis:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Signo de Nikolsky",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Signo de Auspitz",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Signo de Darier",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Auspitz: sangrado puntiforme al raspar la placa (Arenas).",
+          "number": 73
+        },
+        {
+          "id": "g27b_088",
+          "text": "En la mordedura de serpiente, todas son correctas excepto:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Inmovilizar la extremidad",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Retirar anillos y pulseras",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Profilaxis antitetánica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Administrar suero antiofídico",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Aplicar torniquete",
+              "correct": true
+            }
+          ],
+          "explanation": "El torniquete está contraindicado.",
+          "number": 74
+        },
+        {
+          "id": "g27b_061",
+          "text": "Según la norma de tuberculosis, se considera sintomático respiratorio a la persona con tos y expectoración por:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Más de 3 días",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Más de 7 días",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Más de 15 días",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Más de 30 días",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Más de 60 días",
+              "correct": false
+            }
+          ],
+          "explanation": "Norma TB Bolivia: tos y expectoración de más de 15 días.",
+          "number": 75
+        },
+        {
+          "id": "g27b_078",
+          "text": "Arteria lesionada con mayor frecuencia en el hematoma epidural:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Basilar",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Comunicante anterior",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Meníngea media",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Cerebral media",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Cerebral posterior",
+              "correct": false
+            }
+          ],
+          "explanation": "La meníngea media se lesiona por fractura del temporal.",
+          "number": 76
+        },
+        {
+          "id": "g27b_089",
+          "text": "Son ritmos desfibrilables:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Asistolia",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Actividad eléctrica sin pulso",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Fibrilación ventricular",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Son desfibrilables la FV y la TV sin pulso.",
+          "number": 77
+        },
+        {
+          "id": "g27b_087",
+          "text": "Politraumatizado con FC 130 lpm, PA 85/50 mmHg, confuso y con diuresis de 10 mL/h. Clase de shock hemorrágico:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Clase II",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Shock compensado",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Clase I",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Clase III",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Clase IV",
+              "correct": false
+            }
+          ],
+          "explanation": "Clase III: pérdida 30-40%, taquicardia, hipotensión, confusión y oliguria.",
+          "number": 78
+        },
+        {
+          "id": "g27b_098",
+          "text": "Tratamiento de elección de la faringoamigdalitis estreptocócica:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Doxiciclina por 5 días",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Amoxicilina por 10 días",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Metronidazol por 7 días",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cotrimoxazol por 5 días",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ciprofloxacino por 7 días",
+              "correct": false
+            }
+          ],
+          "explanation": "Amoxicilina o penicilina por 10 días.",
+          "number": 79
+        },
+        {
+          "id": "g27b_040",
+          "text": "Lactante de 8 meses con llanto intermitente, encoge las piernas y presenta heces en jalea de grosella. Hallazgo ecográfico esperado:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Asa centinela",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Píloro engrosado",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Imagen en diana",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Grano de café",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Doble burbuja",
+              "correct": false
+            }
+          ],
+          "explanation": "La invaginación intestinal muestra imagen en diana o donut.",
+          "number": 80
+        },
+        {
+          "id": "g27b_086",
+          "text": "Medida más efectiva en el edema pulmonar de altura:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Furosemida intravenosa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Descenso inmediato",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Restricción de líquidos",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Antibiótico de amplio espectro",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Morfina intravenosa",
+              "correct": false
+            }
+          ],
+          "explanation": "Descender y dar oxígeno; la nifedipina es coadyuvante.",
+          "number": 81
+        },
+        {
+          "id": "g27b_097",
+          "text": "Tratamiento de la catarata senil que limita la visión:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Pilocarpina tópica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Fotocoagulación láser",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Corticoide tópico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Facoemulsificación",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Trabeculectomía",
+              "correct": false
+            }
+          ],
+          "explanation": "Cirugía por facoemulsificación con lente intraocular.",
+          "number": 82
+        },
+        {
+          "id": "g27b_054",
+          "text": "En la gestante, la bacteriuria asintomática:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Debe tratarse",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "No requiere urocultivo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "No se asocia a pielonefritis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "B y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Se tamiza con urocultivo y debe tratarse porque aumenta el riesgo de pielonefritis.",
+          "number": 83
+        },
+        {
+          "id": "g27b_041",
+          "text": "Alteración metabólica típica de la estenosis hipertrófica del píloro:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Alcalosis hipoclorémica e hipokalémica",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Alcalosis respiratoria aguda",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Acidosis hiperclorémica e hipokalémica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Acidosis respiratoria crónica",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Acidosis con anión gap elevado",
+              "correct": false
+            }
+          ],
+          "explanation": "Los vómitos persistentes producen pérdida de HCl y potasio.",
+          "number": 84
+        },
+        {
+          "id": "g27b_055",
+          "text": "En la técnica IVAA se aplica sobre el cuello uterino:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ácido acético al 5%",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Lugol al 2%",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Hidróxido de potasio",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Azul de toluidina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ácido tricloroacético",
+              "correct": false
+            }
+          ],
+          "explanation": "IVAA: inspección visual con ácido acético, buscando zonas acetoblancas.",
+          "number": 85
+        },
+        {
+          "id": "g27b_037",
+          "text": "Son hallazgos de escarlatina:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Lengua en frambuesa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Manchas de Koplik",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Signo de Pastia",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Lengua en frambuesa y líneas de Pastia son de escarlatina; Koplik es de sarampión.",
+          "number": 86
+        },
+        {
+          "id": "g27b_036",
+          "text": "Niño con fiebre, tos, conjuntivitis y manchas blanquecinas en la mucosa yugal. Diagnóstico más probable:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Sarampión",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Escarlatina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Eritema infeccioso",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Varicela",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Rubéola",
+              "correct": false
+            }
+          ],
+          "explanation": "Las manchas de Koplik son patognomónicas del sarampión.",
+          "number": 87
+        },
+        {
+          "id": "g27b_063",
+          "text": "Edades de aplicación de la vacuna pentavalente en el PAI Bolivia:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "1, 3 y 5 meses",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "6, 12 y 18 meses",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Al nacer, 2 y 4 meses",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "3, 6 y 9 meses",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "2, 4 y 6 meses",
+              "correct": true
+            }
+          ],
+          "explanation": "Pentavalente: 2, 4 y 6 meses.",
+          "number": 88
+        },
+        {
+          "id": "g27b_050",
+          "text": "No forma parte del índice de Bishop:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Altura de la presentación",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Frecuencia de contracciones",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Dilatación cervical",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Borramiento cervical",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Consistencia del cuello",
+              "correct": false
+            }
+          ],
+          "explanation": "Bishop: dilatación, borramiento, consistencia, posición y altura de la presentación.",
+          "number": 89
+        },
+        {
+          "id": "g27b_083",
+          "text": "Relación compresiones-ventilaciones en RCP del adulto:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "3:1",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "30:2",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "30:1",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "15:2",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "5:1",
+              "correct": false
+            }
+          ],
+          "explanation": "30 compresiones por 2 ventilaciones.",
+          "number": 90
+        },
+        {
+          "id": "g27b_043",
+          "text": "Son componentes de la tetralogía de Fallot, excepto:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Coartación de aorta",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Hipertrofia ventricular derecha",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Comunicación interventricular",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cabalgamiento aórtico",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Estenosis pulmonar",
+              "correct": false
+            }
+          ],
+          "explanation": "La coartación de aorta no forma parte de la tetralogía.",
+          "number": 91
+        },
+        {
+          "id": "g27b_099",
+          "text": "Senos paranasales presentes al nacimiento:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Maxilares",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Etmoidales",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Frontales",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Maxilares y etmoidales están al nacer; los frontales se desarrollan después.",
+          "number": 92
+        },
+        {
+          "id": "g27b_047",
+          "text": "Son criterios de Amsel para vaginosis bacteriana, excepto:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Prueba de aminas positiva",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Presencia de seudohifas",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Presencia de células clave",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Flujo homogéneo grisáceo",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "pH mayor de 4.5",
+              "correct": false
+            }
+          ],
+          "explanation": "Las seudohifas corresponden a candidiasis.",
+          "number": 93
+        },
+        {
+          "id": "g27b_021",
+          "text": "Paciente que abre los ojos al dolor, emite palabras inapropiadas y localiza el dolor. Puntaje de Glasgow:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "8",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "11",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "12",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "9",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "10",
+              "correct": true
+            }
+          ],
+          "explanation": "Ocular 2 + verbal 3 + motor 5 = 10.",
+          "number": 94
+        },
+        {
+          "id": "g27b_014",
+          "text": "Fármaco de rescate en la crisis asmática:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Budesonida inhalada",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Montelukast oral",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Teofilina oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Omalizumab",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Salbutamol inhalado",
+              "correct": true
+            }
+          ],
+          "explanation": "Los agonistas beta 2 de acción corta son el tratamiento de rescate.",
+          "number": 95
+        },
+        {
+          "id": "g27b_080",
+          "text": "Mecanismo de acción del omeprazol:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Inhibe la bomba H+/K+ ATPasa",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Bloquea receptores muscarínicos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Estimula las prostaglandinas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Bloquea receptores H2",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Neutraliza el ácido gástrico",
+              "correct": false
+            }
+          ],
+          "explanation": "Inhibidor irreversible de la bomba de protones (Goodman & Gilman).",
+          "number": 96
+        },
+        {
+          "id": "g27b_064",
+          "text": "Vacunas del PAI que se aplican al recién nacido:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "BCG",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Hepatitis B pediátrica",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Pentavalente",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "Al nacer: BCG y hepatitis B pediátrica. La pentavalente inicia a los 2 meses.",
+          "number": 97
+        },
+        {
+          "id": "g27b_069",
+          "text": "Sobre la hidatidosis, es correcto:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "El perro es hospedero definitivo",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "El humano es hospedero definitivo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "El hígado es el órgano más afectado",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "B y C",
+              "correct": false
+            }
+          ],
+          "explanation": "El perro es hospedero definitivo y el humano intermediario accidental; el hígado es lo más afectado.",
+          "number": 98
+        },
+        {
+          "id": "g27b_046",
+          "text": "Esquema de maduración pulmonar fetal en amenaza de parto pretérmino:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Metilprednisolona 1 g IV, tres dosis",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Prednisona 40 mg VO, cinco días",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Betametasona 12 mg IM, dos dosis",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Hidrocortisona 100 mg IV, una dosis",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Dexametasona 4 mg VO, una dosis",
+              "correct": false
+            }
+          ],
+          "explanation": "Betametasona 12 mg IM cada 24 horas por 2 dosis.",
+          "number": 99
+        },
+        {
+          "id": "g27b_004",
+          "text": "Paciente con HBsAg positivo y anti-HBc IgM positivo. ¿Cuál es la interpretación?",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Portador inactivo",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Infección resuelta",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Vacunación previa",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Hepatitis B aguda",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Hepatitis B crónica",
+              "correct": false
+            }
+          ],
+          "explanation": "El anti-HBc IgM indica infección aguda por VHB.",
+          "number": 100
+        },
+        {
+          "id": "g27b_073",
+          "text": "Antídoto de la intoxicación por paracetamol:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Flumazenil",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Deferoxamina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "N-acetilcisteína",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Fisostigmina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Naloxona",
+              "correct": false
+            }
+          ],
+          "explanation": "La N-acetilcisteína repone glutatión.",
+          "number": 101
+        },
+        {
+          "id": "g27b_048",
+          "text": "Tratamiento de elección de la tricomoniasis:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Clotrimazol vaginal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Doxiciclina oral",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Fluconazol oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Metronidazol oral",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Azitromicina oral",
+              "correct": false
+            }
+          ],
+          "explanation": "Metronidazol, tratando también a la pareja.",
+          "number": 102
+        },
+        {
+          "id": "g27b_105",
+          "text": "Son formas de violencia reconocidas en la Ley 348:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Violencia física",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Violencia psicológica",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Violencia económica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "La Ley 348 reconoce 16 formas de violencia, entre ellas física, psicológica y económica.",
+          "number": 103
+        },
+        {
+          "id": "g27b_101",
+          "text": "Tratamiento de elección del delirium tremens:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Naltrexona oral",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Haloperidol intramuscular",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Disulfiram oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Diazepam intravenoso",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Fenitoína intravenosa",
+              "correct": false
+            }
+          ],
+          "explanation": "Las benzodiacepinas son el pilar del tratamiento.",
+          "number": 104
+        },
+        {
+          "id": "g27b_020",
+          "text": "Primer paso en la evaluación primaria del politraumatizado:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #2",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Evaluación neurológica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Control de la hemorragia",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Exposición completa",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Vía aérea con control cervical",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Radiografía cervical",
+              "correct": false
+            }
+          ],
+          "explanation": "ATLS: A, vía aérea con restricción de movimiento cervical.",
+          "number": 105
+        }
+      ]
+    },
+    {
       "id": "sim_oficial_2027_1_105_mix",
       "fecha": "2026-12-03",
       "titulo": "Simulacro Temario Oficial 2027 #1 (105 preguntas · Mezclado)",
