@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "simulacrosGemini": [
     {
       "id": "sim_oficial_2027_3_105_dificil",
@@ -3904,7 +3904,42 @@
           "explanation": "[Básicas · Rouvière 11ª (Anatomía)] Agujero redondo: V2; agujero oval: V3; agujero espinoso (redondo menor): arteria meníngea media.",
           "number": 105
         }
-      ]
+      ],
+      "prefillAnswers": {
+        "g27c_036": 5,
+        "g27c_086": 3,
+        "g27c_032": 4,
+        "g27c_085": 1,
+        "g27c_082": 4,
+        "g27c_026": 3,
+        "g27c_062": 2,
+        "g27c_042": 4,
+        "g27c_081": 3,
+        "g27c_048": 5,
+        "g27c_038": 3,
+        "g27c_024": 3,
+        "g27c_016": 5,
+        "g27c_098": 4,
+        "g27c_035": 3,
+        "g27c_078": 1,
+        "g27c_025": 3,
+        "g27c_005": 2,
+        "g27c_018": 3,
+        "g27c_044": 2,
+        "g27c_067": 2,
+        "g27c_011": 1,
+        "g27c_027": 1,
+        "g27c_080": 4,
+        "g27c_097": 1,
+        "g27c_039": 3,
+        "g27c_020": 3,
+        "g27c_102": 5,
+        "g27c_017": 1,
+        "g27c_014": 4,
+        "g27c_059": 3,
+        "g27c_088": 2
+      },
+      "prefillIndex": 32
     },
     {
       "id": "sim_oficial_2027_2_105_mix",

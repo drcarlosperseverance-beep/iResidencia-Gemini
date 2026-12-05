@@ -113,7 +113,7 @@ main{padding-bottom:6.8rem}
 <div id="toast"></div>
 <script>
 const REPO = 'drcarlosperseverance-beep/iResidencia-Gemini';
-const CACHE_NAME = 'iresidencia-offline-v9';
+const CACHE_NAME = 'iresidencia-offline-v10';
 const IS_APK = /iResidenciaAPK/i.test(navigator.userAgent||'');
 const CAT_ICONS = {0:'📝',1:'🩺',2:'🧬',3:'🏥',4:'👶',5:'🫀',6:'🤰',7:'🚑',8:'👁️',9:'🧠'};
 const DEFAULT_CATS = [
@@ -372,6 +372,18 @@ async function syncAll(showMsg){
         });
         state.questionEdits = mergedEdits;
       }
+      if(Array.isArray(remote.savedQuizzes)){
+        const doneSimIds = new Set(state.history.map(h=>String(h.simId||'')));
+        const bySid = new Map((state.savedQuizzes||[]).map(x=>[String(x.id), x]));
+        remote.savedQuizzes.forEach(rq=>{
+          if(!rq || !rq.id || doneSimIds.has(String(rq.id))) return;
+          const loc = bySid.get(String(rq.id));
+          const rCnt = Object.keys(rq.answers||{}).length;
+          const lCnt = loc ? Object.keys(loc.answers||{}).length : -1;
+          if(!loc || rCnt > lCnt) bySid.set(String(rq.id), rq);
+        });
+        state.savedQuizzes = Array.from(bySid.values());
+      }
     }
     saveLocal(false);
     if(state.pendingSync && state.ghToken) await pushUserSyncToGitHub(true);
@@ -402,6 +414,7 @@ async function pushUserSyncToGitHub(silent, retry){
       deletedHistoryIds:state.deletedHistoryIds.slice(-300),
       deletedSimIds:state.deletedSimIds.slice(-100),
       deletedMarkIds:state.deletedMarkIds.slice(-500),
+      savedQuizzes:state.savedQuizzes.slice(0,20),
       savedCount:state.savedQuizzes.length
     };
     const content=btoa(unescape(encodeURIComponent(JSON.stringify(payload,null,2))));
@@ -546,7 +559,8 @@ async function startGeminiSimulacro(simId){
     }
     if(!qs.length) throw new Error('Descargá el banco offline primero para abrir este simulacro.');
     const chosenMode = state.geminiMode || sim.mode || 'immediate';
-    beginQuiz(sim.titulo, chosenMode, qs, sim.id);
+    const prefill = sim.prefillAnswers ? {answers: sim.prefillAnswers, index: sim.prefillIndex || 0} : null;
+    beginQuiz(sim.titulo, chosenMode, qs, sim.id, prefill);
   }catch(e){ toast(e.message); render(); }
 }
 
@@ -576,9 +590,13 @@ async function startExam(id,name){
   }catch(e){ toast(e.message); render(); }
 }
 
-function beginQuiz(title,mode,questions,customId){
+function beginQuiz(title,mode,questions,customId,prefill){
   const applied=(questions||[]).map(q=>applyQuestionEdit(q));
-  const qz={id:customId||('qz_'+Date.now()),title,mode,questions:applied,index:0,answers:{},checked:{},elapsed:0,status:'ongoing'};
+  const initAns = (prefill && prefill.answers) ? {...prefill.answers} : {};
+  const initChk = {};
+  if(mode==='immediate') Object.keys(initAns).forEach(k=>{ initChk[k]=true; });
+  const initIdx = (prefill && typeof prefill.index==='number') ? Math.min(Math.max(0, prefill.index), Math.max(0, applied.length-1)) : 0;
+  const qz={id:customId||('qz_'+Date.now()),title,mode,questions:applied,index:initIdx,answers:initAns,checked:initChk,elapsed:0,status:'ongoing'};
   state.activeQuiz=qz;
   upsertSavedQuiz(qz);
   startQuizTimer();
