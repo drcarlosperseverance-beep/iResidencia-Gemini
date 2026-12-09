@@ -1,6 +1,3911 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "simulacrosGemini": [
+    {
+      "id": "sim_oficial_2027_7_105_dificil",
+      "fecha": "2026-12-09",
+      "titulo": "Simulacro Temario Oficial 2027 #7 · Difícil (105 preguntas · Mezclado)",
+      "categoria": "Temario 2027 · Nivel Difícil (15/15/15/15/10/10/10/10/5)",
+      "mode": "final",
+      "categories": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "questions": [
+        {
+          "id": "g27g_072",
+          "text": "¿De qué arco faríngeo derivan los músculos de la masticación (masetero, temporal, pterigoideos), el martillo, el yunque y el nervio trigémino (V)?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Sexto arco faríngeo",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Primer arco faríngeo",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Segundo arco faríngeo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cuarto arco faríngeo",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Tercer arco faríngeo",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Langman 15ª (Embriología)] 1° arco (V par): músculos de masticación, milohioideo, martillo y yunque. 2° arco (VII par): músculos de expresión facial, estribo, estilohioideo. 3° arco (IX par): estilofaríngeo. 4° y 6° arcos (X par): músculos faríngeos y laríngeos.",
+          "number": 1
+        },
+        {
+          "id": "g27g_021",
+          "text": "Respecto al aneurisma de aorta abdominal (AAA) infrarrenal asintomático:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "El principal predictor de rotura es el diámetro máximo",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Se recomienda tamizaje ecográfico en varones de 65 a 75 años fumadores",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Todo aneurisma mayor de 3.5 cm requiere cirugía inmediata",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #20: Aneurisma de aorta torácica, femoral y poplítea] El diámetro máximo (y la velocidad de crecimiento >0.5 cm en 6 meses) predice la rotura. La USPSTF indica eco abdominal única en varones 65–75 años que fumaron alguna vez. El umbral quirúrgico electivo es ≥5.5 cm en varones (≥5.0 cm en mujeres), no 3.5 cm.",
+          "number": 2
+        },
+        {
+          "id": "g27g_060",
+          "text": "Puérpera que tras 7 días de tratamiento antibiótico por mastitis puerperal persiste con fiebre y desarrolla una masa mamaria fluctuante de 4 cm confirmada como colección líquida en la ecografía. Conducta indicada además de continuar antibiótico:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Mastectomía subcutánea parcial programada",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Biopsia incisional sin drenaje de la colección",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Administración de bromocriptina por 14 días",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Suspensión del antibiótico y compresas frías locales",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Aspiración eco-guiada repetida o incisión y drenaje",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #23: Mastitis puerperal] El absceso mamario puerperal requiere evacuación del pus mediante aspiración con aguja eco-guiada (primera opción en abscesos <3–5 cm sin necrosis cutánea, repetida si reacumula) o incisión y drenaje quirúrgico si es grande/multiloculado, manteniendo cobertura contra S. aureus.",
+          "number": 3
+        },
+        {
+          "id": "g27g_103",
+          "text": "Paciente con trastorno bipolar tipo I en tratamiento crónico con carbonato de litio acude por poliuria marcada de 5 litros diarios y polidipsia intensa, con sodio sérico de 146 mEq/L y osmolaridad urinaria de 130 mOsm/kg que no aumenta tras desmopresina. Efecto adverso responsable:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hipotiroidismo primario autoinmune",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Glomerulonefritis focal y segmentaria",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Síndrome de secreción inadecuada de ADH",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Síndrome nefrótico de cambios mínimos",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Diabetes insípida nefrogénica por litio",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Psiquiatría #7: Trastorno bipolar] El litio ingresa a las células principales del túbulo colector mediante canales ENaC y reduce la expresión de acuaporina-2, causando resistencia a la ADH (diabetes insípida nefrogénica, ~20–40% de los usuarios crónicos). Se maneja reduciendo dosis si es posible o añadiendo amilorida (bloquea ENaC).",
+          "number": 4
+        },
+        {
+          "id": "g27g_079",
+          "text": "¿Qué protozoo flagelado habita en el duodeno y yeyuno proximal adhiriéndose a las vellosidades mediante un disco suctorio ventral, provocando diarrea malabsortiva fétida sin sangre y esteatorrea?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Balantidium coli",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Entamoeba histolytica",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Cryptosporidium parvum",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Giardia lamblia",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Trichomonas vaginalis",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Atías (Parasitología)] Giardia duodenalis (lamblia) tiene trofozoíto piriforme binucleado con disco suctorio y 4 pares de flagelos; no invade la mucosa (sin sangre ni leucocitos fecales) pero causa atrofia vellositaria y malabsorción de grasas y lactosa. Tratamiento: metronidazol o tinidazol.",
+          "number": 5
+        },
+        {
+          "id": "g27g_083",
+          "text": "Paciente con shock séptico que pese a reanimación adecuada con cristaloides y noradrenalina en dosis altas crecientes (0.4 mcg/kg/min) persiste con PAM de 54 mmHg. ¿Qué segundo vasopresor recomienda añadir la campaña Surviving Sepsis?",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fenilefrina en bolo repetido",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Midodrina por sonda nasogástrica",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Isoproterenol en infusión continua",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Dopamina en dosis altas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Vasopresina en infusión fija",
+              "correct": true
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Interna #98: Sepsis y shock séptico] Surviving Sepsis Campaign: 1ª línea = noradrenalina; 2ª línea = añadir vasopresina (hasta 0.03 UI/min) para elevar PAM o disminuir dosis de noradrenalina, junto con hidrocortisona IV (200 mg/día) si el shock es refractario a vasopresores.",
+          "number": 6
+        },
+        {
+          "id": "g27g_029",
+          "text": "En un paciente adulto al que se descubre incidentalmente un nódulo suprarrenal unilateral de 2.5 cm en una tomografía abdominal (incidentaloma suprarrenal), ¿cuáles pruebas deben solicitarse para descartar funcionalidad hormonal?",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Supresión con 1 mg de dexametasona y metanefrinas",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Prueba de tolerancia oral a glucosa y péptido C",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Relación T3/T4 libre y anticuerpos anti-TPO",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Dosaje de paratohormona intacta y calcitonina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Dosaje de prolactina basal y hormona de crecimiento",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #54: Tumor suprarrenal] Todo incidentaloma suprarrenal requiere descartar producción autónoma de cortisol (supresión nocturna con 1 mg de dexametasona) y feocromocitoma (metanefrinas plasmáticas o urinarias), y añadir relación aldosterona/renina si el paciente tiene hipertensión o hipokalemia.",
+          "number": 7
+        },
+        {
+          "id": "g27g_039",
+          "text": "En un niño de 7 años con glomerulonefritis aguda postestreptocócica que presenta hipertensión arterial moderada, edema palpebral y oliguria, el tratamiento farmacológico inicial de elección para controlar la sobrecarga hídrica y la hipertensión es:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ciclofosfamida oral por 12 semanas",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Prednisona en pulsos intravenosos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Furosemida y restricción hidrosalina",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Inmunoglobulina intravenosa en dosis alta",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Albúmina intravenosa al 20% diaria",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #35: Síndrome nefrítico] La GNPE es autolimitada y su HTA es volumen-dependiente; el pilar terapéutico es restricción de agua/sodio + diuréticos de asa (furosemida) y calcioantagonistas si la HTA persiste. Los corticoides e inmunosupresores NO están indicados en la GNPE típica (salvo formas rápidamente progresivas con semilunas).",
+          "number": 8
+        },
+        {
+          "id": "g27g_003",
+          "text": "Varón alcohólico crónico consulta por dermatitis hiperqueratósica pigmentada simétrica en zonas fotoexpuestas en collar de Casal, diarrea crónica y confusión progresiva. Deficiencia nutricional responsable:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Cobalamina",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Piridoxina",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Riboflavina",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Biotina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Niacina",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #37: Síndromes carenciales de vitaminas y minerales] La pelagra (tríada de las 3 D: dermatitis fotosensible en collar de Casal, diarrea y demencia) se debe a déficit de niacina (vitamina B3) o de su precursor triptófano (también vista en síndrome carcinoide, enfermedad de Hartnup o uso prolongado de isoniazida).",
+          "number": 9
+        },
+        {
+          "id": "g27g_085",
+          "text": "Mujer con crisis de migraña severa refractaria de 80 horas de evolución (status migrañoso) con vómitos incoercibles que ingresa a urgencias. Esquema intravenoso apropiado de rescate y prevención de recurrencia temprana:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Metoclopramida IV, ketorolaco IV y dexametasona IV",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Nitroglicerina IV, furosemida IV y aspirina IV",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Haloperidol IV, atropina IV y amiodarona IV",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Morfina IV, meperidina IV y tramadol IV",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Fenitoína IV, lidocaína IV y bicarbonato IV",
+              "correct": false
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Interna #190: Status migrañoso] En status migrañoso (>72 h) en urgencias: hidratación IV + antagonista dopaminérgico (metoclopramida o proclorperazina IV, con efecto antimigrañoso y antiemético) + AINE IV (ketorolaco) + dexametasona IV dosis única (reduce recurrencia en las siguientes 72 h). Se evitan opioides por riesgo de rebote y cronificación.",
+          "number": 10
+        },
+        {
+          "id": "g27g_093",
+          "text": "¿Qué porcentaje de superficie corporal total con desprendimiento epidérmico establece la diferencia clasificatoria entre Síndrome de Stevens-Johnson (SSJ), superposición SSJ/NET y Necrólisis Epidérmica Tóxica (NET)?",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Menos de 1% es SSJ, 1 a 10% es superposición y más de 10% es NET",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Menos de 10% es SSJ, 10 a 30% es superposición y más de 30% es NET",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Menos de 5% es SSJ, 5 a 15% es superposición y más de 15% es NET",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Menos de 30% es SSJ, 30 a 60% es superposición y más de 60% es NET",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Menos de 20% es SSJ, 20 a 50% es superposición y más de 50% es NET",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #17: Síndrome de Stevens-Johnson] Clasificación clásica del espectro SSJ/NET (generalmente por fármacos: alopurinol, carbamazepina, lamotrigina, sulfas, AINE oxicams): <10% SCT = SSJ; 10–30% = superposición SSJ/NET; >30% = NET (mortalidad 30–40%, manejo en unidad de quemados).",
+          "number": 11
+        },
+        {
+          "id": "g27g_056",
+          "text": "Gestante de 39 semanas con antecedente de cesárea corporal clásica en trabajo de parto presenta súbitamente dolor abdominal desgarrante, cese abrupto de las contracciones uterinas, elevación de la presentación fetal al tacto, palpación superficial de partes fetales y bradicardia fetal. Diagnóstico:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Inversión uterina aguda",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Embolia de líquido amniótico",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Placenta previa oclusiva",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Vasa previa rota",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Rotura uterina",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #24: Hemorragia del primer, segundo y tercer trimestre] La pérdida de la estación fetal (ascenso de la presentación), cese súbito de contracciones, partes fetales palpables bajo piel y sufrimiento fetal agudo en útero cicatricial definen rotura uterina. La cesárea corporal clásica tiene mucho mayor riesgo de rotura (~4–9%) que la segmentaria transversa (<1%).",
+          "number": 12
+        },
+        {
+          "id": "g27g_077",
+          "text": "En la patogenia del infarto agudo de miocardio, ¿en qué momento tras la oclusión coronaria completa aparece el mayor riesgo de rotura de la pared libre ventricular o del tabique interventricular debido al máximo reblandecimiento por infiltrado de macrófagos y tejido de granulación?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Entre los meses 3 y 6",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Dentro de las primeras 4 horas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Entre los días 3 y 7",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Después de la sexta semana",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Entre las horas 12 y 24",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Robbins 11ª (Patología)] Cronología anatomopatológica de Robbins: 0–4 h sin cambios microscópicos claros; 12–24 h necrosis coagulativa y neutrófilos; días 3–7 fagocitosis por macrófagos con pared máxima debilidad (pico de rotura de pared libre, CIV y rotura papilar); 2–8 semanas cicatriz fibrosa colágena (aneurisma ventricular tardío).",
+          "number": 13
+        },
+        {
+          "id": "g27g_088",
+          "text": "Paciente rescatado de incendio domiciliario presenta quemaduras faciales, vibrisas nasales chamuscadas, esputo carbonáceo y disfonía progresiva con estridor incipiente. Prioridad absoluta inicial:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Aplicación inmediata de sulfadiazina de plata en cara y cuello",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Nebulización con salbutamol y observación en sala general",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Oxigenoterapia con cánula nasal y reevaluación en 4 horas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Traqueostomía de rutina sin intentar intubación orotraqueal",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Intubación endotraqueal precoz antes de que progrese el edema laríngeo",
+              "correct": true
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Quemaduras] Quemaduras faciales, vello nasal quemado, hollín en orofaringe, esputo carbonáceo, disfonía o estridor indican lesión térmica inhalatoria de vía aérea superior: el edema evoluciona rápido y cierra la glotis en horas, haciendo imposible intubar después; la intubación precoz con tubo de buen calibre es prioritaria.",
+          "number": 14
+        },
+        {
+          "id": "g27g_005",
+          "text": "Mujer de 27 años con amenorrea secundaria de 8 meses tras dos legrados uterinos por aborto incompleto. Presenta prueba de embarazo negativa, FSH normal, prolactina normal y ausencia de sangrado tras prueba de estrógeno más progestágeno. Diagnóstico más probable:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Insuficiencia ovárica prematura",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Hiperplasia suprarrenal tardía",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Hipopituitarismo posparto",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Síndrome de Asherman",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Síndrome de ovario poliquístico",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #50: Amenorrea] La falta de sangrado tras un ciclo completo de estrógenos + progestágenos (prueba estrógeno-progestágeno negativa) con gonadotropinas normales localiza el problema en el tracto de salida/endometrio: sinequias intrauterinas (síndrome de Asherman), confirmadas por histeroscopia.",
+          "number": 15
+        },
+        {
+          "id": "g27g_065",
+          "text": "Según la Guía Nacional de Zika en Bolivia, el período de mayor riesgo de malformaciones congénitas graves (microcefalia, calcificaciones subcorticales, ventriculomegalia) ocurre cuando la gestante adquiere la infección durante:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "La fase expulsiva del trabajo de parto",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "El periodo preconcepcional de un año antes",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "El puerperio inmediato durante la lactancia",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "El primer trimestre del embarazo",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Las últimas cuatro semanas antes del parto",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #7: Guía Nacional de Zika (Doc. 414)] Aunque el Zika puede transmitirse en cualquier trimestre, la infección en el primer trimestre (organogénesis cerebral) conlleva el riesgo más alto de síndrome congénito grave por Zika (microcefalia severa, lisencefalia, alteraciones oculares y artrogriposis).",
+          "number": 16
+        },
+        {
+          "id": "g27g_063",
+          "text": "En Bolivia, una persona que recibió previamente un esquema completo documentado de vacunación antirrábica sufre una nueva mordedura por perro sospechoso 1 año después. Conducta profiláctica según norma:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Reiniciar esquema de 5 dosis más suero antirrábico",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Administrar suero antirrábico sin vacuna de refuerzo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Dos refuerzos de vacuna días 0 y 3 sin suero",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Aplicar vacuna antirrábica en los días 14 y 28",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Omitir vacuna y suero por inmunidad permanente",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #4: Norma Nacional de Profilaxis para Rabia (Pub. 268)] En pacientes previamente vacunados con esquema completo, ante nueva reexposición solo se realiza lavado de herida + 2 dosis de refuerzo de vacuna en cultivo celular (días 0 y 3) y NO se administra inmunoglobulina/suero antirrábico (inhibiría la respuesta anamnésica rápida).",
+          "number": 17
+        },
+        {
+          "id": "g27g_082",
+          "text": "Varón de 74 años con estado hiperosmolar hiperglucémico (glucemia 920 mg/dL, sodio medido 132 mEq/L, potasio 3.1 mEq/L, pH 7.34, osmolaridad 342 mOsm/kg). ¿Cuál es el sodio sérico corregido aproximado y la primera prioridad antes de iniciar insulina?",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Sodio corregido ~135 mEq/L; restringir líquidos por hiponatremia real",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Sodio corregido ~160 mEq/L; dar bicarbonato y furosemida intravenosa",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Sodio corregido ~120 mEq/L; dar solución hipertónica al 3% e insulina",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Sodio corregido ~132 mEq/L; iniciar bolo alto de insulina regular inmediatamente",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Sodio corregido ~145 mEq/L; reponer volumen y potasio antes de insulina",
+              "correct": true
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Interna #40: Coma hiperosmolar] Sodio corregido = Na medido + 1.6 × [(Glucosa - 100) / 100] = 132 + 1.6 × 8.2 ≈ 145 mEq/L (hipernatremia real oculta por translocación osmótica). Y con K+ <3.3 mEq/L (aquí 3.1), NUNCA se inicia insulina antes de reponer potasio y volumen por riesgo de arritmia mortal por hipokalemia.",
+          "number": 18
+        },
+        {
+          "id": "g27g_105",
+          "text": "Varón con alcoholismo crónico deja de beber hace 18 horas y presenta temblor distal, sudoración, ansiedad y una crisis convulsiva tónico-clónica generalizada breve, permaneciendo lúcido y orientado tras el episodio. Respecto a las convulsiones por abstinencia alcohólica, es correcto:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Suelen aparecer entre las 6 y 48 horas del último consumo y se tratan con benzodiacepinas",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Aparecen exclusivamente a partir del séptimo día de abstinencia y se tratan con fenitoína",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Indican siempre delirium tremens establecido y requieren haloperidol intravenoso",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Psiquiatría #9: Consumo perjudicial de alcohol y drogas] Cronología de abstinencia alcohólica: 6–24 h síntomas leves (temblor, ansiedad, taquicardia); 6–48 h convulsiones por abstinencia (tratamiento: benzodiacepinas, NO fenitoína); 12–48 h alucinosis alcohólica (sensorio claro); 48–96 h delirium tremens (desorientación grave, agitación, inestabilidad autonómica).",
+          "number": 19
+        },
+        {
+          "id": "g27g_008",
+          "text": "Respecto al síndrome mononucleósico por virus de Epstein-Barr, es correcto:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "La prueba de anticuerpos heterófilos puede ser negativa en la primera semana",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "La rotura esplénica traumática es una complicación temida en las primeras semanas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "La linfocitosis atípica se compone principalmente de linfocitos B infectados",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #90: Síndrome mononucleósico] Los anticuerpos heterófilos (Monospot) pueden dar falsos negativos la 1ª semana y en menores de 4 años; la esplenomegalia obliga a evitar deportes de contacto 3–4 semanas. Trampa en C: el VEB infecta linfocitos B (receptor CD21), pero los linfocitos ATÍPICOS (células de Downey) en sangre periférica son linfocitos T CD8 citotóxicos reactivos.",
+          "number": 20
+        },
+        {
+          "id": "g27g_004",
+          "text": "Mujer de 58 años con bocio multinodular tóxico de larga data presenta hipertiroidismo bioquímico y síntomas compresivos traqueales moderados (disnea al elevar los brazos con signo de Pemberton positivo). Tratamiento definitivo de elección:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Metimazol crónico a dosis bajas",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ablación percutánea con etanol",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Levotiroxina supresora de TSH",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Yodo radiactivo en dosis repetidas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Tiroidectomía tras eutiroidismo",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #43: Bocio] Aunque el yodo radiactivo sirve para bocio multinodular tóxico pequeño, cuando existen síntomas compresivos (signo de Pemberton por extensión retroesternal) o sospecha de malignidad, el tratamiento de elección es la cirugía tras llevar a la paciente a eutiroidismo.",
+          "number": 21
+        },
+        {
+          "id": "g27g_090",
+          "text": "Paciente de 55 años presenta paro cardiorrespiratorio extrahospitalario presenciado, se logra retorno de la circulación espontánea (RCE) tras 12 minutos, pero permanece en coma sin obedecer órdenes. Sobre los cuidados posparo cardiaco según AHA, es correcto:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Mantener hiperoxia al 100% durante 48 horas y glucemia menor de 80 mg/dL",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Control dirigido de temperatura evitando fiebre, SpO2 entre 92 y 98% y evaluar coronariografía",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Administrar lidocaína profiláctica y bicarbonato rutinario a todos los pacientes",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Reanimación] Cuidados posparo AHA: titular O2 para evitar hiperoxia tóxica (meta SpO2 92–98%), mantener normocapnia (PaCO2 35–45 mmHg), PAM ≥65 mmHg, control dirigido de temperatura (32–37.5 °C previniendo estrictamente fiebre >37.7 °C) y ECG de 12 derivaciones inmediato para angiografía coronaria si hay IAMCEST.",
+          "number": 22
+        },
+        {
+          "id": "g27g_020",
+          "text": "Paciente de 45 años con nódulo tiroideo de 2.4 cm cuya punción aspiración con aguja fina (PAAF) se reporta como neoplasia folicular (Bethesda IV). ¿Por qué la PAAF no permite diferenciar entre adenoma folicular benigno y carcinoma folicular?",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Porque el carcinoma folicular se confirma mediante calcitonina sérica basal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Porque la malignidad exige demostrar invasión capsular o vascular histológica",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Porque los nódulos foliculares mayores de 2 cm corresponden a carcinoma anaplásico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Porque la citología detecta cuerpos de psamoma del carcinoma medular",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Porque el carcinoma folicular carece de células foliculares en el aspirado",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #17: Cáncer del tiroides] En el carcinoma papilar el diagnóstico es citológico (núcleos en ojo de la huérfana Annie, hendiduras, pseudoinclusiones). En cambio, el carcinoma folicular tiene células indistinguibles del adenoma folicular y requiere arquitectura histológica completa (hemitiroidectomía/lobectomía) para comprobar invasión capsular o angioinvasión.",
+          "number": 23
+        },
+        {
+          "id": "g27g_094",
+          "text": "Paciente de 34 años presenta nódulo palpebral superior firme, indoloro y sin eritema de 6 semanas de evolución, alejado del borde libre palpebral. Respecto a su fisiopatología, se trata de:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Quiste dermoide congénito de la cola de la ceja",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Obstrucción infecciosa aguda del saco lagrimal",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Carcinoma basocelular ulcerado del borde palpebral inferior",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Infección aguda purulenta por Staphylococcus aureus de glándula de Zeiss",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Inflamación granulomatosa crónica estéril de una glándula de Meibomio",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #20: Chalazión] Chalazión = inflamación lipogranulomatosa crónica INDOLORA por obstrucción de glándula de Meibomio (manejo: compresas tibias; si persiste, incisión y curetaje o triamcinolona intralesional). Orzuelo = infección aguda DOLOROSA estafilocócica (externo: Zeiss/Moll; interno: Meibomio). Si un chalazión recurre en ancianos en el mismo sitio, biopsiar para descartar carcinoma sebáceo.",
+          "number": 24
+        },
+        {
+          "id": "g27g_041",
+          "text": "Recién nacido de término con antecedente de asfixia perinatal severa (pH de cordón 6.95, Apgar 2 a los 5 minutos y encefalopatía hipóxico-isquémica moderada). ¿Qué intervención neuroprotectora iniciada dentro de las primeras 6 horas de vida reduce la muerte y la parálisis cerebral?",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Infusión profiláctica de dexametasona a altas dosis",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Administración de manitol intravenoso cada 6 horas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Hipotermia terapéutica controlada a 33.5 °C por 72 horas",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Oxigenoterapia al 100% continua por 48 horas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Hiperventilación mecánica para mantener PaCO2 menor de 25 mmHg",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #45: Asfixia neonatal] La hipotermia terapéutica corporal total o cefálica selectiva (33–34 °C durante 72 h, iniciada antes de las 6 horas de vida en neonatos ≥35–36 sem con EHI moderada-grave) es el único tratamiento con evidencia sólida de mejorar la sobrevida sin discapacidad neurológica.",
+          "number": 25
+        },
+        {
+          "id": "g27g_013",
+          "text": "Varón de 62 años con enfermedad renal crónica estadio 4 (TFGe 22 mL/min) presenta hemoglobina de 9.2 g/dL normocítica normocrómica, ferritina de 28 ng/mL y saturación de transferrina de 14%. Conducta inicial antes de iniciar eritropoyetina:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Transfundir dos unidades de glóbulos rojos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Iniciar eritropoyetina a dosis máxima",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Reponer hierro hasta corregir depósitos",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Administrar vitamina B12 intramuscular diaria",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Realizar biopsia de médula ósea",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #166: Insuficiencia renal crónica] Los agentes estimulantes de eritropoyesis (EPO) fallan si hay déficit de hierro (ferritina <100–200 ng/mL o TSAT <20% en ERC). Siempre se corrige primero la ferropenia; la meta de Hb con EPO en ERC es 10–11.5 g/dL (normalizar >13 g/dL aumenta eventos trombóticos y mortalidad).",
+          "number": 26
+        },
+        {
+          "id": "g27g_058",
+          "text": "Gestante de 31 semanas con contracciones uterinas regulares, dilatación de 3 cm y borramiento del 80% sin corioamnionitis ni sufrimiento fetal. ¿Cuál es el objetivo principal real de administrar tocolíticos por 48 horas?",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Aumentar el peso fetal en al menos 500 gramos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Completar corticoides antenatales y traslado terciario",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Prevenir la infección intrauterina ascendente",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Reemplazar la indicación de corticoides antenatales",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Detener el embarazo hasta alcanzar las 39 semanas",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #26: Parto prematuro] Los tocolíticos (nifedipino, indometacina <32 sem, atosibán) no prolongan el embarazo por semanas ni reducen por sí solos la mortalidad perinatal; su valor real es retrasar el parto ~48 horas para completar el esquema de corticoides antenatales, sulfato de magnesio neuroprotector y trasladar a un centro con UCIN.",
+          "number": 27
+        },
+        {
+          "id": "g27g_086",
+          "text": "Paciente que ingiere intencionalmente gran cantidad de ácido acetilsalicílico (salicilatos) hace 4 horas ingresa con tinnitus, taquipnea intensa, fiebre y confusión. ¿Qué patrón gasométrico clásico caracteriza la intoxicación moderada-grave por salicilatos en adultos?",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Acidosis metabólica hiperclorémica con AG normal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Acidosis respiratoria pura con bicarbonato normal",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Alcalosis respiratoria y acidosis metabólica AG alto",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Alcalosis respiratoria pura sin alteración metabólica",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Alcalosis metabólica hipoclorémica con hipoventilación",
+              "correct": false
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Toxicología] Los salicilatos estimulan directamente el centro respiratorio bulbar (alcalosis respiratoria precoz) y desacoplan la fosforilación oxidativa acumulando lactato y cetoácidos (acidosis metabólica con AG elevado). Tratamiento: alcalinización urinaria con bicarbonato de sodio IV (atrapamiento iónico) y hemodiálisis en casos graves.",
+          "number": 28
+        },
+        {
+          "id": "g27g_071",
+          "text": "¿Qué estructura anatómica atraviesa el diafragma por el hiato aórtico a nivel de T12 junto con la arteria aorta descendente?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Vena cava inferior y nervio frénico derecho",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Esófago y ramas gástricas izquierdas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Nervios esplácnicos menores y cadena simpática",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Nervio vago derecho e izquierdo",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Conducto torácico y vena ácigos",
+              "correct": true
+            }
+          ],
+          "explanation": "[Básicas · Rouvière 11ª (Anatomía)] Regla clásica de niveles diafragmáticos: T8 (vena cava inferior + nervio frénico derecho), T10 (esófago + troncos vagales), T12 (aorta + conducto torácico + vena ácigos).",
+          "number": 29
+        },
+        {
+          "id": "g27g_026",
+          "text": "Varón adulto joven con antecedente de criptorquidia unilateral operada tardíamente a los 9 años. Respecto al impacto de la orquidopexia sobre el riesgo de cáncer testicular, es correcto:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Facilita la detección precoz por autoexploración pero no elimina completamente el riesgo",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Elimina por completo el riesgo de cáncer testicular en ambos testículos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Aumenta el riesgo de seminoma en el testículo contralateral sano",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #35: Criptorquidia] La criptorquidia aumenta el riesgo de cáncer testicular (especialmente seminoma) tanto en el testículo no descendido como en menor grado en el contralateral. La orquidopexia temprana (<18 meses) reduce parcialmente el riesgo y permite palparlo en el escroto, pero NO lo lleva a cero.",
+          "number": 30
+        },
+        {
+          "id": "g27g_033",
+          "text": "Respecto al calendario de vacunación en un niño con infección por VIH y recuento de linfocitos CD4 gravemente disminuido (<15%):",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "La vacuna BCG está contraindicada",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "La vacuna SRP está contraindicada en inmunosupresión severa",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "La pentavalente y neumocócica pueden aplicarse con seguridad",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #10: Infecciones por HIV] Las vacunas inactivadas/conjugadas (pentavalente, IPV, neumococo, hepatitis B) son seguras en VIH. Las vacunas vivas atenuadas (BCG, OPV, y SRP/fiebre amarilla cuando hay inmunosupresión severa con CD4 <15%) están contraindicadas.",
+          "number": 31
+        },
+        {
+          "id": "g27g_059",
+          "text": "En una gestante de 37 semanas con feto único en presentación podálica franca, líquido amniótico normal y sin contraindicaciones obstétricas, el procedimiento que reduce la necesidad de cesárea es:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Inducción inmediata del trabajo de parto con misoprostol",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Versión cefálica externa bajo control ecográfico y tocolisis",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Aplicación electiva de vacuum sobre el polo pelviano",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Rotura artificial precoz de membranas en consultorio",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Versión interna podálica intraparto de rutina",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #27: Presentaciones fetales anómalas] La versión cefálica externa (VCE) a partir de las 37 semanas (previo control de bienestar fetal y tocolítico como terbutalina/nifedipino, más Ig anti-D si es Rh negativa) tiene ~50–60% de éxito y disminuye significativamente las cesáreas por presentación podálica.",
+          "number": 32
+        },
+        {
+          "id": "g27g_024",
+          "text": "Paciente con fractura cerrada de tibia derecha presenta 8 horas después dolor intenso que no cede con morfina, dolor exacerbado a la extensión pasiva de los dedos y presión intracompartimental medida de 38 mmHg (presión diastólica de 64 mmHg). Conducta inmediata:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fasciotomía descompresiva de emergencia",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Elevación del miembro por encima del corazón y hielo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Anticoagulación con heparina de bajo peso molecular",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Aumento de dosis de morfina y control en 6 horas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Angiografía femoral previa a cualquier decisión",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #28: Fracturas expuestas] Presión intracompartimental >30 mmHg o diferencia Delta-P (PA diastólica - PIC) <30 mmHg (aquí 64 - 38 = 26 mmHg) confirma síndrome compartimental agudo. Se retira todo vendaje/yeso, se mantiene extremidad a nivel del corazón (no elevada) y se realiza fasciotomía urgente de los 4 compartimentos.",
+          "number": 33
+        },
+        {
+          "id": "g27g_035",
+          "text": "Lactante de 11 meses con rinorrea hialina, congestión nasal y febrícula de 2 días, sin dificultad respiratoria ni otalgia. Respecto al manejo farmacológico del resfrío común en menores de 2 años, es correcto:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Los antitusivos y descongestivos orales combinados están recomendados para evitar otitis",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "El lavado nasal salino y el manejo sintomático de la fiebre son las medidas indicadas",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "La amoxicilina profiláctica acorta la duración de la rinorrea viral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #17: Resfrío común] En menores de 2 años (y en general menores de 4–6 años), los descongestivos, antihistamínicos y antitusivos de venta libre están contraindicados por riesgo de toxicidad neurológica/cardiaca sin beneficio comprobado; tampoco se dan antibióticos en resfrío viral.",
+          "number": 34
+        },
+        {
+          "id": "g27g_022",
+          "text": "Niño de 6 años con arco plantar aplanado al ponerse de pie, pero al pedirle que se pare en puntas de pies (prueba de Jack/puntas) el arco plantar reaparece y el retropié corrige de valgo a varo, sin dolor. Conducta adecuada:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Solicitar tomografía de tarso por sospecha de coalición tarsal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Indicar osteotomía calcánea correctiva temprana",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Inmovilizar con yeso corrector durante 6 semanas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Tranquilizar a los padres y usar calzado normal flexible",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Colocar botines ortopédicos rígidos con barra de Denis Browne",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #21: Pie plano] Es un pie plano flexible fisiológico asintomático (muy común en la infancia y suele corregir antes de los 8–10 años). NO requiere plantillas rígidas ni zapatos ortopédicos (no modifican la evolución natural). Si el pie plano es RÍGIDO o doloroso en un adolescente, entonces sí se estudia coalición tarsal.",
+          "number": 35
+        },
+        {
+          "id": "g27g_018",
+          "text": "En el reparo laparoscópico de hernias inguinales, el triángulo del dolor (donde está prohibido colocar grapas o tackers por riesgo de neuralgia crónica) contiene los siguientes nervios, excepto:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Nervio femoral",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Nervio femorocutáneo lateral",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Rama femoral del nervio genitofemoral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Nervio pudendo interno",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Rama genital del nervio genitofemoral",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #11: Hernias, eventraciones y evisceraciones] En el triángulo del dolor (lateral a vasos espermáticos y debajo del tracto iliopúbico) discurren el femorocutáneo lateral, el genitofemoral y el femoral. En el triángulo de la muerte (entre conducto deferente y vasos espermáticos) pasan los vasos ilíacos externos. El pudendo es pélvico profundo.",
+          "number": 36
+        },
+        {
+          "id": "g27g_092",
+          "text": "Varón de 65 años presenta vesículas agrupadas sobre base eritematosa en frente derecha y en la punta de la nariz (signo de Hutchinson). Sobre este hallazgo, es correcto:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Indica afectación del nervio facial periférico sin compromiso ocular",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Contraindica el uso de antivirales sistémicos por riesgo retiniano",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Traduce compromiso nasociliar con alto riesgo ocular y exige valoración oftalmológica urgente",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #13: Herpes zóster] El signo de Hutchinson (vesículas en la punta o ala nasal) traduce compromiso del nervio nasociliar (V1), que inerva también la córnea y el globo ocular; predice herpes zóster oftálmico (>70%) y obliga a iniciar antiviral sistémico (valaciclovir/aciclovir) y evaluación oftalmológica inmediata.",
+          "number": 37
+        },
+        {
+          "id": "g27g_030",
+          "text": "Paciente con cálculo ureteral distal de 5 mm sin fiebre, sin insuficiencia renal y con dolor controlado con analgésicos. ¿Qué fármaco facilita la expulsión espontánea del cálculo (terapia médica expulsiva)?",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Furosemida",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Finasteride",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Tamsulosina",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Citrato de magnesio",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Oxibutinina",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #56: Urolitiasis] Los cálculos <5 mm pasan solos en >70–80% y los de 5–10 mm en uréter distal se benefician de alfabloqueantes (tamsulosina 0.4 mg/día), que relajan el músculo liso del uréter distal y aceleran la expulsión. Los AINE son primera línea para el dolor del cólico renal.",
+          "number": 38
+        },
+        {
+          "id": "g27g_002",
+          "text": "Paciente de 18 años diagnosticado con fiebre reumática aguda y carditis leve con insuficiencia mitral residual confirmada por ecocardiografía. ¿Durante cuánto tiempo mínimo debe recibir profilaxis secundaria con penicilina benzatínica?",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Tres años o hasta los 18 años de edad",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Diez años o hasta los 21 años de edad",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Dos años tras normalizar reactantes",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Diez años o hasta los 40 años de edad",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Cinco años o hasta los 21 años de edad",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #8: Enfermedad reumática activa] Guías AHA de profilaxis secundaria: sin carditis = 5 años o hasta los 21 años (lo que sea más largo); carditis sin secuela valvular = 10 años o hasta los 21 años; carditis con enfermedad valvular residual = 10 años o hasta los 40 años (a veces de por vida).",
+          "number": 39
+        },
+        {
+          "id": "g27g_025",
+          "text": "Respecto a la fractura de Maisonneuve del miembro inferior, es correcto:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Asocia lesión del ligamento deltoideo o maléolo medial con fractura proximal del peroné",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Corresponde a una fractura estable infrasindesmal tipo Weber A",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Se trata de elección con vendaje elástico y carga inmediata",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #30: Luxofractura del tobillo] En la fractura de Maisonneuve (mecanismo de pronación-rotación externa), la fuerza desgarra la sindesmosis y la membrana interósea y fractura el tercio PROXIMAL del peroné; es una lesión gravemente inestable (Weber C alta) que exige siempre palpar la cabeza del peroné en todo trauma de tobillo y fijación quirúrgica de la sindesmosis.",
+          "number": 40
+        },
+        {
+          "id": "g27g_036",
+          "text": "Lactante de 4 meses con hepatomegalia marcada, retraso del crecimiento, hipoglucemia severa en ayuno corto (3 horas), acidosis láctica, hiperuricemia e hiperlipidemia (cara de muñeca). Glucogenosis más probable:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Enfermedad de von Gierke tipo I",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Enfermedad de Gaucher tipo I",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Enfermedad de McArdle tipo V",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Enfermedad de Pompe tipo II",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Enfermedad de Tay-Sachs",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #25: Hepatomegalia] Glucogenosis tipo I (von Gierke, déficit de glucosa-6-fosfatasa): hipoglucemia grave en ayuno corto + acidosis láctica + hiperuricemia + hipertrigliceridemia + hepatomegalia masiva. Pompe (tipo II) causa cardiomegalia e hipotonía severa; McArdle (tipo V) calambres musculares en esfuerzo sin hipoglucemia.",
+          "number": 41
+        },
+        {
+          "id": "g27g_078",
+          "text": "¿Cuál de los siguientes bacilos gramnegativos es intrínsecamente móvil en forma de sacacorchos, oxidasa positivo, curvo y produce enterocolitis invasiva asociada a aves mal cocidas y al desarrollo posterior de síndrome de Guillain-Barré?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Campylobacter jejuni",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Shigella dysenteriae",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Yersinia enterocolitica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Vibrio parahaemolyticus",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Salmonella enteritidis",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Murray 10ª (Microbiología)] Campylobacter jejuni (bacilo curvo en alas de gaviota, microaerofílico, crece a 42 °C, oxidasa positivo) es la causa bacteriana más común de diarrea inflamatoria y el principal antecedente infeccioso del síndrome de Guillain-Barré (por mimetismo molecular con gangliósidos GM1).",
+          "number": 42
+        },
+        {
+          "id": "g27g_037",
+          "text": "Niño de 4 años con fiebre alta, convulsión febril al inicio del cuadro y deposiciones escasas con moco, sangre y pujo intenso (disentería aguda). Agente bacteriano invasor más frecuente en pediatría y tratamiento oral de primera línea según OMS:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Entamoeba coli y nitazoxanida",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Cryptosporidium y metronidazol",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Shigella spp. y ciprofloxacino",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Giardia lamblia y albendazol",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Vibrio cholerae y eritromicina",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #26: Síndrome disentérico] Shigella (especialmente S. flexneri y S. sonnei) es la principal causa de disentería bacteriana en niños y se asocia característicamente a convulsiones por neurotoxicidad/fiebre. OMS recomienda ciprofloxacino (o azitromicina/ceftriaxona si hay resistencia).",
+          "number": 43
+        },
+        {
+          "id": "g27g_070",
+          "text": "En un ensayo clínico aleatorizado, un fármaco nuevo reduce la mortalidad de 20% en el grupo placebo a 15% en el grupo tratado. ¿Cuál es el Número Necesario a Tratar (NNT) para evitar una muerte?",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "5",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "4",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "20",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "15",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "25",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Epidemiología básica] Reducción Absoluta del Riesgo (RAR) = 20% - 15% = 5% (0.05). NNT = 1 / RAR = 1 / 0.05 = 20 pacientes. (Ojo: no confundir con Reducción Relativa del Riesgo = 5/20 = 25%).",
+          "number": 44
+        },
+        {
+          "id": "g27g_100",
+          "text": "Niño de 2 años que ayer tuvo un episodio súbito de tos y atragantamiento mientras comía maní presenta hoy sibilancias unilaterales persistentes en hemitórax derecho e hiperinsuflación localizada derecha en radiografía espiratoria. Estudio diagnóstico y terapéutico definitivo:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Espirometría con broncodilatador",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Broncoscopia rígida",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Toracocentesis diagnóstica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Lavado gástrico con sonda",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Endoscopia digestiva alta",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #52: Cuerpo extraño en vía aérea] La broncoscopia rígida bajo anestesia general es el estándar de oro diagnóstico y terapéutico para extracción de cuerpos extraños en vía aérea pediátrica (el bronquio principal derecho es el más afectado por ser más ancho, corto y vertical; el maní suele ser radiolúcido y produce atrapamiento aéreo unilateral por mecanismo valvular).",
+          "number": 45
+        },
+        {
+          "id": "g27g_095",
+          "text": "Lactante de 10 meses consulta porque los padres notan desviación intermitente de un ojo hacia adentro y en el examen el reflejo corneal de Hirschberg es asimétrico con leucocoria en el ojo desviado. ¿Qué patología mortal debe descartarse de inmediato con fondo de ojo?",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Conjuntivitis alérgica vernal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Pterigión nasal congénito",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Catarata senil nuclear",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Retinoblastoma",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Astigmatismo hipermetrópico leve",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #23: Estrabismo] Todo niño con leucocoria (reflejo pupilar blanco) o estrabismo nuevo persistente requiere oftalmoscopia directa/reflejo rojo inmediato y derivación urgente para descartar retinoblastoma (tumor intraocular maligno más frecuente en la infancia, mutación del gen RB1).",
+          "number": 46
+        },
+        {
+          "id": "g27g_019",
+          "text": "Mujer de 57 años operada de colecistectomía laparoscópica por colelitiasis cuyo informe anatomopatológico revela incidentalmente un adenocarcinoma de vesícula biliar que invade la capa muscular (estadio T1b). Conducta oncológica estándar:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Vigilancia ecográfica semestral con CA 19-9",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Resección quirúrgica de los puertos laparoscópicos",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Resección hepática IVb-V con linfadenectomía hiliar",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Quimioterapia neoadyuvante y trasplante hepático",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Radioterapia externa abdominal adyuvante",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #14: Cáncer de vesícula y vías biliares] En cáncer vesicular incidental: Tis y T1a (limitado a lámina propia) quedan curados con la colecistectomía simple si el margen cístico es negativo. Desde T1b (invasión muscular) en adelante existe alto riesgo de metástasis ganglionar y hepática local, por lo que requiere colecistectomía radical extendida (segmentos IVb–V + linfadenectomía del hilio hepático).",
+          "number": 47
+        },
+        {
+          "id": "g27g_009",
+          "text": "Paciente con VIH (CD4 75/mm³) ingresa con disnea progresiva, tos seca, infiltrados intersticiales bilaterales, LDH elevada y PaO2 arterial de 58 mmHg respirando aire ambiente por neumonía por Pneumocystis jirovecii. Además de cotrimoxazol intravenoso, ¿qué fármaco coadyuvante sistémico reduce la mortalidad?",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Inmunoglobulina intravenosa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Metilprednisolona intravenosa",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Azitromicina intravenosa",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Ganciclovir intravenoso",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Anfotericina B intravenosa",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #117: Neumonías en inmunosuprimidos] En neumonía por P. jirovecii moderada a grave (PaO2 <70 mmHg o gradiente A-a ≥35 mmHg), añadir corticoides sistémicos (prednisona 40 mg c/12 h VO o metilprednisolona IV con descenso en 21 días) reduce la inflamación alveolar al lisarse el hongo y disminuye significativamente la falla respiratoria y la mortalidad.",
+          "number": 48
+        },
+        {
+          "id": "g27g_012",
+          "text": "Varón de 56 años con ERGE de 12 años cuya endoscopia muestra metaplasia intestinal columnar de 4 cm en esófago distal (esófago de Barrett) sin displasia en las biopsias. Conducta recomendada:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "IBP diario y endoscopia cada 3 a 5 años",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Suspensión de IBP y control clínico anual",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Ablación endoscópica por radiofrecuencia",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Esofagectomía distal profiláctica temprana",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Biopsias endoscópicas cada 3 meses",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #152: Reflujo gastroesofágico] En Barrett sin displasia se mantiene IBP diario y vigilancia endoscópica cada 3–5 años. La ablación por radiofrecuencia se indica en displasia de bajo o alto grado; la esofagectomía se reserva para adenocarcinoma invasor.",
+          "number": 49
+        },
+        {
+          "id": "g27g_073",
+          "text": "En el ciclo cardiaco normal, el cierre de las válvulas auriculoventriculares (mitral y tricúspide) produce el primer ruido cardiaco (S1) y marca el inicio exacto de:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Relajación ventricular isovolumétrica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Contracción auricular presistólica",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Contracción ventricular isovolumétrica",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Llenado ventricular rápido",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Eyección ventricular rápida",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Guyton 15ª (Fisiología)] Cuando la presión ventricular supera la auricular se cierran las válvulas AV (S1) y comienza la contracción isovolumétrica (ambas válvulas cerradas, presión sube bruscamente sin cambio de volumen) hasta que supera la presión aórtica/pulmonar y abre las semilunares. El cierre de las semilunares genera S2 e inicia la relajación isovolumétrica.",
+          "number": 50
+        },
+        {
+          "id": "g27g_057",
+          "text": "En el registro cardiotocográfico intraparto (clasificación de 3 categorías de NICHD), ¿qué hallazgos definen un trazado Categoría I (normal, fuertemente predictivo de estado ácido-base fetal normal)?",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "FCF basal entre 110 y 160 lpm",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Variabilidad moderada de 6 a 25 lpm",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Ausencia de desaceleraciones tardías o variables",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #25: Parto vaginal eutócico y distócico] Categoría I cumple TODOS: basal 110–160, variabilidad moderada (6–25), ausencia de desaceleraciones tardías y variables (puede haber o no aceleraciones o desaceleraciones tempranas). Categoría III: variabilidad ausente + desaceleraciones tardías/variables recurrentes o bradicardia, o patrón sinusoidal.",
+          "number": 51
+        },
+        {
+          "id": "g27g_023",
+          "text": "Varón de 35 años sufre traumatismo de alta energía en accidente vehicular con luxación posterior traumática de cadera derecha (miembro acortado, aducido y en rotación interna). ¿Cuál es el principal objetivo de reducirla dentro de las primeras 6 horas?",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Reducir el riesgo de necrosis avascular femoral",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Prevenir una fractura patológica de la rótula",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Acelerar la osificación de la fisis femoral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Evitar la consolidación viciosa de la diáfisis femoral",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Impedir la lesión tardía del nervio obturador",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #25: Fractura de cadera] La luxación traumática de cadera es una urgencia ortopédica: cada hora de retraso incrementa el riesgo de necrosis avascular de la cabeza femoral (y lesión del nervio ciático por compresión). Reducción cerrada bajo sedación dentro de las primeras 6 horas reduce drásticamente esta complicación.",
+          "number": 52
+        },
+        {
+          "id": "g27g_068",
+          "text": "Paciente adulto con Chagas crónico indeterminado en día 35 de benznidazol desarrolla parestesias simétricas dolorosas en pies (neuropatía periférica). Según el protocolo boliviano de manejo de RAM, esta reacción es dosis-dependiente tardía y la conducta es:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Suspender por 24 horas y reiniciar a dosis plena",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Duplicar la dosis diaria para acortar el esquema",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Suspender definitivamente el tratamiento con benznidazol",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Cambiar a cloroquina oral por 14 días",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Continuar el esquema añadiendo corticoide tópico",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #11: Protocolo RAM Chagas (Pub. 32)] La polineuropatía periférica por benznidazol suele aparecer al final del tratamiento (semanas 4–8), es dosis-acumulativa y obliga a suspensión definitiva inmediata para evitar daño nervioso persistente/irreversible.",
+          "number": 53
+        },
+        {
+          "id": "g27g_044",
+          "text": "Recién nacido prematuro hospitalizado en UCIN desde hace 14 días con catéter venoso central desarrolla apneas, inestabilidad térmica, mala perfusión y trombocitopenia (sepsis neonatal tardía). ¿Cuál es el germen más frecuentemente aislado en sepsis tardía nosocomial?",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Streptococcus agalactiae",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Staphylococcus epidermidis",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Neisseria meningitidis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Listeria monocytogenes",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Haemophilus influenzae tipo b",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #55: Sepsis neonatal] En sepsis neonatal tardía (>72 h) en UCIN, Staphylococcus epidermidis (coagulasa negativo) asociado a catéteres centrales es el agente más común (seguido por S. aureus, gramnegativos nosocomiales y Candida). SGB y Listeria son propios de sepsis temprana.",
+          "number": 54
+        },
+        {
+          "id": "g27g_076",
+          "text": "¿Cuál es el mecanismo de acción anticonvulsivante y estabilizador principal de la fenitoína, carbamazepina y lamotrigina?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bloqueo selectivo de canales de calcio tipo T talámicos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Bloqueo de canales de sodio dependientes de voltaje en estado inactivo",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Inhibición irreversible de la enzima GABA transaminasa",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Antagonismo competitivo de receptores glutamatérgicos NMDA",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Activación directa alostérica de receptores GABA-A aumentando la frecuencia de apertura",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Goodman & Gilman 14ª (Farmacología)] Fenitoína, carbamazepina y lamotrigina prolongan el estado inactivo de los canales de Na+ dependientes de voltaje, frenando descargas neuronales repetitivas de alta frecuencia. Canales de Ca2+ tipo T = etosuximida; GABA-A = benzodiacepinas/barbitúricos; GABA transaminasa = vigabatrina.",
+          "number": 55
+        },
+        {
+          "id": "g27g_104",
+          "text": "Varón de 23 años presenta delirios de persecución, alucinaciones auditivas y discurso desorganizado durante exactamente 3 semanas consecutivas, con retorno completo a su funcionamiento basal previo al mes. Diagnóstico según DSM-5:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Trastorno psicótico breve",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Esquizofrenia paranoide",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Trastorno esquizoafectivo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Trastorno delirante persistente",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Trastorno esquizofreniforme",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Psiquiatría #8: Esquizofrenia y otros trastornos psicóticos] Criterios temporales clave de psicosis en DSM-5: Trastorno psicótico breve = 1 día a <1 mes con recuperación total; Trastorno esquizofreniforme = 1 mes a <6 meses; Esquizofrenia = ≥6 meses totales (con ≥1 mes de síntomas activos).",
+          "number": 56
+        },
+        {
+          "id": "g27g_015",
+          "text": "Varón de 49 años con lumbalgia aguda desarrolla retención urinaria con globo vesical, anestesia en silla de montar y debilidad bilateral progresiva en piernas. Conducta diagnóstica y terapéutica urgente:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Bloqueo epidural con corticoides y reposo domiciliario",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Radiografía lumbar simple y kinesioterapia por 4 semanas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Electromiografía ambulatoria y corticoides orales",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Resonancia magnética lumbosacra urgente y descompresión quirúrgica",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Tomografía lumbar diferida y analgésicos opioides",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #182: Lumbociáticas y cervicobraquialgias] El síndrome de cola de caballo (anestesia en silla de montar + disfunción esfinteriana + paraparesia) es una emergencia neuroquirúrgica: requiere RM inmediata y descompresión quirúrgica idealmente dentro de las 24–48 horas para evitar secuelas esfinterianas y motoras permanentes.",
+          "number": 57
+        },
+        {
+          "id": "g27g_081",
+          "text": "Paciente con herida penetrante precordial llega con PA 72/48 mmHg, venas yugulares distendidas, ruidos cardiacos apagados y pulso paradójico de 18 mmHg. ¿Qué se define exactamente como pulso paradójico?",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Aumento de la presión venosa yugular mayor de 10 mmHg durante la espiración",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Alternancia latido a latido entre pulsos fuertes y débiles",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Caída de la presión arterial sistólica mayor de 10 mmHg durante la inspiración",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Desaparición del pulso radial al elevar el brazo por encima del tórax",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Diferencia de presión sistólica mayor de 20 mmHg entre ambos brazos",
+              "correct": false
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Interna #24: Taponamiento pericárdico] Pulso paradójico = descenso de la PAS >10 mmHg en inspiración (exageración de la caída fisiológica por abombamiento del septo interventricular hacia el VI dentro de un pericardio rígido lleno de líquido). También aparece en asma grave y EPOC severo. El aumento de PVC en inspiración es el signo de Kussmaul.",
+          "number": 58
+        },
+        {
+          "id": "g27g_101",
+          "text": "Respecto al trastorno de ansiedad social generalizado (fobia social) según el DSM-5:",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Miedo intenso a evaluación negativa en situaciones sociales",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Primera línea son ISRS o venlafaxina más TCC",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Los síntomas deben persistir típicamente al menos 6 meses",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Psiquiatría #2: Trastornos fóbicos (fobia social y específica)] Las tres afirmaciones son correctas para el trastorno de ansiedad social generalizado (DSM-5: duración ≥6 meses, miedo desproporcionado al escrutinio social, primera línea ISRS/venlafaxina + TCC; propranolol solo sirve para la forma limitada al desempeño).",
+          "number": 59
+        },
+        {
+          "id": "g27g_048",
+          "text": "Respecto al embarazo gemelar monocorial monoamniótico:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Presenta alto riesgo de entrelazamiento de cordones",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Se origina por división después del día 8 posfecundación",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Permite parto vaginal expectante hasta las 40 semanas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #5: Embarazo múltiple] División días 1–3 = bicorial biamniótico; días 4–8 = monocorial biamniótico; días 9–12 = monocorial monoamniótico (alto riesgo de nudos de cordón, se interrumpe por CESÁREA programada entre las 32 y 34 semanas); >día 13 = siameses.",
+          "number": 60
+        },
+        {
+          "id": "g27g_080",
+          "text": "En la fisiopatología de la hiponatremia crónica grave (Na <120 mEq/L de más de 48 horas de evolución), ¿qué complicación neurológica devastadora puede desencadenar una corrección demasiado rápida del sodio sérico (>8–10 mEq/L en 24 horas)?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Trombosis del seno sagital superior",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Hidrocefalia obstructiva aguda",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Encefalopatía de Wernicke aguda",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Síndrome de desmielinización osmótica",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Hemorragia subaracnoidea masiva",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Porth 11ª (Fisiopatología)] En hiponatremia crónica las neuronas ya perdieron osmolitos orgánicos para evitar edema; si se eleva el sodio sérico demasiado rápido (>8 mEq/L en 24 h en pacientes de riesgo: alcohólicos, desnutridos, cirróticos, hipokalémicos) el agua sale bruscamente provocando mielinólisis pontina central (cuadriparesia espástica, disartria, síndrome de enclaustramiento).",
+          "number": 61
+        },
+        {
+          "id": "g27g_011",
+          "text": "Respecto al diagnóstico de la enfermedad celíaca en adultos, es correcto:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Debe realizarse mientras el paciente consume una dieta que contiene gluten",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "El déficit selectivo de IgA puede causar falsos negativos en anti-tTG IgA",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Una serología negativa con dieta sin gluten descarta definitivamente la enfermedad",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #145: Enfermedad celíaca] Suspender el gluten antes de las pruebas negativiza los anticuerpos y normaliza la biopsia duodenal. Además, el déficit de IgA es 10 veces más común en celíacos, por lo que siempre se pide IgA sérica total junto con anti-tTG IgA (si hay déficit de IgA se solicitan anticuerpos IgG anti-péptido deamidado de gliadina).",
+          "number": 62
+        },
+        {
+          "id": "g27g_017",
+          "text": "Varón de 41 años con dolor anal pulsátil intenso que empeora al sentarse, fiebre de 38.6 °C y tumefacción eritematosa fluctuante en región perianal. Tratamiento primario imprescindible:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Corticoides tópicos y laxantes osmóticos",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Antibioticoterapia oral y baños de asiento",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Fistulotomía primaria completa en agudo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Incisión y drenaje quirúrgico urgente",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Ligadura elástica en consultorio",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #9: Abscesos y fístulas anorrectales] Todo absceso anorrectal requiere incisión y drenaje oportuno (los antibióticos solos NO curan un absceso y se reservan como complemento en diabéticos, inmunosuprimidos, celulitis extensa o valvulopatía). La fistulotomía se evita en agudo si involucra esfínter.",
+          "number": 63
+        },
+        {
+          "id": "g27g_098",
+          "text": "Preescolar de 4 años no vacunado llega con inicio súbito de fiebre de 40 °C, odinofagia severa, babeo constante, estridor inspiratorio y postura en trípode con cuello extendido, sin tos perruna (epiglotitis aguda). ¿Qué maniobra está estrictamente contraindicada en urgencias?",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Mantener al niño tranquilo en posición sentada junto a sus padres",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Examinar la orofaringe con bajalenguas o forzar al niño a acostarse",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Administrar oxígeno humidificado sin agitar al paciente",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Preparar aseguramiento controlado de la vía aérea en quirófano",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Administrar antibiótico intravenoso como ceftriaxona tras asegurar vía aérea",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #40: Estridor laríngeo] En epiglotitis aguda (clásicamente Haemophilus influenzae tipo b en no vacunados; hoy también S. pyogenes/S. aureus), cualquier maniobra que agite al niño o estimule la faringe (bajalenguas, acostarlo, punciones innecesarias) puede precipitar laringoespasmo y paro respiratorio súbito.",
+          "number": 64
+        },
+        {
+          "id": "g27g_028",
+          "text": "Varón de 44 años con disuria crónica refractaria a múltiples ciclos de antibióticos, polaquiuria, piuria persistente en el examen de orina con urocultivos bacterianos repetidamente negativos y pH urinario ácido. Etiología específica a descartar:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Pielonefritis por Klebsiella pneumoniae",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Tuberculosis genitourinaria",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Cistitis por Proteus mirabilis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Uretritis por Neisseria gonorrhoeae",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Prostatitis por Pseudomonas aeruginosa",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #47: Infección urinaria específica] La tríada de piuria estéril persistente + orina ácida + microhematuria que no responde a antibióticos convencionales es clásica de tuberculosis renal/genitourinaria (Mycobacterium tuberculosis). Se solicita baciloscopia/cultivo en medio de Löwenstein-Jensen o PCR GeneXpert en 3 muestras de primera orina matinal.",
+          "number": 65
+        },
+        {
+          "id": "g27g_064",
+          "text": "Respecto al uso de transfusión profiláctica de plaquetas en pacientes con dengue que presentan recuento de 25 000 plaquetas/mm³ sin hemorragia activa:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Está indicada de rutina por debajo de 50 000 plaquetas/mm³",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "No está indicada porque no previene el sangrado y puede causar sobrecarga hídrica",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Está indicada si se combina con aspirina infantil",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #5: Normas de Diagnóstico y Manejo del Dengue (SEDES SCZ)] Las normas de Dengue Bolivia/OPS contraindican la transfusión profiláctica de plaquetas en ausencia de sangrado grave activo (incluso con plaquetas <20 000/mm³), ya que las plaquetas transfundidas se destruyen rápidamente, no previenen hemorragia y aumentan el riesgo de edema pulmonar por sobrecarga.",
+          "number": 66
+        },
+        {
+          "id": "g27g_042",
+          "text": "Recién nacido de 39 semanas, peso de 4350 g, hijo de madre diabética, presenta a las 2 horas de vida temblores finos, succión débil y glucemia venosa de 30 mg/dL, permaneciendo alerta y sin convulsiones. Si tolera la vía oral, la conducta inicial recomendada es:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hidratación oral con agua destilada sin calorías",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ayuno de 4 horas para vigilar recuperación espontánea",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Alimentación inmediata con leche y control en 30 minutos",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Bolo periférico de dextrosa al 50% en 5 minutos",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Microinfusión intravenosa continua de insulina regular",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #49: Hijo de madre diabética] En hipoglucemia neonatal leve-moderada sin síntomas neurológicos graves (convulsiones/apnea/coma), se intenta primero alimentación enteral temprana con leche y reevaluación en 30–60 min; si la glucemia no sube (<25–35 mg/dL) o hay síntomas graves, se da bolo IV de dextrosa al 10% a 2 mL/kg + infusión VIG 6–8 mg/kg/min.",
+          "number": 67
+        },
+        {
+          "id": "g27g_075",
+          "text": "Respecto a las células del tejido óseo:",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Los osteoblastos derivan de células mesenquimales",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Los osteoclastos derivan del linaje monocito-macrófago",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "La PTH actúa directamente sobre receptores en osteoclastos",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Ross 9ª (Histología)] Trampa clásica de histología/fisiología: los osteoclastos maduros NO tienen receptores de PTH. La PTH actúa sobre los OSTEOBLASTOS, que expresan RANKL (y disminuyen osteoprotegerina), activando indirectamente a los osteoclastos.",
+          "number": 68
+        },
+        {
+          "id": "g27g_067",
+          "text": "¿Cuál es la medida de control vectorial más sostenible y prioritaria promovida por la Estrategia de Gestión Integrada (EGI-Arbovirosis) para controlar la proliferación de Aedes aegypti en la comunidad?",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Eliminación y tapado de criaderos de agua limpia intradomiciliarios",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Vacunación masiva obligatoria contra los tres arbovirus",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Uso profiláctico comunitario de repelente oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Drenaje masivo de ríos y lagunas naturales alejados",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Fumigación espacial diaria indiscriminada en toda la ciudad",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #9: EGI-Arbovirosis Bolivia (Pub. 485)] Aedes aegypti es un mosquito doméstico urbano que cría en recipientes artificiales con agua limpia estancada (llantas, baldes, floreros, tanques). La destrucción física/ordenamiento de criaderos es la base sostenible; la fumigación espacial solo mata mosquitos adultos temporalmente en brotes.",
+          "number": 69
+        },
+        {
+          "id": "g27g_050",
+          "text": "Mujer de 33 años con dismenorrea progresiva e infertilidad presenta en la ecografía transvaginal una masa anexial quística unilocular de 5 cm con ecos internos difusos homogéneos de baja intensidad en vidrio esmerilado. Diagnóstico ecográfico más probable:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Cistoadenocarcinoma seroso papilar",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Absceso tuboovárico roto",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Endometrioma ovárico",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Quiste folicular simple",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Teratoma quístico maduro",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #11: Endometriosis] El endometrioma ('quiste de chocolate') muestra imagen ecográfica característica en vidrio esmerilado homogéneo sin flujo Doppler interno. El teratoma maduro (quiste dermoide) muestra nódulo de Rokitansky, sombra acústica posterior y líneas hiperecogénicas (pelos/calcio).",
+          "number": 70
+        },
+        {
+          "id": "g27g_053",
+          "text": "Mujer de 58 años presenta lesión eccematosa crónica unilateral, descamativa y ulcerada en el pezón y areola derechos que no responde a corticoides tópicos tras 4 semanas. Diagnóstico obligatorio a descartar mediante biopsia:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Mastitis puerperal subaguda",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Papiloma intraductal benigno",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Enfermedad de Paget de la mama",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Fibroadenoma gigante juvenil",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Necrosis grasa postraumática",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #15: Cáncer de mama] La enfermedad de Paget del pezón se manifiesta como eritema/eccema unilateral crónico que destruye el pezón y se asocia en >85–90% de los casos a carcinoma ductal in situ o infiltrante subyacente. Toda lesión eccematosa unilateral del pezón refractaria requiere biopsia de espesor completo y mamografía.",
+          "number": 71
+        },
+        {
+          "id": "g27g_031",
+          "text": "Según la OMS, ¿cuál de los siguientes criterios antropométricos define desnutrición aguda severa en un niño de 6 a 59 meses?",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Puntaje Z peso/edad de -1.8 DE sin edemas ni emaciación",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Puntaje Z talla/edad entre -1 y -2 DE con perímetro braquial de 13.5 cm",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Perímetro braquial entre 12.5 y 13.5 cm sin edemas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Puntaje Z peso/talla menor de -3 DE o perímetro braquial menor de 11.5 cm",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Puntaje Z peso/talla de -2.2 DE con apetito conservado",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #2: Desnutrición] Criterios OMS de desnutrición aguda severa (6–59 meses): Z peso/talla < -3 DE, o perímetro braquial (MUAC) <11.5 cm, o presencia de edema bilateral con fóvea (kwashiorkor). Z peso/talla entre -2 y -3 o MUAC 11.5–12.5 cm define desnutrición aguda moderada.",
+          "number": 72
+        },
+        {
+          "id": "g27g_040",
+          "text": "Escolar de 8 años con hiperactividad motora persistente, impulsividad y dificultad sostenida para mantener la atención tanto en la escuela como en el hogar desde los 5 años, afectando su rendimiento académico. Grupo farmacológico de primera línea junto con terapia conductual:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Estimulantes como metilfenidato",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Antipsicóticos típicos como haloperidol",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Benzodiacepinas como clonazepam",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Estabilizadores como carbonato de litio",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Antidepresivos tricíclicos como amitriptilina",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #40: Trastornos del aprendizaje] El trastorno por déficit de atención e hiperactividad (TDAH, inicio <12 años, presente en ≥2 ámbitos por ≥6 meses) tiene como farmacoterapia de primera línea en escolares a los psicoestimulantes (metilfenidato o sales de anfetamina); atomoxetina y guanfacina son opciones no estimulantes.",
+          "number": 73
+        },
+        {
+          "id": "g27g_087",
+          "text": "Paciente con sobredosis de bloqueadores de canales de calcio (amlodipino y verapamilo) presenta bradicardia, shock refractario (PA 65/40 mmHg) e hiperglucemia marcada. Además de calcio IV y vasopresores, ¿qué terapia específica intravenosa de rescate mejora la contractilidad y perfusión?",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Naloxona en infusión continua con manitol",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Hidroxicobalamina con azul de metileno",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Flumazenil continuo con bicarbonato isotónico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "N-acetilcisteína intravenosa con tiamina",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Insulina regular a dosis altas con dextrosa",
+              "correct": true
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Toxicología] En intoxicación grave por calcioantagonistas (que bloquean los canales de Ca2+ en páncreas causando hipoinsulinemia e hiperglucemia, y en miocardio causando shock), la insulina a dosis altas (bolo 1 UI/kg + infusión 0.5–1 UI/kg/h con dextrosa y K+) ejerce potente efecto inotrópico positivo y mejora la captación miocárdica de glucosa.",
+          "number": 74
+        },
+        {
+          "id": "g27g_045",
+          "text": "Recién nacido con hepatoesplenomegalia, rinitis mucohemorrágica persistente (coriza), lesiones vesiculoampollosas descamativas en palmas y plantas, y periostitis con seudoparálisis de Parrot en radiografía de huesos largos. Tratamiento intravenoso de elección:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Penicilina G cristalina por 10 días",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Ceftriaxona intravenosa por 14 días",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Ganciclovir intravenoso por 6 semanas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Azitromicina intravenosa por 5 días",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Aciclovir intravenoso por 21 días",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #58: TORCH] Sífilis congénita precoz clásica (pénfigo palmoplantar, rinitis hemorrágica, osteocondritis/seudoparálisis de Parrot). Tratamiento estándar: penicilina G cristalina acuosa IV (50 000 UI/kg/dosis c/12 h los primeros 7 días y luego c/8 h) o penicilina G procaínica IM durante 10 días.",
+          "number": 75
+        },
+        {
+          "id": "g27g_091",
+          "text": "Niña de 7 años con prurito intenso en región occipital y retroauricular y presencia de liendres firmemente adheridas al tallo piloso a menos de 5 mm del cuero cabelludo. Tratamiento tópico pediculicida de primera línea:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Clotrimazol al 1% en crema por 14 días",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Mupirocina al 2% en ungüento cada 8 horas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Permetrina al 1% repitiendo a los 7 días",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Ácido salicílico al 10% en champú diario",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Hidrocortisona al 1% en loción capilar diaria",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #10: Pediculosis] La permetrina al 1% (o dimeticona/ivermectina tópica) es primera línea en pediculosis capitis; se repite obligatoriamente a los 7–10 días porque no es 100% ovicida y así elimina las ninfas recién eclosionadas (nota: en escabiosis se usa permetrina al 5%).",
+          "number": 76
+        },
+        {
+          "id": "g27g_027",
+          "text": "Paciente con cólico renal izquierdo presenta fiebre de 39.4 °C, escalofríos, leucocitosis de 19 000/mm³ y tomografía que muestra un cálculo de 7 mm impactado en uréter proximal con hidronefrosis moderada. Conducta urológica urgente además de antibióticos IV:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Litotricia extracorpórea por ondas de choque inmediata",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Terapia médica expulsiva con tamsulosina y observación",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Ureteroscopia con litotricia láser definitiva en agudo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Pielolitotomía abierta de emergencia",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Descompresión urinaria urgente con catéter doble J o nefrostomía",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #43: Hidronefrosis] La uropatía obstructiva infectada (pionefrosis/urosepsis) es una verdadera emergencia urológica mortal: exige antibióticos IV + drenaje urgente del sistema colector (stent doble J o nefrostomía percutánea). Cualquier manipulación litiásica definitiva (LEOC o ureteroscopia) está contraindicada hasta resolver la infección.",
+          "number": 77
+        },
+        {
+          "id": "g27g_038",
+          "text": "Recién nacido de 10 días acude en shock cardiogénico severo con pulsos femorales ausentes, pulsos braquiales fuertes, diferencia de presión arterial de 35 mmHg entre brazo derecho y pierna, y acidosis metabólica tras el cierre del ductus. Diagnóstico más probable:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Tetralogía de Fallot acianótica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Retorno venoso pulmonar anómalo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Coartación crítica de la aorta",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Comunicación interauricular amplia",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Estenosis tricuspídea congénita",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #28: Cardiopatías congénitas frecuentes] La coartación crítica de aorta debuta dramáticamente a los 7–14 días al cerrarse el conducto arterioso que mantenía la perfusión sistémica distal, con shock, pulsos femorales ausentes y diferencial de PA brazo-pierna >20 mmHg. Manejo inicial urgente: infusión de PGE1.",
+          "number": 78
+        },
+        {
+          "id": "g27g_066",
+          "text": "En Bolivia, el vector transmisor de la leishmaniasis cutánea y mucocutánea (género Lutzomyia, conocido localmente como flebótomo o plumilla) presenta hábitos de picadura predominantemente:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Por contacto directo de piel a piel",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Acuáticos en agua estancada urbana",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Diurnos al mediodía en pleno sol",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Por encima de los 4000 metros",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Crepusculares y nocturnos",
+              "correct": true
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #8: Norma Nacional de Leishmaniasis (Pub. 384)] Lutzomyia spp. (pequeño díptero piloso de vuelo corto y silencioso) pica sobre todo al atardecer y durante la noche en zonas boscosas/yungas y amazonía boliviana (a diferencia de Aedes aegypti, que es diurno). Por eso los mosquiteros impregnados de malla fina son clave.",
+          "number": 79
+        },
+        {
+          "id": "g27g_096",
+          "text": "Mujer de 72 años consulta por pérdida visual súbita indolora del ojo derecho precedida de cefalea temporal nueva, claudicación mandibular, polimialgia y VSG de 105 mm/h (neuropatía óptica isquémica anterior arterítica). Conducta inmediata:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Corticoides sistémicos a dosis altas de inmediato antes de la biopsia temporal",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Esperar el resultado de la biopsia de arteria temporal antes de iniciar corticoides",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Iniciar aspirina en dosis bajas sin esteroides sistémicos",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Realizar fotocoagulación panretiniana urgente",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "A y D",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #33: Disminución de la visión (lenta vs súbita)] En arteritis de células gigantes con compromiso visual, los corticoides IV en pulso (metilprednisolona) deben iniciarse INMEDIATAMENTE para evitar la ceguera irreversible del ojo contralateral (que puede ocurrir en horas o días); la biopsia de arteria temporal sigue siendo diagnóstica incluso 1–2 semanas después de iniciar esteroides.",
+          "number": 80
+        },
+        {
+          "id": "g27g_061",
+          "text": "En el manejo sindrómico de las ITS en Bolivia, un varón con secreción uretral purulenta abundante y disuria recibe tratamiento empírico dirigido a cubrir los dos principales agentes causales de síndrome de secreción uretral. ¿Cuáles son?",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Virus herpes simple tipo 2 y VPH",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Neisseria gonorrhoeae y Chlamydia trachomatis",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Gardnerella vaginalis y Mycoplasma hominis",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Treponema pallidum y Haemophilus ducreyi",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Trichomonas vaginalis y Candida albicans",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #1: Norma Nacional ITS/VIH-SIDA (Pub. 236)] La Norma Nacional ITS/VIH-SIDA (Pub. 236) establece el manejo sindrómico: síndrome de secreción uretral cubre gonococo + Chlamydia; síndrome de úlcera genital cubre sífilis + chancroide (y herpes si hay vesículas); flujo vaginal cubre vaginosis/tricomoniasis y candidiasis.",
+          "number": 81
+        },
+        {
+          "id": "g27g_051",
+          "text": "Paciente mujer con cervicitis mucopurulenta y friabilidad cervical sin alergia medicamentosa. Esquema ambulatorio actual de elección según CDC para cubrir simultáneamente Neisseria gonorrhoeae y Chlamydia trachomatis:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Espectinomicina 2 g IM más clindamicina 300 mg VO por 5 días",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Ceftriaxona 500 mg IM dosis única más doxiciclina 100 mg VO cada 12 h por 7 días",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Penicilina benzatínica 2.4 millones UI IM más metronidazol 2 g VO dosis única",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cefixima 400 mg VO dosis única más tinidazol 2 g VO dosis única",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ciprofloxacino 500 mg VO dosis única más fluconazol 150 mg VO dosis única",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #12: Enfermedades de transmisión sexual] Las guías CDC actuales recomiendan ceftriaxona 500 mg IM dosis única (1 g si pesa ≥150 kg) para gonococo + doxiciclina 100 mg c/12 h por 7 días para Chlamydia (reemplazando a azitromicina en no gestantes por mayor eficacia en Chlamydia rectal y menor resistencia). En gestantes se usa azitromicina 1 g en lugar de doxiciclina.",
+          "number": 82
+        },
+        {
+          "id": "g27g_102",
+          "text": "Varón de 38 años inicia sertralina por primer episodio depresivo mayor y tras 8 semanas alcanza remisión completa de los síntomas. ¿Durante cuánto tiempo mínimo se recomienda mantener el antidepresivo a la misma dosis para prevenir recaídas en un primer episodio?",
+          "category": 9,
+          "categoryName": "Psiquiatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Suspender inmediatamente al lograr remisión",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Dos meses en total desde el inicio",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Seis a nueve meses tras alcanzar la remisión",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Dos a cuatro semanas tras mejorar el ánimo",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Cinco años de manera obligatoria",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Psiquiatría #6: Primer episodio depresivo] En un primer episodio depresivo mayor se mantiene la misma dosis terapéutica al menos 6–9 meses después de la remisión completa (fase de continuación) y luego se retira gradualmente. En pacientes con ≥2–3 episodios previos o factores de alto riesgo se prolonga el mantenimiento por años.",
+          "number": 83
+        },
+        {
+          "id": "g27g_034",
+          "text": "Escolar de 6 años con sospecha de meningitis bacteriana aguda por neumococo recibe ceftriaxona más vancomicina intravenosas. ¿En qué momento exacto debe administrarse dexametasona para reducir el riesgo de hipoacusia neurosensorial y secuelas neurológicas?",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Después de normalizar la glucorraquia en el LCR",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Antes o junto con la primera dosis de antibiótico",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Al séptimo día al completar la mitad del esquema",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Tras confirmar el cultivo bacteriano a las 72 horas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Cuarenta y ocho horas después de iniciar antibiótico",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #11: Meningoencefalitis / Meningitis bacteriana aguda] La dexametasona (0.15 mg/kg c/6 h por 2–4 días) debe darse 15–20 minutos antes o junto con la primera dosis de antibiótico para frenar la cascada inflamatoria meníngea inducida por la lisis bacteriana; su eficacia cae drásticamente si se administra después.",
+          "number": 84
+        },
+        {
+          "id": "g27g_099",
+          "text": "Niño de 5 años se introduce una semilla de frijol (cuerpo extraño vegetal higroscópico) en el conducto auditivo externo derecho hace 3 horas. ¿Qué técnica de extracción debe evitarse en este caso?",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Aspiración suave bajo otomicroscopía",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Extracción con pinza de cocodrilo bajo visión directa",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Extracción instrumental con gancho romo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Derivación a ORL si el niño no coopera",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Irrigación o lavado con agua",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #50: Cuerpo extraño en el oído] Los cuerpos extraños vegetales/orgánicos (semillas, frijoles, maíz) absorben agua, se hinchan rápidamente y quedan firmemente impactados contra las paredes del conducto auditivo; por ello el lavado con agua está contraindicado (así como en pilas de botón o sospecha de perforación timpánica).",
+          "number": 85
+        },
+        {
+          "id": "g27g_069",
+          "text": "Según el esquema del PAI Bolivia, ¿qué cuatro vacunas se administran a los 2 meses de edad en un recién nacido sano?",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Pentavalente, IPV, neumocócica y rotavirus",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Pentavalente, SRP, fiebre amarilla y dT",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "BCG, hepatitis B, SRP y antiamarílica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "OPV, VPH, influenza estacional y BCG",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Neumocócica, SRP, varicela y hepatitis A",
+              "correct": false
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #13: PAI Bolivia] Esquema PAI Bolivia a los 2 meses: 1ª dosis de Pentavalente (DPT-HB-Hib), 1ª dosis de Antipoliomielítica inactivada (IPV), 1ª dosis de Antineumocócica (PCV13) y 1ª dosis de Antirrotavírica. (Al nacer: BCG + HB; a los 12 meses: SRP + antiamarílica).",
+          "number": 86
+        },
+        {
+          "id": "g27g_089",
+          "text": "Respecto al manejo de la mordedura por araña violinista (Loxosceles laeta, loxoscelismo):",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Evoluciona a placa livedoide con centro necrótico",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "La forma visceral produce hemólisis intravascular y lesión renal",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "El calor local intenso reduce la necrosis de la lesión",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Mordeduras] El veneno de Loxosceles contiene esfingomielinasa D (su actividad aumenta con el calor, por lo que se aplica FRÍO local, nunca calor). Siempre se vigilan signos de loxoscelismo cutáneo-visceral durante 48–72 h (hemograma, orina completa/hemoglobinuria, bilirrubina indirecta, LDH y creatinina).",
+          "number": 87
+        },
+        {
+          "id": "g27g_055",
+          "text": "Gestante de 34 semanas con preeclampsia severa desarrolla una convulsión tónico-clónica generalizada de 90 segundos (eclampsia). Una vez asegurada la vía aérea y oxigenación, el fármaco intravenoso de primera línea para detener y prevenir recurrencia de convulsiones es:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Levetiracetam en carga y mantenimiento",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Fenitoína en carga de 20 mg/kg y mantenimiento",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Diazepam en infusión continua por 24 horas",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Fenobarbital en carga y mantenimiento",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Sulfato de magnesio en carga y mantenimiento",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #18: Preeclampsia y eclampsia] El sulfato de magnesio (4–6 g IV en 15–20 min seguido de 1–2 g/h hasta 24 h posparto o posconvulsión) es superior a fenitoína y diazepam tanto para prevenir como para evitar recurrencia de eclampsia (ensayo Magpie). Benzodiacepinas solo si la convulsión persiste pese a magnesio.",
+          "number": 88
+        },
+        {
+          "id": "g27g_046",
+          "text": "Mujer de 29 años con aborto retenido de 10 semanas confirmado por ecografía (embrión de 14 mm sin latido cardiaco), hemodinámicamente estable y cuello cerrado, que opta por manejo médico ambulatorio. Fármaco principal utilizado para inducir la evacuación uterina:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Oxitocina intravenosa a dosis bajas",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Nifedipino oral cada 6 horas",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Progesterona micronizada vaginal",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Metilergonovina oral cada 8 horas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Misoprostol vaginal o sublingual",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #1: Aborto espontáneo] El misoprostol (análogo de PGE1, 800 mcg vaginal o 600 mcg sublingual, con mayor eficacia si se precede de mifepristona 200 mg) es el tratamiento médico de elección para aborto retenido/diferido en el primer trimestre. En el 1° trimestre el útero tiene muy pocos receptores de oxitocina.",
+          "number": 89
+        },
+        {
+          "id": "g27g_006",
+          "text": "Paciente a las 36 horas de una tiroidectomía total desarrolla parestesias peribucales, espasmo carpopedal al insuflar el manguito de presión (signo de Trousseau), calcio sérico de 6.8 mg/dL y QTc prolongado. Tratamiento intravenoso inmediato:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fosfato de potasio en infusión",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Cloruro de potasio diluido",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Sulfato de magnesio al 50% en bolo",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Bicarbonato de sodio 1 mEq/kg",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Gluconato de calcio al 10% lento",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #59: Tetania] La hipocalcemia aguda sintomática (tetania, convulsiones, QTc prolongado o calcio <7.5 mg/dL) es una emergencia por riesgo de laringoespasmo y arritmias; se trata con 1–2 g de gluconato de calcio al 10% IV en 10–20 minutos con monitorización ECG, y luego calcio oral + calcitriol.",
+          "number": 90
+        },
+        {
+          "id": "g27g_007",
+          "text": "Paciente hospitalizado desarrolla diarrea acuosa severa tras 10 días de clindamicina, con leucocitos de 22 000/mm³ y creatinina de 2.3 mg/dL por infección confirmada por Clostridioides difficile. Esquema antibiótico oral de primera línea actual:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Vancomicina oral o fidaxomicina oral",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Amoxicilina oral o nitazoxanida oral",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Rifaximina oral o doxiciclina oral",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Metronidazol oral o ciprofloxacino oral",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Azitromicina oral o clindamicina oral",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #74: Diarrea asociada a antibióticos] Las guías IDSA/SHEA actuales eliminaron al metronidazol como primera línea incluso en formas leves: en infección por C. difficile (leve o grave) la primera línea es fidaxomicina oral o vancomicina oral por 10 días. En forma fulminante (shock/íleo/megacolon): vancomicina oral/enema + metronidazol IV.",
+          "number": 91
+        },
+        {
+          "id": "g27g_032",
+          "text": "Preescolar de 3 años presenta fiebre moderada, vesículas ovaladas dolorosas en palmas, plantas y úlceras en mucosa oral y lengua (enfermedad mano-pie-boca). Agente etiológico más frecuente:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Paramixovirus del sarampión",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Virus herpes humano tipo 6",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Virus varicela-zóster",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Parvovirus B19",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Virus Coxsackie A16",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #7: Exantemas virales] La enfermedad mano-pie-boca es causada por enterovirus (principalmente Coxsackie A16 y Enterovirus 71, este último asociado a casos neurológicos más graves). VHS-6 causa roséola (exantema súbito); parvovirus B19 causa eritema infeccioso.",
+          "number": 92
+        },
+        {
+          "id": "g27g_074",
+          "text": "¿Qué enzima de la vía de las pentosas fosfato genera NADPH indispensable para mantener el glutatión reducido en el eritrocito, cuya deficiencia causa anemia hemolítica aguda con cuerpos de Heinz tras ingerir primaquina o habas?",
+          "category": 2,
+          "categoryName": "Ciencias Básicas",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Fosfofructocinasa hepática tipo 1",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Piruvato deshidrogenasa mitocondrial",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Lactato deshidrogenasa eritrocitaria",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Glucosa-6-fosfato deshidrogenasa",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Gliceraldehído-3-fosfato deshidrogenasa",
+              "correct": false
+            }
+          ],
+          "explanation": "[Básicas · Harper 33ª (Bioquímica)] El déficit de G6PD (ligado al X) impide regenerar NADPH y glutatión reducido en el eritrocito; ante estrés oxidativo (primaquina, sulfas, dapsona, infecciones, habas) la hemoglobina precipita formando cuerpos de Heinz y células mordidas con hemólisis intravascular.",
+          "number": 93
+        },
+        {
+          "id": "g27g_097",
+          "text": "Profesora de colegio de 36 años con uso vocal intenso diario consulta por disfonía crónica progresiva. La laringoscopia muestra lesiones bilaterales simétricas blanquecinas en la unión del tercio anterior con los dos tercios posteriores de ambas cuerdas vocales. Diagnóstico y manejo inicial:",
+          "category": 8,
+          "categoryName": "Especialidades (Derma, Oftalmo, ORL)",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Papilomatosis laríngea y quimioterapia sistémica",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Carcinoma glótico bilateral y laringectomía total",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Parálisis recurrencial bilateral y corticoides orales",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Nódulos vocales y terapia de rehabilitación foniátrica",
+              "correct": true
+            },
+            {
+              "id": 5,
+              "text": "Granuloma de intubación y traqueostomía urgente",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Especialidades #38: Disfonías agudas y crónicas] Los nódulos vocales ('nódulos del cantante/maestro') son siempre bilaterales y simétricos en el punto de máximo impacto vibratorio (unión tercio anterior y medio) y responden a reposo/terapia vocal (logopedia). Los pólipos vocales suelen ser unilaterales y a menudo requieren microcirugía.",
+          "number": 94
+        },
+        {
+          "id": "g27g_049",
+          "text": "Recién nacido de 4600 g tras un parto difícil con distocia de hombros presenta brazo derecho en aducción y rotación interna con codo extendido y muñeca flexionada (posición de propina de mesero) y reflejo de Moro asimétrico con prensión palmar conservada. Raíces nerviosas lesionadas:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "C5 y C6",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "C3 y C4",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "C8 y T1",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "L4 y L5",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "T1 y T2",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #7: Macrosomía fetal] Parálisis braquial superior de Erb-Duchenne (C5–C6): la más frecuente tras distocia de hombros, da posición de propina de mesero con reflejo de prensión conservado. Parálisis inferior de Klumpke (C8–T1): mano en garra sin prensión y posible síndrome de Horner.",
+          "number": 95
+        },
+        {
+          "id": "g27g_054",
+          "text": "Respecto a la lactancia materna en una madre con diagnóstico confirmado de VIH en el contexto de la norma nacional boliviana cuando existe acceso a sucedáneos seguros, es correcto:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Está contraindicada y se brinda fórmula láctea infantil",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Se recomienda lactancia materna exclusiva por 24 meses",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Se recomienda lactancia mixta alternando pecho y fórmula",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y C",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Ninguna de las anteriores",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #16: VIH en ginecoobstetricia] La Norma Nacional de Bolivia (Pub. 236) contraindica la lactancia materna en madres con VIH (y la lactancia mixta conlleva el mayor riesgo de transmisión por microlesiones intestinales) y garantiza provisión gratuita de fórmula láctea durante el primer año más inhibición de la lactancia materna.",
+          "number": 96
+        },
+        {
+          "id": "g27g_043",
+          "text": "Prematuro de 29 semanas con síndrome de dificultad respiratoria en recuperación desarrolla al 5° día soplo continuo en maquinaria en región infraclavicular izquierda, pulsos saltones, presión de pulso amplia y dependencia creciente de ventilación. Fármaco de elección para el cierre farmacológico:",
+          "category": 4,
+          "categoryName": "Pediatría",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Ibuprofeno o indometacina intravenosa",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Digoxina en dosis de impregnación",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Milrinona intravenosa continua",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Prostaglandina E1 en infusión continua",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Sildenafilo oral cada 8 horas",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Pediatría #54: Prematurez] Es una persistencia del conducto arterioso (PCA) hemodinámicamente significativa en el prematuro. Los inhibidores de prostaglandinas (ibuprofeno IV, indometacina o paracetamol IV) promueven el cierre del ductus. La PGE1 hace exactamente lo contrario (lo mantiene abierto).",
+          "number": 97
+        },
+        {
+          "id": "g27g_052",
+          "text": "Mujer de 44 años multípara refiere menorragia intensa y dismenorrea progresiva con útero globalmente agrandado, blando y doloroso a la palpación, sin miomas focales en la ecografía, con zona de unión miometrial engrosada >12 mm en resonancia. Diagnóstico:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Hiperplasia endometrial simple",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Leiomioma subseroso",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Adenomiosis",
+              "correct": true
+            },
+            {
+              "id": 4,
+              "text": "Endometritis tuberculosa",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Pólipo endometrial",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #13: Hemorragia genital anormal] La adenomiosis (presencia de glándulas y estroma endometrial dentro del miometrio) se presenta clásicamente en multíparas de 40–50 años con sangrado abundante, dismenorrea y útero globoso difusamente agrandado y doloroso. El tratamiento definitivo es histerectomía (DIU de levonorgestrel como manejo conservador).",
+          "number": 98
+        },
+        {
+          "id": "g27g_084",
+          "text": "Varón alto y delgado de 23 años sin trauma acude con dolor pleurítico súbito derecho, SpO2 97%, PA 120/75 mmHg y radiografía con neumotórax espontáneo primario pequeño (distancia ápex-cúpula de 1.5 cm). Conducta inicial adecuada:",
+          "category": 7,
+          "categoryName": "Urgencias y Emergencias",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Pleurodesis química inmediata con talco",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Oxígeno suplementario y observación radiográfica",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Colocación de tubo torácico grueso de 32 French",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Alta inmediata sin controles ni indicaciones",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Toracotomía urgente con resección apical",
+              "correct": false
+            }
+          ],
+          "explanation": "[Urgencias · Tintinalli 9ª / Interna #119: Neumotórax] Un neumotórax espontáneo primario pequeño (<2 cm en hilio o <3 cm en ápex) en paciente clínicamente estable se maneja con observación + O2 suplementario (acelera 4 veces la reabsorción de nitrógeno pleural). Si es grande o sintomático: aspiración simple con catéter fino o drenaje pleural pequeño.",
+          "number": 99
+        },
+        {
+          "id": "g27g_010",
+          "text": "Según los criterios de Roma IV, para diagnosticar síndrome de intestino irritable se requiere dolor abdominal recurrente al menos 1 día por semana en los últimos 3 meses asociado a dos o más de las siguientes características, excepto:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Despertar nocturno frecuente con pérdida de peso",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Relación del dolor con la defecación",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Cambio en la forma o consistencia de las heces",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Inicio de los síntomas al menos 6 meses antes",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Cambio en la frecuencia de las deposiciones",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #139: Trastornos digestivos funcionales] El dolor nocturno que despierta al paciente, la pérdida de peso involuntaria, la rectorragia, la anemia ferropénica y el inicio después de los 50 años son signos de alarma que obligan a descartar patología orgánica (EII, cáncer colorrectal, celiaquía).",
+          "number": 100
+        },
+        {
+          "id": "g27g_047",
+          "text": "Gestante de 26 semanas con prueba de tolerancia oral a la glucosa de 75 g (criterio IADPSG/ADA en un paso): ayunas 96 mg/dL, 1 hora 175 mg/dL y 2 horas 148 mg/dL. Interpretación correcta:",
+          "category": 6,
+          "categoryName": "Ginecología y Obstetricia",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Confirma diabetes gestacional porque basta un solo valor alterado",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Es normal porque requiere al menos dos valores alterados",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Confirma diabetes pregestacional manifiesta por ayunas elevada",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Es indeterminada y obliga a repetir la curva en 4 semanas",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "B y D",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Gineco #3: Diabetes y embarazo] En la PTOG de 75 g (un paso, IADPSG/OMS), los puntos de corte son: ayunas ≥92 mg/dL, 1 h ≥180 mg/dL y 2 h ≥153 mg/dL; basta UN SOLO valor alterado para diagnosticar diabetes gestacional (aquí ayunas = 96 mg/dL). Requerir ≥2 valores alterados aplica solo a la curva de 100 g (Carpenter-Coustan).",
+          "number": 101
+        },
+        {
+          "id": "g27g_014",
+          "text": "En el diagnóstico diferencial de los parkinsonismos atípicos, un paciente de 67 años con caídas frecuentes hacia atrás en el primer año de evolución, rigidez axial predominante, parálisis de la mirada vertical hacia abajo y pobre respuesta a levodopa presenta probablemente:",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Degeneración corticobasal",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Demencia con cuerpos de Lewy",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Atrofia multisistémica",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Enfermedad de Parkinson idiopática",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Parálisis supranuclear progresiva",
+              "correct": true
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #178: Enfermedad de Parkinson y parkinsonismos] Parálisis supranuclear progresiva (PSP): caídas precoces hacia atrás + parálisis supranuclear de la mirada vertical (sobre todo hacia abajo) + rigidez axial + mala respuesta a levodopa. Atrofia multisistémica destaca por disautonomía precoz severa (hipotensión ortostática) y ataxia; cuerpos de Lewy por alucinaciones visuales precoces y demencia.",
+          "number": 102
+        },
+        {
+          "id": "g27g_001",
+          "text": "Adulto de 34 años con fatiga progresiva y desdoblamiento amplio y fijo del segundo ruido cardiaco acompañado de soplo sistólico eyectivo en foco pulmonar. ¿Qué defecto estructural explica mejor este hallazgo?",
+          "category": 5,
+          "categoryName": "Medicina Interna",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Comunicación interventricular membranosa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Comunicación interauricular ostium secundum",
+              "correct": true
+            },
+            {
+              "id": 3,
+              "text": "Coartación aórtica posductal",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Conducto arterioso persistente amplio",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Estenosis valvular pulmonar congénita",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Interna #3: Cardiopatía congénita en adulto] El desdoblamiento amplio y fijo de S2 (que no varía con la respiración) es el signo auscultatorio clásico de la CIA: el cortocircuito izquierda-derecha sobrecarga de volumen al ventrículo derecho y retrasa el cierre pulmonar tanto en inspiración como en espiración. El soplo sistólico pulmonar se debe a hiperflujo relativo.",
+          "number": 103
+        },
+        {
+          "id": "g27g_062",
+          "text": "Respecto al criterio de curación de un paciente con tuberculosis pulmonar bacteriológicamente confirmada sensible según la norma boliviana:",
+          "category": 3,
+          "categoryName": "Salud Pública",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Curado exige baciloscopía negativa al final y en una previa",
+              "correct": false
+            },
+            {
+              "id": 2,
+              "text": "Sin baciloscopía final al completar esquema se clasifica como tratamiento completo",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Baciloscopía positiva al 5° mes define fracaso terapéutico",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "A y B",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Todas las anteriores",
+              "correct": true
+            }
+          ],
+          "explanation": "[Salud Pública · Manual #2: Manual de Normas Técnicas en Tuberculosis (Pub. 449)] Las tres definiciones operativas de egreso del Manual de Normas Técnicas de TB Bolivia (Pub. 449) son exactas: Curado (negativo al final y al menos una vez antes), Tratamiento completo (terminó sin evidencia de fracaso pero sin baciloscopía final) y Fracaso (baciloscopía o cultivo positivo al 5° mes o después).",
+          "number": 104
+        },
+        {
+          "id": "g27g_016",
+          "text": "Durante una apendicectomía por sospecha de apendicitis en un niño de 8 años se halla un apéndice completamente normal. Al explorar el íleon distal se encuentra un divertículo de Meckel inflamado con base ancha y tejido palpable indurado en su base. Conducta quirúrgica indicada:",
+          "category": 1,
+          "categoryName": "Cirugía General",
+          "origin": "Simulacro 2027 #7 · Difícil",
+          "exam": null,
+          "options": [
+            {
+              "id": 1,
+              "text": "Resección segmentaria ileal con anastomosis término-terminal",
+              "correct": true
+            },
+            {
+              "id": 2,
+              "text": "Drenaje peritoneal dejando el divertículo intacto",
+              "correct": false
+            },
+            {
+              "id": 3,
+              "text": "Apendicectomía simple y antibiótico posoperatorio",
+              "correct": false
+            },
+            {
+              "id": 4,
+              "text": "Cierre de pared abdominal y observación clínica",
+              "correct": false
+            },
+            {
+              "id": 5,
+              "text": "Invaginación del divertículo sin resección",
+              "correct": false
+            }
+          ],
+          "explanation": "[Temario 2027 · Cirugía #1: Divertículo de Meckel] Un divertículo de Meckel sintomático (diverticulitis, hemorragia u obstrucción) siempre se reseca. Si tiene base estrecha y sin induración basal basta diverticulectomía en cuña; pero si la base es ancha, inflamada o con masa palpable (mucosa ectópica o úlcera vecina) requiere resección segmentaria ileal con anastomosis.",
+          "number": 105
+        }
+      ]
+    },
     {
       "id": "sim_oficial_2027_6_105_dificil",
       "fecha": "2026-12-08",
