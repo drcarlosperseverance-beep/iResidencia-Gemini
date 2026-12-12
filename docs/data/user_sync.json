@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T23:44:24.141596+00:00",
+  "updatedAt": "2026-12-12T23:52:01.852514+00:00",
   "history": [
     {
       "id": 1797119064141,
       "simId": "sim_general_20261212_10_100",
       "fecha": "12/12/2026, 19:43:00",
       "titulo": "Simulacro General Residencia #10 (100 preguntas · Word)",
-      "pct": 55,
-      "ok": 55,
-      "bad": 45,
+      "pct": 56,
+      "ok": 56,
+      "bad": 44,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -21,8 +21,8 @@
       ],
       "byCategory": {
         "1": {
-          "ok": 9,
-          "bad": 11,
+          "ok": 10,
+          "bad": 10,
           "un": 0,
           "total": 20
         },
@@ -4461,6 +4461,36 @@
         {
           "id": 980,
           "text": "Heteroforia.",
+          "correct": false
+        }
+      ]
+    },
+    "q71": {
+      "text": "Terapéutica inicial para la fisura anal:",
+      "options": [
+        {
+          "id": 351,
+          "text": "Anestésico locales",
+          "correct": true
+        },
+        {
+          "id": 352,
+          "text": "Supositorios",
+          "correct": false
+        },
+        {
+          "id": 353,
+          "text": "Antibióticos",
+          "correct": false
+        },
+        {
+          "id": 354,
+          "text": "Restricción de agua",
+          "correct": false
+        },
+        {
+          "id": 355,
+          "text": "Esfinterotomia",
           "correct": false
         }
       ]
