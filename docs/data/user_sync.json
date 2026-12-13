@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T23:52:01.852514+00:00",
+  "updatedAt": "2026-12-13T00:17:37.960079+00:00",
   "history": [
     {
       "id": 1797119064141,
       "simId": "sim_general_20261212_10_100",
       "fecha": "12/12/2026, 19:43:00",
       "titulo": "Simulacro General Residencia #10 (100 preguntas · Word)",
-      "pct": 56,
-      "ok": 56,
-      "bad": 44,
+      "pct": 58,
+      "ok": 58,
+      "bad": 42,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -33,14 +33,14 @@
           "total": 10
         },
         "3": {
-          "ok": 5,
-          "bad": 5,
+          "ok": 6,
+          "bad": 4,
           "un": 0,
           "total": 10
         },
         "4": {
-          "ok": 15,
-          "bad": 5,
+          "ok": 16,
+          "bad": 4,
           "un": 0,
           "total": 20
         },
@@ -4491,6 +4491,96 @@
         {
           "id": 355,
           "text": "Esfinterotomia",
+          "correct": false
+        }
+      ]
+    },
+    "q7923": {
+      "text": "Cadena epidemiológica heteróloga es:",
+      "options": [
+        {
+          "id": 39613,
+          "text": "Cuando la transmisión es directa.",
+          "correct": false
+        },
+        {
+          "id": 39614,
+          "text": "Cuando no hay separación en tiempo y espacio entre fuente de infección y huesped.",
+          "correct": false
+        },
+        {
+          "id": 39615,
+          "text": "Las enfermedades de transmisión sexual pertenecen a esta forma de transmisión.",
+          "correct": false
+        },
+        {
+          "id": 39616,
+          "text": "Las enfermedades por transmisión fecal-oral pertenecen a esta forma de transmisión.",
+          "correct": false
+        },
+        {
+          "id": 39617,
+          "text": "No son ciertas ninguna de las anteriores definiciones.",
+          "correct": true
+        }
+      ]
+    },
+    "q14447": {
+      "text": "Respecto a las manifestaciones extraintestinales de la enfermedad inflamatoria intestinal, es falso que:",
+      "options": [
+        {
+          "id": 72236,
+          "text": "Es típico que las artritis sean proporcionales a la actividad de la enfermedad.",
+          "correct": false
+        },
+        {
+          "id": 72237,
+          "text": "Las artritis son más frecuentes en enfermos con afectación colónica que en los que sólo padecen afectación del intestino delgado.",
+          "correct": false
+        },
+        {
+          "id": 72238,
+          "text": "La espondilitis anquilosante no guarda relación con la actividad de la enfermedad.",
+          "correct": false
+        },
+        {
+          "id": 72239,
+          "text": "El pioderma gangrenoso suele afectar al tronco, y su gravedad es proporcional a la actividad de la enfermedad intestinal.",
+          "correct": false
+        },
+        {
+          "id": 72240,
+          "text": "Con frecuencia las artritis periféricas anteceden a la clínica intestinal.",
+          "correct": true
+        }
+      ]
+    },
+    "q10316": {
+      "text": "Respecto al shock séptico (fase hipermetabólica), señale la afirmación correcta:",
+      "options": [
+        {
+          "id": 51580,
+          "text": "La respuesta inflamatoria es solo debida al proceso infeccioso.",
+          "correct": false
+        },
+        {
+          "id": 51581,
+          "text": "Durante el shock séptico existe incremento del consumo de oxigeno, hipoglicemia, lipólisis y proteólisis.",
+          "correct": true
+        },
+        {
+          "id": 51582,
+          "text": "Durante el shock séptico existe disminución del consumo de oxigeno, hipoglicemia, lipólisis y proteólisis.",
+          "correct": false
+        },
+        {
+          "id": 51583,
+          "text": "Durante el shock séptico solo existe difusión a nivel vascular.",
+          "correct": false
+        },
+        {
+          "id": 51584,
+          "text": "Ninguna de las anteriores.",
           "correct": false
         }
       ]
