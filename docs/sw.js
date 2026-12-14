@@ -1,4 +1,4 @@
-const CACHE_NAME = 'iresidencia-offline-v14';
+const CACHE_NAME = 'iresidencia-offline-v15';
 const CORE_FILES = [
   './',
   './index.html',
