@@ -79,8 +79,19 @@ main{padding-bottom:6.8rem}
 .edit-opt-row.is-correct{border-color:var(--teal);background:#1b3331}
 .edit-opt-row input[type=radio]{accent-color:var(--teal);width:1.1rem;height:1.1rem;flex-shrink:0}
 .edit-opt-row input[type=text]{flex:1;min-width:0;padding:.45rem .6rem}
+.weak-card{background:linear-gradient(135deg,#2d1d23,#202020);border:1px solid #8a4453;border-radius:1.15rem;padding:1rem;margin-bottom:.95rem}
+.weak-grid{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-top:.6rem}
+.weak-item{background:#1c1619;border:1px solid #6b3541;border-radius:.9rem;padding:.75rem .85rem}
+.weak-badge{display:inline-block;background:#592a35;color:#ffb4c2;border-radius:999px;padding:.12rem .5rem;font-size:.68rem;font-weight:700;margin-left:.35rem;vertical-align:middle}
+.cat-stat.weak-week{border:1px solid #7d3c4a;background:#2a1f23}
+.anki-box{background:#1b1d24;border:1px solid #4d3f6b;border-radius:1rem;padding:.85rem .95rem;margin-top:.7rem}
+.anki-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem .7rem;background:var(--panel2);border-radius:.8rem;margin-bottom:.45rem;flex-wrap:wrap}
+.anki-row:last-child{margin-bottom:0}
+.fail-pill{display:inline-block;background:#4d2530;color:#ffaabb;border-radius:999px;padding:.12rem .5rem;font-size:.72rem;font-weight:700}
+.src-pill{display:inline-block;background:#2f2b3a;color:#cbb9ec;border-radius:999px;padding:.08rem .42rem;font-size:.68rem;font-weight:600}
+.log-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.5rem .65rem;background:var(--panel2);border-radius:.75rem;margin-bottom:.4rem;font-size:.8rem}
 #toast{position:fixed;bottom:5.2rem;left:50%;transform:translateX(-50%);background:#3a3047;color:#fff;padding:.7rem 1.1rem;border-radius:.8rem;box-shadow:0 8px 24px #0008;z-index:100;display:none;max-width:90vw;font-size:.86rem}
-@media(max-width:740px){.grid{grid-template-columns:repeat(2,1fr)}.stat-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:740px){.grid{grid-template-columns:repeat(2,1fr)}.stat-grid{grid-template-columns:1fr 1fr}.weak-grid{grid-template-columns:1fr}}
 @media(max-width:460px){.grid{grid-template-columns:1fr}.stat-grid{grid-template-columns:1fr 1fr}.brand small{display:none}}
 </style>
 </head>
@@ -113,7 +124,7 @@ main{padding-bottom:6.8rem}
 <div id="toast"></div>
 <script>
 const REPO = 'drcarlosperseverance-beep/iResidencia-Gemini';
-const CACHE_NAME = 'iresidencia-offline-v13';
+const CACHE_NAME = 'iresidencia-offline-v14';
 const IS_APK = /iResidenciaAPK/i.test(navigator.userAgent||'');
 const CAT_ICONS = {0:'📝',1:'🩺',2:'🧬',3:'🏥',4:'👶',5:'🫀',6:'🤰',7:'🚑',8:'👁️',9:'🧠'};
 const DEFAULT_CATS = [
@@ -136,13 +147,19 @@ const state = {
   deletedSimIds:JSON.parse(localStorage.getItem('ires_del_sims')||'[]'),
   deletedMarkIds:JSON.parse(localStorage.getItem('ires_del_marks')||'[]'),
   questionEdits:JSON.parse(localStorage.getItem('ires_q_edits')||'{}'),
+  answerLog:JSON.parse(localStorage.getItem('ires_answer_log')||'[]'),
+  ankiDone:JSON.parse(localStorage.getItem('ires_anki_done')||'{}'),
+  statsPeriod:localStorage.getItem('ires_stats_period')||'7d',
   ghToken:localStorage.getItem('ires_gh_token')||'',
   pendingSync:localStorage.getItem('ires_pending')==='1',
   offlineReady:IS_APK || localStorage.getItem('ires_offline_ready')==='1',
   downloadingOffline:false,
   statsComputing:false,
+  logBackfilling:false,
   syncing:false,
   showSummary:false,
+  showAnkiPassed:false,
+  showLogViewer:false,
   reviewFilter:'all',
   activeQuiz:null, timer:null, catCache:{}, examsCache:null
 };
@@ -164,6 +181,7 @@ function applyQuestionEdit(q){
     text: ed.text != null ? ed.text : q.text,
     options: newOpts,
     explanation: ed.explanation !== undefined ? ed.explanation : q.explanation,
+    tema: ed.tema !== undefined && ed.tema !== '' ? ed.tema : q.tema,
     _edited: true
   };
 }
@@ -177,9 +195,354 @@ function saveLocal(markPending){
   localStorage.setItem('ires_del_sims',JSON.stringify(state.deletedSimIds));
   localStorage.setItem('ires_del_marks',JSON.stringify(state.deletedMarkIds));
   localStorage.setItem('ires_q_edits',JSON.stringify(state.questionEdits));
+  localStorage.setItem('ires_answer_log',JSON.stringify((state.answerLog||[]).slice(0,6000)));
+  localStorage.setItem('ires_anki_done',JSON.stringify(state.ankiDone||{}));
   localStorage.setItem('ires_meta',JSON.stringify(state.meta));
   localStorage.setItem('ires_gemini',JSON.stringify(state.gemini));
   if(markPending){ state.pendingSync=true; localStorage.setItem('ires_pending','1'); }
+}
+
+function normStr(s){
+  return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+}
+function normalizeTopicKey(tema){
+  return normStr(tema).replace(/[^a-z0-9]+/g,' ').trim();
+}
+function getQuestionSource(q){
+  if(!q) return 'banco';
+  const id=String(q.id||'');
+  if(q.origin || /^g\d|^gemini/i.test(id)) return 'ia';
+  return 'banco';
+}
+function getQuestionMateria(q){
+  if(!q) return 'General';
+  const cid=Number(q.category!=null?q.category:0);
+  if(cid>0) return getCatName(cid);
+  if(q.categoryName) return q.categoryName;
+  return getCatName(0);
+}
+
+const TOPIC_RULES = [
+  ['Preeclampsia / Trastornos hipertensivos del embarazo', /\b(preeclampsia|eclampsia|hellp|hipertension gestacional|sulfato de magnesio|proteinuria.*gestante|gestante.*pa de)\b/],
+  ['Embarazo ectópico', /\b(embarazo ectopico|ectopico|trompa de falopio.*beta|arias-stella|metotrexato.*ectopico)\b/],
+  ['Hemorragia obstétrica / Placenta previa / DPPNI', /\b(placenta previa|desprendimiento prematuro|dppni|vasa previa|rotura uterina|acretismo)\b/],
+  ['Hemorragia posparto / Atonía uterina', /\b(hemorragia posparto|atonia uterina|oxitocina.*posparto|alumbramiento|inversion uterina)\b/],
+  ['Parto / Distocias / Partograma', /\b(partograma|trabajo de parto|distocia|bishop|maniobras de leopold|presentacion pelvica|forceps|cesarea|frecuencia cardiaca fetal|desaceleracion)\b/],
+  ['Diabetes gestacional', /\b(diabetes gestacional|curva de tolerancia.*gestante|macrosomia fetal)\b/],
+  ['RPM / Corioamnionitis / Parto pretérmino', /\b(ruptura prematura de membranas|corioamnionitis|parto pretermino|tocolisis|betametasona.*maduracion)\b/],
+  ['Aborto / Enfermedad trofoblástica', /\b(aborto|mola hidatiforme|coriocarcinoma|enfermedad trofoblastica)\b/],
+  ['Cáncer cervicouterino / VPH', /\b(cancer cervicouterino|cervix|papanicolaou|vph|nic i|nic ii|nic iii|colposcopia|cuello uterino)\b/],
+  ['Cáncer de mama / Patología mamaria', /\b(cancer de mama|mamografia|birads|fibroadenoma|mastitis|nodulo mamario)\b/],
+  ['Endometriosis / Miomatosis / Ovario', /\b(endometriosis|mioma|leiomioma|ovario poliquistico|sop|quiste de ovario|cancer de ovario|cancer de endometrio|adenomiosis)\b/],
+  ['Anticoncepción / Planificación familiar', /\b(anticonceptiv|diu|levonorgestrel|planificacion familiar|implante subdermico)\b/],
+  ['ITS / Infecciones ginecológicas / EPI', /\b(enfermedad pelvica inflamatoria|vaginosis|tricomon|candidiasis vaginal|sifilis|chancro|gonorrea|clamidia|herpes genital)\b/],
+  ['Reanimación neonatal / Asfixia / Apgar', /\b(reanimacion neonatal|apgar|asfixia perinatal|encefalopatia hipoxico|silverman)\b/],
+  ['Ictericia neonatal', /\b(ictericia neonatal|hiperbilirrubinemia|kernicterus|fototerapia|incompatibilidad rh|incompatibilidad abo)\b/],
+  ['Sepsis neonatal / TORCH', /\b(sepsis neonatal|torch|toxoplasmosis congenita|citomegalovirus|rubeola congenita|sifilis congenita)\b/],
+  ['Dificultad respiratoria neonatal', /\b(membrana hialina|surfactante|taquipnea transitoria|aspiracion de meconio|enterocolitis necrotizante)\b/],
+  ['Cardiopatías congénitas', /\b(cardiopatia congenita|tetralogia de fallot|transposicion de grandes|civ\b|cia\b|ductus arterioso|coartacion de aorta|ebstein|flujo pulmonar aumentado)\b/],
+  ['Vacunación / PAI', /\b(vacuna|pai\b|bcg|pentavalente|rotavirus|srp|neumococo|antipolio|inmunizacion|cadena de frio)\b/],
+  ['Desnutrición / Crecimiento y desarrollo', /\b(desnutricion|kwashiorkor|marasmo|talla baja|desarrollo psicomotor|lactancia materna|alimentacion complementaria)\b/],
+  ['Diarrea aguda / Deshidratación pediátrica', /\b(diarrea aguda|deshidratacion|sales de rehidratacion|plan a|plan b|plan c|sro\b|disenteria)\b/],
+  ['Infecciones respiratorias pediátricas', /\b(bronquiolitis|crup|laringotraqueitis|epiglotitis|tos ferina|coqueluche|otitis media)\b/],
+  ['Exantemáticas / Kawasaki', /\b(sarampion|rubeola|varicela|escarlatina|kawasaki|exantema subito|megaloeritema|parvovirus)\b/],
+  ['Cirugía pediátrica', /\b(estenosis hipertrofica de piloro|invaginacion intestinal|hirschsprung|atresia esofagica|hernia diafragmatica|diverticulo de meckel|criptorquidia)\b/],
+  ['Tuberculosis', /\b(tuberculosis|bacilo de koch|isoniazida|rifampicina|pirazinamida|etambutol|antituberculos|pleuritis tuberculosa|ppd|gene\s?xpert)\b/],
+  ['Dengue / Arbovirosis', /\b(dengue|zika|chikungunya|fiebre amarilla|signos de alarma.*dengue|aedes)\b/],
+  ['Chagas / Leishmaniasis', /\b(chagas|trypanosoma|benznidazol|nifurtimox|leishmania|megaesofago|megacolon chagasico)\b/],
+  ['Malaria / Paludismo', /\b(malaria|paludismo|plasmodium|hipnozoit|primaquina|artemisinin|cloroquina)\b/],
+  ['VIH / SIDA / Oportunistas', /\b(vih|sida|antirretroviral|cd4|pneumocystis|criptococ|toxoplasmosis cerebral|sarcoma de kaposi)\b/],
+  ['Diabetes mellitus / Cetoacidosis / EHH', /\b(diabetes|cetoacidosis|estado hiperosmolar|insulina|metformina|hba1c|antidiabeticos|hipoglucemia)\b/],
+  ['Hipertensión arterial', /\b(hipertension arterial|antihipertensiv|emergencia hipertensiva|enalapril|losartan|amlodipino|crisis hipertensiva)\b/],
+  ['Insuficiencia cardíaca', /\b(insuficiencia cardiaca|fraccion de eyeccion|nyha|edema agudo de pulmon|bnp|nt-probnp)\b/],
+  ['Síndrome coronario agudo / IAM', /\b(infarto agudo|sindrome coronario|angina|troponina|elevacion del st|scacest|scasest|aterosclerosis coronaria)\b/],
+  ['Arritmias / Fibrilación auricular / WPW', /\b(fibrilacion auricular|flutter|taquicardia supraventricular|wolff-parkinson-white|wpw|bloqueo av|torsades|qt prolongado|marcapasos|amiodarona)\b/],
+  ['Valvulopatías / Endocarditis / Fiebre reumática', /\b(endocarditis|criterios de duke|fiebre reumatica|estenosis aortica|estenosis mitral|insuficiencia mitral|insuficiencia aortica|soplo)\b/],
+  ['Tromboembolia pulmonar / TVP', /\b(tromboembolia pulmonar|tep\b|trombosis venosa profunda|tvp\b|wells|dimero d|s1q3t3|anticoagulacion)\b/],
+  ['Neumonía / Derrame pleural', /\b(neumonia|derrame pleural|empiema|criterios de light|curb-65|absceso pulmonar)\b/],
+  ['Asma / EPOC', /\b(asma|epoc|broncodilatador|espirometria|fev1|salbutamol|enfisema|bronquitis cronica)\b/],
+  ['Sepsis / Shock', /\b(sepsis|shock septico|shock hipovolemico|shock cardiogenico|shock distributivo|qsofa|noradrenalina|lactato)\b/],
+  ['Cirrosis / Hipertensión portal / Hepatitis', /\b(cirrosis|hipertension portal|ascitis|peritonitis bacteriana espontanea|encefalopatia hepatica|varices esofagicas|hepatitis|child-pugh|meld)\b/],
+  ['Enfermedad inflamatoria intestinal', /\b(crohn|colitis ulcerosa|enfermedad inflamatoria intestinal|eritema nodoso.*colitis)\b/],
+  ['Úlcera péptica / ERGE / H. pylori', /\b(ulcera peptica|helicobacter|erge|esofago de barrett|gastritis|dispepsia|acalasia)\b/],
+  ['Pancreatitis aguda / crónica', /\b(pancreatitis|ranson|bisap|balthazar|amilasa|lipasa)\b/],
+  ['Insuficiencia renal / Glomerulopatías', /\b(insuficiencia renal|lesion renal aguda|enfermedad renal cronica|sindrome nefrotico|sindrome nefritico|glomerulonefritis|filtracion glomerular|hemodialisis)\b/],
+  ['Trastornos hidroelectrolíticos / Ácido-base', /\b(hiponatremia|hipernatremia|hipopotasemia|hiperpotasemia|hipocalcemia|hipercalcemia|acidosis metabolica|alcalosis|anion gap|gasometria)\b/],
+  ['Tiroides (Hipo / Hiper / Cáncer)', /\b(tiroides|hipotiroidismo|hipertiroidismo|graves|hashimoto|tormenta tiroidea|tiroidectomia|carcinoma papilar|nodulo tiroideo)\b/],
+  ['Suprarrenal / Hipófisis / Endocrinología', /\b(addison|insuficiencia suprarrenal|cushing|feocromocitoma|hiperaldosteronismo|prolactinoma|acromegalia|diabetes insipida|siadh|paratiroides|estatinas|dislipidemia)\b/],
+  ['Anemias / Hematología', /\b(anemia|ferropenica|megaloblastica|hemolitica|talasemia|drepanocit|aplasia medular|ferritina|reticulocitos)\b/],
+  ['Leucemias / Linfomas / Mieloma / Coagulación', /\b(leucemia|linfoma|hodgkin|mieloma multiple|amiloidosis|coagulacion intravascular|hemofilia|von willebrand|purpura trombocitopenica|trombocitopenia)\b/],
+  ['ACV / Neurología / Meningitis / Epilepsia', /\b(acv\b|accidente cerebrovascular|ictus|hemorragia subaracnoidea|meningitis|epilepsia|status epileptico|guillain-barre|miastenia gravis|parkinson|esclerosis multiple|cefalea|migrana)\b/],
+  ['Reumatología (Lupus / AR / Vasculitis / Gota)', /\b(lupus|artritis reumatoide|vasculitis|gota|hiperuricemia|espondilitis|esclerodermia|sjogren|artritis septica|osteoartritis)\b/],
+  ['Apendicitis aguda', /\b(apendicitis|alvarado|mcburney|rovsing|apendicectomia)\b/],
+  ['Patología biliar (Colecistitis / Colangitis)', /\b(colecistitis|colelitiasis|coledocolitiasis|colangitis|murphy|charcot|reynolds|vesicula biliar|colecistectomia)\b/],
+  ['Obstrucción intestinal / Isquemia mesentérica', /\b(obstruccion intestinal|volvulo|ileo|isquemia mesenterica|perforacion intestinal|peritonitis)\b/],
+  ['Hernias de pared abdominal', /\b(hernia inguinal|hernia femoral|hernia crural|hernia umbilical|hernia incisional|lichtenstein|bassini|incarcerada|estrangulada)\b/],
+  ['Hemorragia digestiva', /\b(hemorragia digestiva|melena|hematemesis|hematoquecia|forrest|blatchford|rockall)\b/],
+  ['Trauma / ATLS / Tórax / TCE', /\b(atls|politraumatizado|hemotorax|neumotorax|taponamiento cardiaco|transfusion masiva|hematoma epidural|hematoma subdural|traumatismo craneoencefalico|glasgow|fast\b|trauma abdominal)\b/],
+  ['Quemaduras', /\b(quemadura|parkland|regla de los 9|escarotomia)\b/],
+  ['Cirugía vascular periférica', /\b(insuficiencia venosa|safena|trendelemburg|isquemia arterial|aneurisma de aorta|claudicacion intermitente|pie diabetico)\b/],
+  ['Oncología quirúrgica GI / Anorrectal', /\b(cancer gastrico|cancer colorrectal|cancer de colon|cancer de esofago|hemorroides|fisura anal|fistula perianal|absceso perianal)\b/],
+  ['Urología', /\b(litiasis renal|calculo ureteral|hiperplasia prostatica|cancer de prostata|torsion testicular|azoospermia|infertilidad masculina|infeccion urinaria|pielonefritis)\b/],
+  ['Traumatología / Ortopedia', /\b(fractura|luxacion|sindrome compartimental|osteomielitis|lesion del nervio|esguince|lesion de menisco|cadera)\b/],
+  ['Anestesiología / Preoperatorio / Heridas', /\b(clasificacion asa|anestesia|cicatrizacion|infeccion del sitio quirurgico|nutricion parenteral|dehiscencia)\b/],
+  ['Psiquiatría (Bipolar / Depresión / Psicosis / Sustancias)', /\b(trastorno bipolar|maniaco|hipomaniaco|depresion|suicid|esquizofrenia|psicosis|ansiedad|panico|toc\b|tept|heroina|abstinencia|alcoholismo|delirium|alzheimer|demencia|antipsicotico|litio|isrs|benzodiacepina)\b/],
+  ['Dermatología', /\b(urticaria|psoriasis|melanoma|carcinoma basocelular|penfigo|penfigoide|dermatitis|stevens-johnson|celulitis|erisipela|escabiosis|tina)\b/],
+  ['Oftalmología', /\b(glaucoma|uveitis|desprendimiento de retina|conjuntivitis|catarata|queratitis|retinopatia|neuritis optica)\b/],
+  ['ORL (Otorrinolaringología)', /\b(vertigo|meniere|sinusitis|epistaxis|faringoamigdalitis|absceso periamigdalino|hipoacusia|paralisis facial|colesteatoma)\b/],
+  ['Epidemiología / Bioestadística', /\b(sensibilidad|especificidad|valor predictivo|odds ratio|riesgo relativo|incidencia|prevalencia|ensayo clinico|casos y controles|cohorte|tasa de mortalidad|chi cuadrado|p valor|sesgo)\b/],
+  ['Salud Pública / Gestión / Zoonosis', /\b(safci|sus\b|vigilancia epidemiologica|brote|epidemia|endemia|rabia|leptospirosis|hantavirus|fiebre tifoidea|colera|prevencion primaria|prevencion secundaria)\b/],
+  ['Anatomía / Embriología', /\b(arco faringeo|nervio trigemino|plexo braquial|arteria|musculo|inervacion|embriolog|derivado de|triangulo de|agujero|foramen|ligamento)\b/],
+  ['Farmacología / Toxicología', /\b(mecanismo de accion|farmacocinetica|vida media|antidoto|intoxicacion|organofosforados|paracetamol|betabloqueante|inhibidor|receptor|citocromo)\b/],
+  ['Microbiología / Inmunología / Patología', /\b(bacteria|gram positiv|gram negativ|virus|hongo|parasito|inmunoglobulina|complemento|linfocito|interleucina|hipersensibilidad|necrosis|apoptosis|histologia|biopsia)\b/]
+];
+
+function extractQuestionTopic(q){
+  if(!q) return 'General';
+  const ed = state.questionEdits && state.questionEdits[String(q.id)];
+  if(ed && ed.tema && ed.tema.trim()) return ed.tema.trim();
+  if(q.tema && String(q.tema).trim()) return String(q.tema).trim();
+  if(q.topic && String(q.topic).trim()) return String(q.topic).trim();
+  if(q.subtema && String(q.subtema).trim()) return String(q.subtema).trim();
+  const norm = normStr((q.text||'') + ' ' + (q.explanation||''));
+  for(let i=0;i<TOPIC_RULES.length;i++){
+    if(TOPIC_RULES[i][1].test(norm)) return TOPIC_RULES[i][0];
+  }
+  const mat = getQuestionMateria(q);
+  return mat + ' · General';
+}
+
+function recordAnswerEntry(qz, q, chosenOptId, customTs, preserveExistingTs){
+  if(!qz || !q || chosenOptId==null) return;
+  const opt = Array.isArray(q.options) ? q.options.find(o=>o.id===chosenOptId) : null;
+  const correct = !!(opt && opt.correct);
+  const blockId = String(qz.id);
+  const qid = String(q.id);
+  const entryId = blockId + '_' + qid;
+  const cid = Number(q.category!=null ? q.category : 0);
+  const materia = getQuestionMateria(q);
+  const tema = extractQuestionTopic(q);
+  const source = getQuestionSource(q);
+  if(!Array.isArray(state.answerLog)) state.answerLog = [];
+  const idx = state.answerLog.findIndex(e=>e && e.id===entryId);
+  const ts = (preserveExistingTs && idx>=0 && state.answerLog[idx].ts)
+    ? state.answerLog[idx].ts
+    : (customTs || Date.now());
+  const entry = {
+    id: entryId,
+    date: new Date(ts).toISOString(),
+    ts,
+    questionId: qid,
+    categoryId: cid,
+    materia,
+    tema,
+    correct,
+    source,
+    blockId
+  };
+  if(idx>=0) state.answerLog[idx] = entry;
+  else state.answerLog.unshift(entry);
+  if(state.answerLog.length > 6000) state.answerLog = state.answerLog.slice(0, 6000);
+}
+
+function parseHistoryTimestamp(item){
+  if(!item) return Date.now();
+  const numId = Number(item.id);
+  if(numId && numId > 1e12 && numId < 4e12) return numId;
+  if(item.fecha){
+    const m = String(item.fecha).match(/(\d{1,2})\/(\d{1,2})\/(\d{4})(?:,?\s+(\d{1,2}):(\d{2})(?::(\d{2}))?)?/);
+    if(m){
+      const d = new Date(Number(m[3]), Number(m[2])-1, Number(m[1]), Number(m[4]||12), Number(m[5]||0), Number(m[6]||0));
+      if(!isNaN(d.getTime())) return d.getTime();
+    }
+    const p = Date.parse(item.fecha);
+    if(!isNaN(p)) return p;
+  }
+  return Date.now();
+}
+
+async function backfillAnswerLogFromHistory(){
+  if(state.logBackfilling) return;
+  const items = (state.history||[]).filter(h=>Array.isArray(h.questionIds) && h.questionIds.length && h.answers && Object.keys(h.answers).length);
+  if(!items.length) return;
+  const existingBlocks = new Set((state.answerLog||[]).map(e=>String(e.blockId||'')));
+  const missing = items.filter(h=>{
+    const bid1 = String(h.simId||'');
+    const bid2 = 'hist_' + String(h.id);
+    return !existingBlocks.has(bid1) && !existingBlocks.has(bid2);
+  });
+  if(!missing.length) return;
+  state.logBackfilling = true;
+  try{
+    const byId = {};
+    const neededCats = new Set();
+    let needsExams = false;
+    missing.forEach(item=>{
+      if(item.questionIds.some(id=>String(id).startsWith('e'))) needsExams = true;
+      (item.categories||[1,2,3,4,5,6]).forEach(c=>{ if(Number(c)>0) neededCats.add(Number(c)); });
+    });
+    if(needsExams){
+      try{
+        const exPool = await loadExams();
+        exPool.forEach(q=>{ byId[String(q.id)] = applyQuestionEdit({...q, categoryName:q.categoryName||'Exámenes de Residencia'}); });
+      }catch(_){}
+    }
+    for(const cid of neededCats){
+      try{
+        const pool = await loadCat(cid);
+        const catName = getCatName(cid);
+        pool.forEach(q=>{ byId[String(q.id)] = applyQuestionEdit({...q, categoryName:catName}); });
+      }catch(_){}
+    }
+    (state.gemini.simulacrosGemini||[]).forEach(s=>{
+      (s.questions||[]).forEach(q=>{ byId[String(q.id)] = applyQuestionEdit({...q, categoryName:q.categoryName||getCatName(q.category)}); });
+    });
+    (state.gemini.preguntasExtra||[]).forEach(q=>{ byId[String(q.id)] = applyQuestionEdit(q); });
+
+    let added = 0;
+    missing.forEach(item=>{
+      const ts = parseHistoryTimestamp(item);
+      const pseudoQz = { id: item.simId ? String(item.simId) : ('hist_' + String(item.id)) };
+      item.questionIds.forEach(qid=>{
+        const ans = item.answers[qid];
+        if(ans == null) return;
+        const q = byId[String(qid)];
+        if(!q) return;
+        recordAnswerEntry(pseudoQz, q, ans, ts, true);
+        added++;
+      });
+    });
+    if(added > 0){
+      state.answerLog.sort((a,b)=>(b.ts||0)-(a.ts||0));
+      saveLocal(false);
+    }
+  }finally{
+    state.logBackfilling = false;
+    if((state.tab==='stats' && !state.activeQuiz) || (state.activeQuiz && state.activeQuiz.status==='completed')){
+      render();
+    }
+  }
+}
+
+function isTopicAnkiDone(key){
+  const v = state.ankiDone && state.ankiDone[key];
+  if(!v) return false;
+  if(typeof v === 'boolean') return v;
+  return !!v.done;
+}
+function toggleTopicAnki(key, failCount, markDone){
+  if(!state.ankiDone || typeof state.ankiDone!=='object') state.ankiDone = {};
+  if(markDone){
+    state.ankiDone[key] = { done:true, markedAt:new Date().toISOString(), failsAtMark:failCount||0, updatedAt:Date.now() };
+    toast('Marcado como "ya lo pasé a Anki" ✓');
+  }else{
+    state.ankiDone[key] = { done:false, updatedAt:Date.now() };
+    toast('Devuelto a pendientes de Anki');
+  }
+  saveLocal(true);
+  pushUserSyncToGitHub(true);
+  render();
+}
+function getFailedTopicsTwiceOrMore(currentBlockId){
+  const map = {};
+  (state.answerLog||[]).forEach(e=>{
+    if(!e || !e.tema) return;
+    const key = normalizeTopicKey(e.tema);
+    if(!key) return;
+    if(!map[key]){
+      map[key] = { key, tema:e.tema, failCount:0, total:0, materias:new Set(), sources:new Set(), lastTs:0, inCurrentBlock:false };
+    }
+    const g = map[key];
+    g.total++;
+    if(e.materia) g.materias.add(e.materia);
+    if(e.source) g.sources.add(e.source);
+    if(!e.correct){
+      g.failCount++;
+      if((e.ts||0) > g.lastTs) g.lastTs = e.ts||0;
+      if(currentBlockId && String(e.blockId)===String(currentBlockId)) g.inCurrentBlock = true;
+    }
+  });
+  return Object.values(map)
+    .filter(g=>g.failCount >= 2 && !/·\s*General$/i.test(g.tema))
+    .map(g=>({
+      ...g,
+      materiasArr: Array.from(g.materias),
+      sourcesArr: Array.from(g.sources),
+      ankiDone: isTopicAnkiDone(g.key)
+    }))
+    .sort((a,b)=>(b.failCount - a.failCount) || (b.lastTs - a.lastTs));
+}
+function renderFailedTopicsSection(currentBlockId, compactTitle){
+  const all = getFailedTopicsTwiceOrMore(currentBlockId);
+  const pending = all.filter(x=>!x.ankiDone);
+  const passed = all.filter(x=>x.ankiDone);
+  const title = compactTitle || '🧠 Temas fallados 2+ veces (pasar a Anki)';
+  if(!all.length){
+    return `<div class="anki-box"><div class="row"><strong>${title}</strong><span class="muted" style="font-size:.76rem">0 temas</span></div><div class="muted" style="font-size:.8rem;margin-top:.35rem">Todavía no tenés temas fallados 2 o más veces. Cuando acumules 2 fallos en un mismo tema (en banco fijo o IA), aparecerá aquí para pasarlo a Anki.</div></div>`;
+  }
+  const showAll = !!state.showAllAnkiPending;
+  const visiblePending = showAll ? pending : pending.slice(0, 12);
+  const pendingHtml = pending.length ? visiblePending.map(t=>{
+    const safeKey = esc(t.key).replace(/'/g,"&#39;");
+    const matLabel = t.materiasArr.slice(0,2).join(' · ');
+    const srcLabel = t.sourcesArr.length>1 ? 'Banco + IA' : (t.sourcesArr[0]==='ia'?'IA':'Banco');
+    return `<div class="anki-row">
+      <div style="min-width:0;flex:1">
+        <div><strong>${esc(t.tema)}</strong> <span class="fail-pill">${t.failCount} fallos</span>${t.inCurrentBlock?' <span class="src-pill" style="background:#3d2f1e;color:var(--amber)">En este bloque</span>':''}</div>
+        <div class="muted" style="font-size:.76rem;margin-top:.15rem">${esc(matLabel)} · <span class="src-pill">${srcLabel}</span></div>
+      </div>
+      <button class="teal btn-sm" onclick="toggleTopicAnki('${safeKey}',${t.failCount},true)">✓ Ya lo pasé a Anki</button>
+    </div>`;
+  }).join('') + (pending.length > 12 ? `<div style="margin-top:.45rem"><button class="ghost btn-sm" onclick="state.showAllAnkiPending=!state.showAllAnkiPending;render()">${showAll?'Mostrar menos ▴':'Ver todos los '+pending.length+' temas ▾'}</button></div>` : '')
+  : `<div class="muted" style="font-size:.82rem;padding:.35rem 0">¡Excelente! Ya marcaste todos los temas fallados 2+ veces como pasados a Anki ✓</div>`;
+
+  let passedHtml = '';
+  if(passed.length){
+    passedHtml = `<div style="margin-top:.55rem">
+      <button class="ghost btn-sm" onclick="state.showAnkiPassed=!state.showAnkiPassed;render()">${state.showAnkiPassed?'Ocultar pasados a Anki ▴':'Ver ya pasados a Anki ('+passed.length+') ▾'}</button>
+      ${state.showAnkiPassed?`<div style="margin-top:.45rem">${passed.map(t=>{
+        const safeKey = esc(t.key).replace(/'/g,"&#39;");
+        return `<div class="anki-row" style="opacity:.78">
+          <div style="min-width:0;flex:1">
+            <div><span style="color:var(--teal)">✓</span> <strong>${esc(t.tema)}</strong> <span class="muted" style="font-size:.75rem">(${t.failCount} fallos)</span></div>
+            <div class="muted" style="font-size:.74rem">${esc(t.materiasArr.slice(0,2).join(' · '))}</div>
+          </div>
+          <button class="ghost btn-sm" onclick="toggleTopicAnki('${safeKey}',${t.failCount},false)">Desmarcar</button>
+        </div>`;
+      }).join('')}</div>`:''}
+    </div>`;
+  }
+  return `<div class="anki-box">
+    <div class="row" style="margin-bottom:.5rem">
+      <strong>${title}</strong>
+      <span class="muted" style="font-size:.78rem">${pending.length} pendiente${pending.length===1?'':'s'}${passed.length?' · '+passed.length+' en Anki':''}</span>
+    </div>
+    ${pendingHtml}
+    ${passedHtml}
+  </div>`;
+}
+function computeSubjectWindowStats(days){
+  const cutoff = days ? (Date.now() - days * 86400 * 1000) : 0;
+  const agg = {};
+  const baseCats = (state.meta.categories&&state.meta.categories.length)?state.meta.categories:DEFAULT_CATS;
+  DEFAULT_CATS.forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,total:0,pct:0}; });
+  baseCats.forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,total:0,pct:0}; });
+  (state.answerLog||[]).forEach(e=>{
+    if(!e) return;
+    if(cutoff && (e.ts||0) < cutoff) return;
+    const cid = Number(e.categoryId!=null ? e.categoryId : 0);
+    if(!agg[cid]) agg[cid]={id:cid,name:e.materia||getCatName(cid),ok:0,bad:0,total:0,pct:0};
+    agg[cid].total++;
+    if(e.correct) agg[cid].ok++;
+    else agg[cid].bad++;
+  });
+  Object.values(agg).forEach(s=>{ s.pct = s.total ? Math.round(s.ok/s.total*100) : 0; });
+  return agg;
+}
+function setStatsPeriod(p){
+  state.statsPeriod = p;
+  localStorage.setItem('ires_stats_period', p);
+  render();
 }
 function removeMark(id){
   const qid=String(id);
@@ -247,8 +610,13 @@ function restoreDeletedSims(){
 function deleteHistoryItem(histId, title){
   if(!confirm('¿Eliminar "'+(title||'este simulacro')+'" del historial y de tus estadísticas?')) return;
   const hid = String(histId);
+  const removed = state.history.find(x=>String(x.id)===hid);
   state.history = state.history.filter(x=>String(x.id)!==hid);
   if(!state.deletedHistoryIds.includes(hid)) state.deletedHistoryIds.push(hid);
+  if(removed && Array.isArray(state.answerLog)){
+    const bids = new Set([String(removed.simId||''), 'hist_'+hid].filter(Boolean));
+    state.answerLog = state.answerLog.filter(e=>!e || !bids.has(String(e.blockId||'')));
+  }
   saveLocal(true);
   pushUserSyncToGitHub(true);
   toast('Resultado eliminado ✓');
@@ -322,7 +690,7 @@ async function fetchRemoteUserSync(q){
 
 async function syncAll(showMsg){
   updateStatusBar();
-  if(!navigator.onLine){ if(showMsg) toast('Sin internet: usando datos guardados en tu dispositivo.'); render(); return; }
+  if(!navigator.onLine){ if(showMsg) toast('Sin internet: usando datos guardados en tu dispositivo.'); backfillAnswerLogFromHistory(); render(); return; }
   if(state.syncing) return;
   state.syncing=true; updateStatusBar();
   const q='?t='+Date.now();
@@ -372,6 +740,27 @@ async function syncAll(showMsg){
         });
         state.questionEdits = mergedEdits;
       }
+      if(Array.isArray(remote.answerLog)){
+        const byEntryId = new Map((state.answerLog||[]).filter(e=>e&&e.id).map(e=>[String(e.id), e]));
+        remote.answerLog.forEach(re=>{
+          if(!re || !re.id) return;
+          const eid = String(re.id);
+          const loc = byEntryId.get(eid);
+          if(!loc || (re.ts||0) > (loc.ts||0)) byEntryId.set(eid, re);
+        });
+        state.answerLog = Array.from(byEntryId.values()).sort((a,b)=>(b.ts||0)-(a.ts||0)).slice(0, 6000);
+      }
+      if(remote.ankiDone && typeof remote.ankiDone==='object'){
+        const mergedAnki = Object.assign({}, state.ankiDone||{});
+        Object.entries(remote.ankiDone).forEach(([k, rv])=>{
+          if(rv == null) return;
+          const lv = mergedAnki[k];
+          const rUpd = (typeof rv==='object' && rv.updatedAt) ? rv.updatedAt : 0;
+          const lUpd = (lv && typeof lv==='object' && lv.updatedAt) ? lv.updatedAt : 0;
+          if(!lv || rUpd > lUpd) mergedAnki[k] = rv;
+        });
+        state.ankiDone = mergedAnki;
+      }
       if(Array.isArray(remote.savedQuizzes)){
         const doneSimIds = new Set(state.history.map(h=>String(h.simId||'')));
         const bySid = new Map((state.savedQuizzes||[]).map(x=>[String(x.id), x]));
@@ -386,6 +775,7 @@ async function syncAll(showMsg){
       }
     }
     saveLocal(false);
+    backfillAnswerLogFromHistory();
     if(state.pendingSync && state.ghToken) await pushUserSyncToGitHub(true);
     if(!state.offlineReady && !IS_APK) downloadOfflinePack(true);
     if(showMsg) toast(state.pendingSync && !state.ghToken ? 'Actualizado (agregá tu token en ⚙ para subir tu progreso)' : 'Sincronizado ✓');
@@ -411,6 +801,8 @@ async function pushUserSyncToGitHub(silent, retry){
       marks:state.marks,
       planDone:state.planDone,
       questionEdits:state.questionEdits||{},
+      answerLog:(state.answerLog||[]).slice(0,5000),
+      ankiDone:state.ankiDone||{},
       deletedHistoryIds:state.deletedHistoryIds.slice(-300),
       deletedSimIds:state.deletedSimIds.slice(-100),
       deletedMarkIds:state.deletedMarkIds.slice(-500),
@@ -711,7 +1103,8 @@ function renderRunner(root){
         const bCls=pct>=70?'':(pct>=50?'mid':'low');
         return `<div class="cat-stat"><div class="row"><span>${CAT_ICONS[cid]||'📘'} <strong>${esc(getCatName(cid))}</strong></span><strong class="${cls}">${pct}%</strong></div><div class="bar"><span class="${bCls}" style="width:${pct}%"></span></div><div class="muted" style="font-size:.76rem">${st.ok}/${st.total} correctas · ${st.bad} inc.${st.un?' · '+st.un+' sin resp.':''}</div></div>`;
       }).join('')+'</div>' : '';
-      detailsHtml=`<div style="margin-top:.55rem;padding-top:.55rem;border-top:1px solid #333"><div class="muted" style="font-size:.82rem">${sc.ok} correctas · ${sc.bad} incorrectas · ${sc.un} sin responder · ${fmtTime(qz.elapsed)}</div>${catHtml}</div>`;
+      const ankiHtml = renderFailedTopicsSection(qz.id, '🧠 Fallados 2+ veces (pasar a Anki)');
+      detailsHtml=`<div style="margin-top:.55rem;padding-top:.55rem;border-top:1px solid #333"><div class="muted" style="font-size:.82rem">${sc.ok} correctas · ${sc.bad} incorrectas · ${sc.un} sin responder · ${fmtTime(qz.elapsed)}</div>${catHtml}${ankiHtml}</div>`;
     }
     const pctCls=sc.pct>=70?'pct-hi':(sc.pct>=50?'pct-mid':'pct-lo');
     sum=`<div class="summary-bar"><div class="row"><div><strong class="${pctCls}" style="font-size:1.15rem">${sc.pct}%</strong> <span class="muted" style="font-size:.8rem">(${sc.ok}✓ · ${sc.bad+sc.un}✗)</span></div><div class="row" style="gap:.35rem"><button class="ghost btn-sm" onclick="state.showSummary=!state.showSummary;render()">${state.showSummary?'Ocultar ▴':'Resumen ▾'}</button><button class="primary btn-sm" onclick="state.activeQuiz=null;setTab('history')">Salir</button></div></div>${detailsHtml}</div>`;
@@ -723,6 +1116,7 @@ function renderRunner(root){
     </div>`;
   }
 
+  const qTema = extractQuestionTopic(q);
   root.innerHTML=`${sum}<div class="row" style="margin-bottom:.35rem">
     <div><strong>${esc(qz.title)}</strong><div class="muted" style="font-size:.78rem">Pregunta ${qz.index+1}/${qz.questions.length} · <span id="tVal" style="color:var(--teal)">${fmtTime(qz.elapsed)}</span></div></div>
     ${qz.status==='ongoing'?`<div class="row" style="gap:.35rem"><button class="ghost btn-sm" title="Cambiar modo de corrección" onclick="toggleQuizMode()">${qz.mode==='immediate'?'⚡ Al responder':'📋 Al final'}</button><button class="ghost btn-sm" onclick="saveAndExitQuiz()">⏸ Guardar</button></div>`:''}
@@ -730,7 +1124,7 @@ function renderRunner(root){
   ${filterHtml}
   <div class="qnav">${nav}</div>
   <div id="swipeArea">
-    <div class="question-box">${esc(q.text)}<div><span class="tag">${esc(q.categoryName||'Residencia')}</span><span class="tag">${esc(q.id)}</span>${q.origin?`<span class="tag">✦ ${esc(q.origin)}</span>`:''}${q._edited?`<span class="tag" style="background:#51b9b044;color:#d6faf7">✏️ Editada</span>`:''}</div></div>
+    <div class="question-box">${esc(q.text)}<div><span class="tag">${esc(q.categoryName||'Residencia')}</span><span class="tag">🏷 ${esc(qTema)}</span><span class="tag">${esc(q.id)}</span>${q.origin?`<span class="tag">✦ ${esc(q.origin)}</span>`:''}${q._edited?`<span class="tag" style="background:#51b9b044;color:#d6faf7">✏️ Editada</span>`:''}</div></div>
     <div class="answers">${ans}</div>
     ${rev&&q.explanation?`<div class="explain"><strong>Explicación:</strong> ${esc(q.explanation)}</div>`:''}
   </div>
@@ -778,16 +1172,32 @@ function computeCategoryBreakdown(questions, answers){
   return byCat;
 }
 function jumpQ(i){if(!state.activeQuiz||i<0||i>=state.activeQuiz.questions.length)return;state.activeQuiz.index=i;if(state.activeQuiz.status==='ongoing')upsertSavedQuiz(state.activeQuiz);render();}
-function pickAns(qid,oid){const qz=state.activeQuiz;qz.answers[qid]=oid;if(qz.mode==='immediate')qz.checked[qid]=true;upsertSavedQuiz(qz);render();}
+function pickAns(qid,oid){
+  const qz=state.activeQuiz;
+  qz.answers[qid]=oid;
+  if(qz.mode==='immediate'){
+    qz.checked[qid]=true;
+    const q=qz.questions.find(x=>String(x.id)===String(qid));
+    if(q) recordAnswerEntry(qz, q, oid, Date.now(), false);
+  }
+  upsertSavedQuiz(qz);
+  render();
+}
 function scoreQz(qz){let ok=0,bad=0,un=0;qz.questions.forEach(q=>{const a=qz.answers[q.id];if(a==null)un++;else if(q.options.find(o=>o.id===a)?.correct)ok++;else bad++;});return{ok,bad,un,total:qz.questions.length,pct:qz.questions.length?Math.round(ok/qz.questions.length*100):0};}
 function finishQz(){
   const qz=state.activeQuiz; clearInterval(state.timer); qz.status='completed';
   state.showSummary=true; state.reviewFilter='all';
+  const nowTs=Date.now();
+  qz.questions.forEach(q=>{
+    const a=qz.answers[q.id];
+    if(a!=null) recordAnswerEntry(qz, q, a, nowTs, true);
+  });
+  if(Array.isArray(state.answerLog)) state.answerLog.sort((a,b)=>(b.ts||0)-(a.ts||0));
   const sc=scoreQz(qz);
   const byCat=computeCategoryBreakdown(qz.questions, qz.answers);
   removeSavedQuiz(qz.id, false);
   const cats=Array.from(new Set(qz.questions.map(q=>q.category).filter(c=>c!=null && c!==0)));
-  state.history.unshift({id:Date.now(),simId:qz.id,fecha:new Date().toLocaleString('es'),titulo:qz.title,pct:sc.pct,ok:sc.ok,bad:sc.bad,un:sc.un,elapsed:qz.elapsed,categories:cats.length?cats:[1,2,3,4,5,6],byCategory:byCat,questionIds:qz.questions.map(q=>q.id),answers:{...qz.answers}});
+  state.history.unshift({id:nowTs,simId:qz.id,fecha:new Date(nowTs).toLocaleString('es'),titulo:qz.title,pct:sc.pct,ok:sc.ok,bad:sc.bad,un:sc.un,elapsed:qz.elapsed,categories:cats.length?cats:[1,2,3,4,5,6],byCategory:byCat,questionIds:qz.questions.map(q=>q.id),answers:{...qz.answers}});
   saveLocal(true); pushUserSyncToGitHub(false); render();
 }
 async function openHistoryReview(histId){
@@ -864,12 +1274,15 @@ function openQuestionEditor(qid){
       <strong style="min-width:1.2rem">${letters[i]||i+1})</strong>
       <input type="text" id="eqOpt_${i}" data-oid="${o.id}" value="${esc(o.text)}">
     </div>`).join('');
+  const curTema=extractQuestionTopic(q);
   const modal=document.getElementById('qEditModal');
   modal.innerHTML=`<div class="modal-box">
     <div class="row" style="margin-bottom:.75rem">
       <div><h3 style="margin:0">✏️ Editar pregunta</h3><span class="muted" style="font-size:.78rem">${esc(q.id)} · ${esc(q.categoryName||'Residencia')}</span></div>
       <button class="ghost btn-sm" onclick="closeQuestionEditor()">✕</button>
     </div>
+    <label class="muted" style="font-size:.8rem;display:block;margin-bottom:.25rem">Tema (para registro y lista Anki):</label>
+    <input type="text" id="eqTema" value="${esc(curTema)}" style="width:100%;margin-bottom:.65rem" placeholder="Ej: Preeclampsia, Tuberculosis, Dengue…">
     <label class="muted" style="font-size:.8rem;display:block;margin-bottom:.25rem">Enunciado:</label>
     <textarea id="eqText">${esc(q.text)}</textarea>
     <label class="muted" style="font-size:.8rem;display:block;margin:.75rem 0 .35rem">Opciones <span style="color:var(--teal)">(marcá el círculo de la opción correcta)</span>:</label>
@@ -923,11 +1336,13 @@ function saveQuestionEdit(qid){
   }));
   if(options.some(o=>!o.text)){ toast('Ninguna opción puede quedar vacía.'); return; }
   const explanation=(document.getElementById('eqExp')?.value||'').trim();
+  const tema=(document.getElementById('eqTema')?.value||'').trim();
 
   state.questionEdits[id]={
     text,
     options,
     explanation,
+    tema,
     updatedAt:new Date().toISOString()
   };
 
@@ -941,6 +1356,9 @@ function saveQuestionEdit(qid){
       sq.questions=sq.questions.map(q=>String(q.id)===id ? applyQuestionEdit(q) : q);
     }
   });
+  if(tema && Array.isArray(state.answerLog)){
+    state.answerLog.forEach(e=>{ if(e && String(e.questionId)===id) e.tema = tema; });
+  }
 
   saveLocal(true);
   pushUserSyncToGitHub(true);
@@ -1111,57 +1529,118 @@ function renderStats(root){
 
   const needCompute=state.history.some(x=>!x.byCategory && Array.isArray(x.questionIds) && x.questionIds.length && x.answers);
   if(needCompute && !state.statsComputing) ensureHistoryCategoryStats();
+  if(!state.logBackfilling) backfillAnswerLogFromHistory();
 
-  const agg={};
-  const baseCats=(state.meta.categories&&state.meta.categories.length)?state.meta.categories:DEFAULT_CATS;
-  DEFAULT_CATS.forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,un:0,total:0}; });
-  baseCats.forEach(c=>{ agg[c.id]={id:c.id,name:c.name,ok:0,bad:0,un:0,total:0}; });
-  state.history.forEach(item=>{
-    if(item.byCategory){
-      Object.entries(item.byCategory).forEach(([cidStr,st])=>{
-        const cid=Number(cidStr);
-        if(!agg[cid]) agg[cid]={id:cid,name:getCatName(cid),ok:0,bad:0,un:0,total:0};
-        agg[cid].ok+=(st.ok||0);
-        agg[cid].bad+=(st.bad||0);
-        agg[cid].un+=(st.un||0);
-        agg[cid].total+=(st.total||0);
-      });
-    }else if(Array.isArray(item.categories) && item.categories.length===1){
-      const cid=Number(item.categories[0]);
-      if(!agg[cid]) agg[cid]={id:cid,name:getCatName(cid),ok:0,bad:0,un:0,total:0};
-      agg[cid].ok+=(item.ok||0);
-      agg[cid].bad+=(item.bad||0);
-      agg[cid].un+=(item.un||0);
-      agg[cid].total+=(item.ok||0)+(item.bad||0)+(item.un||0);
-    }
-  });
+  const stats7 = computeSubjectWindowStats(7);
+  const stats30 = computeSubjectWindowStats(30);
+  const statsAll = computeSubjectWindowStats(0);
+  const period = state.statsPeriod || '7d';
+  const activeMap = period==='7d' ? stats7 : (period==='30d' ? stats30 : statsAll);
 
-  const catIds=Object.keys(agg).map(Number).filter(id=>id>0).sort((a,b)=>a-b);
-  const catList=catIds.map(id=>agg[id]).filter(Boolean);
-  if(agg[0] && agg[0].total>0) catList.push(agg[0]);
+  // Las 2 materias más flojas de la semana (últimos 7 días)
+  const weeklyWithData = Object.values(stats7).filter(c=>c && c.id>0 && c.total>0);
+  const weakest2 = weeklyWithData
+    .slice()
+    .sort((a,b)=>(a.pct - b.pct) || (b.bad - a.bad) || (b.total - a.total))
+    .slice(0, 2);
+  const weakestIds = new Set(weakest2.map(x=>x.id));
 
-  const catRows=catList.map(c=>{
-    const hasData=c.total>0;
-    const pct=hasData?Math.round(c.ok/c.total*100):0;
-    const pctCls=!hasData?'muted':(pct>=70?'pct-hi':(pct>=50?'pct-mid':'pct-lo'));
-    const barCls=pct>=70?'':(pct>=50?'mid':'low');
-    return `<div class="cat-stat">
-      <div class="row"><div><span>${CAT_ICONS[c.id]||'📘'}</span> <strong>${esc(c.name)}</strong></div><strong class="${pctCls}" style="font-size:1.1rem">${hasData?pct+'%':'—'}</strong></div>
+  const weakHtml = weakest2.length
+    ? `<div class="weak-card">
+        <div class="row">
+          <div><strong style="color:#ffb4c2">⚠️ Las 2 materias más flojas de la semana</strong><div class="muted" style="font-size:.76rem">Basado en tus respuestas de los últimos 7 días (banco fijo + IA)</div></div>
+        </div>
+        <div class="weak-grid">
+          ${weakest2.map((c, idx)=>{
+            const safeName = esc(c.name).replace(/'/g,"&#39;");
+            const cls = c.pct>=70?'pct-hi':(c.pct>=50?'pct-mid':'pct-lo');
+            return `<div class="weak-item">
+              <div class="row">
+                <div><strong>#${idx+1} ${CAT_ICONS[c.id]||'📘'} ${esc(c.name)}</strong></div>
+                <strong class="${cls}" style="font-size:1.2rem">${c.pct}%</strong>
+              </div>
+              <div class="bar"><span class="${c.pct>=70?'':(c.pct>=50?'mid':'low')}" style="width:${c.pct}%"></span></div>
+              <div class="row" style="margin-top:.3rem">
+                <span class="muted" style="font-size:.76rem">${c.ok}/${c.total} correctas · ${c.bad} fallos (7d)</span>
+                <button class="danger btn-sm" onclick="quickCat(${c.id},'${safeName}')">Practicar →</button>
+              </div>
+            </div>`;
+          }).join('')}
+        </div>
+      </div>`
+    : `<div class="weak-card">
+        <strong style="color:#ffb4c2">⚠️ Materias más flojas de la semana</strong>
+        <div class="muted" style="font-size:.82rem;margin-top:.3rem">${state.logBackfilling?'Indexando tu historial de respuestas…':'Todavía no tenés respuestas registradas en los últimos 7 días. Apenas respondas un bloque, aquí se resaltarán tus 2 materias más flojas.'}</div>
+      </div>`;
+
+  const catIds = Object.keys(activeMap).map(Number).filter(id=>id>0).sort((a,b)=>a-b);
+  const catList = catIds.map(id=>activeMap[id]).filter(Boolean);
+  if(activeMap[0] && activeMap[0].total>0) catList.push(activeMap[0]);
+
+  const catRows = catList.map(c=>{
+    const s7 = stats7[c.id] || {ok:0,bad:0,total:0,pct:0};
+    const s30 = stats30[c.id] || {ok:0,bad:0,total:0,pct:0};
+    const hasData = c.total > 0;
+    const pct = hasData ? c.pct : 0;
+    const pctCls = !hasData ? 'muted' : (pct>=70?'pct-hi':(pct>=50?'pct-mid':'pct-lo'));
+    const barCls = pct>=70?'':(pct>=50?'mid':'low');
+    const isWeak = weakestIds.has(c.id);
+    return `<div class="cat-stat${isWeak?' weak-week':''}">
+      <div class="row">
+        <div><span>${CAT_ICONS[c.id]||'📘'}</span> <strong>${esc(c.name)}</strong>${isWeak?'<span class="weak-badge">⚠️ Floja (7d)</span>':''}</div>
+        <strong class="${pctCls}" style="font-size:1.1rem">${hasData?pct+'%':'—'}</strong>
+      </div>
       <div class="bar"><span class="${barCls}" style="width:${hasData?pct:0}%"></span></div>
-      <div class="muted" style="font-size:.78rem">${hasData?`${c.ok} correctas · ${c.bad} incorrectas${c.un?' · '+c.un+' sin resp.':''} (${c.total} preguntas)`:'Sin preguntas respondidas todavía'}</div>
+      <div class="muted" style="font-size:.76rem">
+        ${hasData?`${c.ok}/${c.total} correctas · ${c.bad} inc.`:'Sin respuestas en este período'}
+        <span style="margin-left:.4rem;color:#c9c6d4">· 7d: <strong>${s7.total?s7.pct+'%':'—'}</strong>${s7.total?` (${s7.ok}/${s7.total})`:''} · 30d: <strong>${s30.total?s30.pct+'%':'—'}</strong>${s30.total?` (${s30.ok}/${s30.total})`:''}</span>
+      </div>
     </div>`;
   }).join('');
+
+  const logEntries = (state.answerLog||[]);
+  const recentLogHtml = state.showLogViewer
+    ? (logEntries.length
+        ? `<div style="margin-top:.6rem">${logEntries.slice(0,40).map(e=>{
+            const dt = e.date ? new Date(e.date).toLocaleDateString('es',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}) : '';
+            return `<div class="log-row">
+              <div style="min-width:0;flex:1">
+                <div><strong style="color:${e.correct?'var(--teal)':'var(--red)'}">${e.correct?'✓ Acerté':'✗ Fallé'}</strong> · <strong>${esc(e.materia)}</strong> · <span class="muted">${esc(e.questionId)}</span> <span class="src-pill">${e.source==='ia'?'IA':'Banco'}</span></div>
+                <div class="muted" style="font-size:.74rem">🏷 ${esc(e.tema)} · ${esc(dt)}</div>
+              </div>
+            </div>`;
+          }).join('')}${logEntries.length>40?`<div class="muted" style="font-size:.76rem;text-align:center;margin-top:.35rem">Mostrando las 40 más recientes de ${logEntries.length} respuestas registradas.</div>`:''}</div>`
+        : '<div class="muted" style="font-size:.82rem;margin-top:.5rem">Aún no hay respuestas registradas.</div>')
+    : '';
 
   root.innerHTML=`<h2>Estadísticas</h2>
   <div class="stat-grid">
     <div class="metric"><span class="muted">Simulacros</span><strong>${n}</strong></div>
     <div class="metric"><span class="muted">Acierto global</span><strong>${avg}%</strong></div>
-    <div class="metric"><span class="muted">Preguntas</span><strong>${totOk}/${totQ}</strong></div>
+    <div class="metric"><span class="muted">Respuestas reg.</span><strong>${logEntries.length||totQ}</strong></div>
     <div class="metric"><span class="muted">Fav / Dudas</span><strong>${favs}/${doubts}</strong></div>
   </div>
+  ${weakHtml}
   <div class="card">
-    <div class="row" style="margin-bottom:.65rem"><h3 style="margin:0">Porcentaje por materia</h3>${state.statsComputing?'<span class="muted" style="font-size:.78rem">Calculando…</span>':''}</div>
+    <div class="row" style="margin-bottom:.65rem">
+      <div><h3 style="margin:0">Porcentaje por materia</h3>${(state.statsComputing||state.logBackfilling)?'<span class="muted" style="font-size:.76rem">Calculando…</span>':''}</div>
+      <div class="filter-pills" style="margin:0">
+        <button class="${period==='7d'?'active':''}" onclick="setStatsPeriod('7d')">7 días</button>
+        <button class="${period==='30d'?'active':''}" onclick="setStatsPeriod('30d')">30 días</button>
+        <button class="${period==='all'?'active':''}" onclick="setStatsPeriod('all')">Histórico</button>
+      </div>
+    </div>
     ${catRows}
+  </div>
+  <div class="card" style="padding:.85rem">
+    ${renderFailedTopicsSection(null, '🧠 Fallados 2+ veces (pasar a Anki)')}
+  </div>
+  <div class="card">
+    <div class="row">
+      <div><h3 style="margin:0">📝 Registro de respuestas (${logEntries.length})</h3><div class="muted" style="font-size:.78rem">Guarda fecha, ID, materia, tema y resultado en banco fijo e IA.</div></div>
+      <button class="ghost btn-sm" onclick="state.showLogViewer=!state.showLogViewer;render()">${state.showLogViewer?'Ocultar ▴':'Ver registro ▾'}</button>
+    </div>
+    ${recentLogHtml}
   </div>
   <div class="card">
     <div class="row" style="margin-bottom:.65rem"><h3 style="margin:0">Preguntas marcadas (${mks.length})</h3>${doubts?`<button class="danger btn-sm" onclick="clearAllDoubts()">Limpiar dudosas (${doubts})</button>`:''}</div>
@@ -1196,7 +1675,7 @@ function renderSettings(root){
 }
 
 function exportBackup(){
-  const blob=new Blob([JSON.stringify({savedQuizzes:state.savedQuizzes,history:state.history,marks:state.marks,planDone:state.planDone,questionEdits:state.questionEdits,deletedHistoryIds:state.deletedHistoryIds,deletedSimIds:state.deletedSimIds},null,2)],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({savedQuizzes:state.savedQuizzes,history:state.history,marks:state.marks,planDone:state.planDone,questionEdits:state.questionEdits,answerLog:state.answerLog,ankiDone:state.ankiDone,deletedHistoryIds:state.deletedHistoryIds,deletedSimIds:state.deletedSimIds},null,2)],{type:'application/json'});
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='iresidencia-backup.json';a.click();
 }
 
