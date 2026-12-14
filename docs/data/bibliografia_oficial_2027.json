@@ -1,0 +1,121 @@
+{
+  "source": "Bibliografia_Oficial_2027_CNIDAI.pdf",
+  "institution": "Ministerio de Salud y Deportes / CNIDAI Bolivia",
+  "year": 2027,
+  "ciencias_basicas": [
+    {
+      "materia": "Anatomía",
+      "texto": "Rouviere H, Delmas A. Anatomía humana descriptiva, topográfica y funcional",
+      "edicion": "11ª ed. Masson"
+    },
+    {
+      "materia": "Histología",
+      "texto": "Ross. Histología",
+      "edicion": "9ª ed. español, 2024. Wolters Kluwer"
+    },
+    {
+      "materia": "Embriología",
+      "texto": "Langman. Embriología médica",
+      "edicion": "15ª ed. Wolters Kluwer, 2023"
+    },
+    {
+      "materia": "Parasitología",
+      "texto": "Parasitología médica Antonio Atías",
+      "edicion": "Editorial Mediterráneo"
+    },
+    {
+      "materia": "Microbiología",
+      "texto": "Murray. Microbiología médica",
+      "edicion": "10ª ed. español, 2026. Elsevier"
+    },
+    {
+      "materia": "Fisiología",
+      "texto": "Guyton y Hall. Tratado de fisiología médica",
+      "edicion": "15ª ed. Elsevier, 2026"
+    },
+    {
+      "materia": "Bioquímica",
+      "texto": "Harper. Bioquímica ilustrada",
+      "edicion": "33ª ed. McGraw Hill, 2026"
+    },
+    {
+      "materia": "Fisiopatología",
+      "texto": "Porth. Fisiopatología",
+      "edicion": "11ª ed. Wolters Kluwer, 2024"
+    },
+    {
+      "materia": "Farmacología",
+      "texto": "Goodman & Gilman: Las bases farmacológicas de la terapéutica",
+      "edicion": "14ª ed. McGraw-Hill"
+    },
+    {
+      "materia": "Patología",
+      "texto": "Robbins, Cotran y Kumar. Patología estructural y funcional",
+      "edicion": "11ª ed. Elsevier, 2026"
+    }
+  ],
+  "textos_clinicos": [
+    {
+      "materia": "Medicina Interna",
+      "texto": "Harrison. Principios de medicina interna",
+      "edicion": "22ª ed. McGraw Hill, 2025"
+    },
+    {
+      "materia": "Medicina Interna",
+      "texto": "Farreras Rozman. Medicina interna",
+      "edicion": "20ª ed. Elsevier, 2024"
+    },
+    {
+      "materia": "Pediatría",
+      "texto": "Nelson. Tratado de pediatría (Kliegman, St. Geme)",
+      "edicion": "22ª ed. Elsevier, 2025"
+    },
+    {
+      "materia": "Dermatología",
+      "texto": "Arenas. Dermatología",
+      "edicion": "8ª ed. español, 2023. McGraw Hill"
+    },
+    {
+      "materia": "Medicina de Urgencias",
+      "texto": "Tintinalli. Medicina de urgencias",
+      "edicion": "9ª ed. McGraw Hill"
+    }
+  ],
+  "textos_quirurgicos": [
+    {
+      "materia": "Cirugía General",
+      "texto": "Schwartz. Principios de cirugía",
+      "edicion": "11ª ed. McGraw Hill, 2020"
+    },
+    {
+      "materia": "Cirugía General",
+      "texto": "Sabiston. Tratado de cirugía",
+      "edicion": "21ª ed. Elsevier, 2022"
+    },
+    {
+      "materia": "Obstetricia",
+      "texto": "Williams. Obstetricia",
+      "edicion": "26ª ed. McGraw Hill, 2022"
+    },
+    {
+      "materia": "Ginecología",
+      "texto": "Berek y Novak. Ginecología",
+      "edicion": "16ª ed. Wolters Kluwer, 2019"
+    }
+  ],
+  "salud_publica_manuales": [
+    "Norma Nacional de Atención Integral en ITS/VIH - SIDA (Pub. 236)",
+    "Manual de Normas Técnicas en Tuberculosis (Pub. 449)",
+    "Plan Nacional de Control de la Tuberculosis en Bolivia 2016-2020 (Pub. 424)",
+    "Norma Nacional de Profilaxis para Rabia Humana y Animales Domésticos (Pub. 268)",
+    "Normas de Diagnóstico y Manejo del Dengue MSyD Bolivia / SEDES Santa Cruz",
+    "Guía Nacional para el Manejo de la Enfermedad por el Virus de la Chikungunya (Doc. 377)",
+    "Guía Nacional para el Manejo de la Infección por el Virus Zika (Doc. 414)",
+    "Norma Nacional y Manual de Procedimientos Técnicos de Leishmaniasis (Pub. 364)",
+    "Estrategia de Gestión Integrada para Prevención y Control de Arbovirosis EGI-Arbovirosis Bolivia 2019-2023 (Pub. 485)",
+    "Guía Técnica de Vigilancia Epidemiológica, Prevención y Control de Fasciolosis e Hidatidosis (Pub. 270)",
+    "Protocolo, Manejo de las Reacciones Adversas por Tratamiento Etiológico de la Enfermedad de Chagas (Pub. 32)",
+    "Atención Sanitaria e Influenza A/H1N1 (RM 0445/2021)",
+    "Programa Ampliado de Inmunizaciones de Bolivia (PAI)"
+  ]
+}

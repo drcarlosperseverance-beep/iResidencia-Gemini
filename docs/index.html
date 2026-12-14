@@ -124,7 +124,7 @@ main{padding-bottom:6.8rem}
 <div id="toast"></div>
 <script>
 const REPO = 'drcarlosperseverance-beep/iResidencia-Gemini';
-const CACHE_NAME = 'iresidencia-offline-v15';
+const CACHE_NAME = 'iresidencia-offline-v16';
 const IS_APK = /iResidenciaAPK/i.test(navigator.userAgent||'');
 const CAT_ICONS = {0:'📝',1:'🩺',2:'🧬',3:'🏥',4:'👶',5:'🫀',6:'🤰',7:'🚑',8:'👁️',9:'🧠'};
 const DEFAULT_CATS = [
@@ -139,6 +139,7 @@ const state = {
   geminiMode:localStorage.getItem('ires_gemini_mode')||'immediate',
   meta:JSON.parse(localStorage.getItem('ires_meta')||'null')||{categories:DEFAULT_CATS,exams:[]},
   gemini:JSON.parse(localStorage.getItem('ires_gemini')||'null')||{simulacrosGemini:[],planGemini:[],preguntasExtra:[],updatedAt:''},
+  topicMap:JSON.parse(localStorage.getItem('ires_topic_map')||'{}'),
   savedQuizzes:JSON.parse(localStorage.getItem('ires_saved')||'[]'),
   history:JSON.parse(localStorage.getItem('ires_hist')||'[]'),
   marks:JSON.parse(localStorage.getItem('ires_marks')||'{}'),
@@ -197,6 +198,7 @@ function saveLocal(markPending){
   localStorage.setItem('ires_q_edits',JSON.stringify(state.questionEdits));
   localStorage.setItem('ires_answer_log',JSON.stringify((state.answerLog||[]).slice(0,6000)));
   localStorage.setItem('ires_anki_done',JSON.stringify(state.ankiDone||{}));
+  localStorage.setItem('ires_topic_map',JSON.stringify(state.topicMap||{}));
   localStorage.setItem('ires_meta',JSON.stringify(state.meta));
   localStorage.setItem('ires_gemini',JSON.stringify(state.gemini));
   if(markPending){ state.pendingSync=true; localStorage.setItem('ires_pending','1'); }
@@ -223,93 +225,183 @@ function getQuestionMateria(q){
 }
 
 const TOPIC_RULES = [
-  ['Preeclampsia / Trastornos hipertensivos del embarazo', /\b(preeclampsia|eclampsia|hellp|hipertension gestacional|sulfato de magnesio|proteinuria.*gestante|gestante.*pa de)\b/],
-  ['Embarazo ectópico', /\b(embarazo ectopico|ectopico|trompa de falopio.*beta|arias-stella|metotrexato.*ectopico)\b/],
-  ['Hemorragia obstétrica / Placenta previa / DPPNI', /\b(placenta previa|desprendimiento prematuro|dppni|vasa previa|rotura uterina|acretismo)\b/],
-  ['Hemorragia posparto / Atonía uterina', /\b(hemorragia posparto|atonia uterina|oxitocina.*posparto|alumbramiento|inversion uterina)\b/],
-  ['Parto / Distocias / Partograma', /\b(partograma|trabajo de parto|distocia|bishop|maniobras de leopold|presentacion pelvica|forceps|cesarea|frecuencia cardiaca fetal|desaceleracion)\b/],
+  ['Preeclampsia y eclampsia', /\b(preeclampsia|eclampsia|hellp|sulfato de magnesio|hipertension gestacional|gestante.*pa de)\b/],
+  ['Embarazo ectópico', /\b(embarazo ectopico|ectopico|arias-stella|metotrexato.*ectopico)\b/],
+  ['Placenta previa', /\b(placenta previa|vasa previa|acretismo placentario|placenta acreta)\b/],
+  ['Desprendimiento prematuro de placenta (DPPNI)', /\b(desprendimiento prematuro|dppni|abruptio placentae|utero de couvelaire)\b/],
+  ['Hemorragia posparto y atonía uterina', /\b(hemorragia posparto|hemorragia postparto|atonia uterina|inversion uterina|alumbramiento)\b/],
+  ['Trabajo de parto y distocias', /\b(partograma|trabajo de parto|distocia|bishop|maniobras de leopold|presentacion pelvica|forceps|cesarea|rotura uterina|desaceleracion|frecuencia cardiaca fetal)\b/],
   ['Diabetes gestacional', /\b(diabetes gestacional|curva de tolerancia.*gestante|macrosomia fetal)\b/],
-  ['RPM / Corioamnionitis / Parto pretérmino', /\b(ruptura prematura de membranas|corioamnionitis|parto pretermino|tocolisis|betametasona.*maduracion)\b/],
-  ['Aborto / Enfermedad trofoblástica', /\b(aborto|mola hidatiforme|coriocarcinoma|enfermedad trofoblastica)\b/],
-  ['Cáncer cervicouterino / VPH', /\b(cancer cervicouterino|cervix|papanicolaou|vph|nic i|nic ii|nic iii|colposcopia|cuello uterino)\b/],
-  ['Cáncer de mama / Patología mamaria', /\b(cancer de mama|mamografia|birads|fibroadenoma|mastitis|nodulo mamario)\b/],
-  ['Endometriosis / Miomatosis / Ovario', /\b(endometriosis|mioma|leiomioma|ovario poliquistico|sop|quiste de ovario|cancer de ovario|cancer de endometrio|adenomiosis)\b/],
-  ['Anticoncepción / Planificación familiar', /\b(anticonceptiv|diu|levonorgestrel|planificacion familiar|implante subdermico)\b/],
-  ['ITS / Infecciones ginecológicas / EPI', /\b(enfermedad pelvica inflamatoria|vaginosis|tricomon|candidiasis vaginal|sifilis|chancro|gonorrea|clamidia|herpes genital)\b/],
-  ['Reanimación neonatal / Asfixia / Apgar', /\b(reanimacion neonatal|apgar|asfixia perinatal|encefalopatia hipoxico|silverman)\b/],
+  ['Ruptura prematura de membranas y corioamnionitis', /\b(ruptura prematura.*membranas|rotura prematura.*membranas|corioamnionitis|prueba de helecho)\b/],
+  ['Parto pretérmino', /\b(parto pretermino|amenaza de parto pretermino|tocolisis|maduracion pulmonar fetal)\b/],
+  ['Aborto', /\b(aborto|amenaza de aborto|aborto incompleto|aborto septico|aborto retenido)\b/],
+  ['Enfermedad trofoblástica gestacional', /\b(mola hidatiforme|coriocarcinoma|enfermedad trofoblastica)\b/],
+  ['Cáncer cervicouterino y VPH', /\b(cancer cervicouterino|cuello uterino|papanicolaou|vph|nic i|nic ii|nic iii|colposcopia)\b/],
+  ['Cáncer de mama y patología mamaria', /\b(cancer de mama|mamografia|birads|fibroadenoma|nodulo mamario)\b/],
+  ['Cáncer de endometrio y ovario', /\b(cancer de endometrio|hiperplasia endometrial|cancer de ovario|ca-125|quiste de ovario)\b/],
+  ['Endometriosis y adenomiosis', /\b(endometriosis|endometrioma|adenomiosis)\b/],
+  ['Miomatosis uterina', /\b(mioma|leiomioma|miomatosis)\b/],
+  ['Síndrome de ovario poliquístico', /\b(ovario poliquistico|sop\b|criterios de rotterdam)\b/],
+  ['Anticoncepción y planificación familiar', /\b(anticonceptiv|diu\b|levonorgestrel|planificacion familiar|implante subdermico)\b/],
+  ['Enfermedad pélvica inflamatoria (EPI)', /\b(enfermedad pelvica inflamatoria|salpingitis|absceso tuboovarico)\b/],
+  ['Vulvovaginitis e ITS ginecológicas', /\b(vaginosis bacteriana|tricomon|candidiasis vaginal|sifilis|chancro|gonorrea|clamidia|herpes genital)\b/],
+  ['Reanimación neonatal y asfixia perinatal', /\b(reanimacion neonatal|apgar|asfixia perinatal|encefalopatia hipoxico|silverman)\b/],
   ['Ictericia neonatal', /\b(ictericia neonatal|hiperbilirrubinemia|kernicterus|fototerapia|incompatibilidad rh|incompatibilidad abo)\b/],
-  ['Sepsis neonatal / TORCH', /\b(sepsis neonatal|torch|toxoplasmosis congenita|citomegalovirus|rubeola congenita|sifilis congenita)\b/],
+  ['Sepsis neonatal e infecciones TORCH', /\b(sepsis neonatal|torch|toxoplasmosis congenita|citomegalovirus|rubeola congenita|sifilis congenita)\b/],
   ['Dificultad respiratoria neonatal', /\b(membrana hialina|surfactante|taquipnea transitoria|aspiracion de meconio|enterocolitis necrotizante)\b/],
-  ['Cardiopatías congénitas', /\b(cardiopatia congenita|tetralogia de fallot|transposicion de grandes|civ\b|cia\b|ductus arterioso|coartacion de aorta|ebstein|flujo pulmonar aumentado)\b/],
-  ['Vacunación / PAI', /\b(vacuna|pai\b|bcg|pentavalente|rotavirus|srp|neumococo|antipolio|inmunizacion|cadena de frio)\b/],
-  ['Desnutrición / Crecimiento y desarrollo', /\b(desnutricion|kwashiorkor|marasmo|talla baja|desarrollo psicomotor|lactancia materna|alimentacion complementaria)\b/],
-  ['Diarrea aguda / Deshidratación pediátrica', /\b(diarrea aguda|deshidratacion|sales de rehidratacion|plan a|plan b|plan c|sro\b|disenteria)\b/],
-  ['Infecciones respiratorias pediátricas', /\b(bronquiolitis|crup|laringotraqueitis|epiglotitis|tos ferina|coqueluche|otitis media)\b/],
-  ['Exantemáticas / Kawasaki', /\b(sarampion|rubeola|varicela|escarlatina|kawasaki|exantema subito|megaloeritema|parvovirus)\b/],
-  ['Cirugía pediátrica', /\b(estenosis hipertrofica de piloro|invaginacion intestinal|hirschsprung|atresia esofagica|hernia diafragmatica|diverticulo de meckel|criptorquidia)\b/],
-  ['Tuberculosis', /\b(tuberculosis|bacilo de koch|isoniazida|rifampicina|pirazinamida|etambutol|antituberculos|pleuritis tuberculosa|ppd|gene\s?xpert)\b/],
-  ['Dengue / Arbovirosis', /\b(dengue|zika|chikungunya|fiebre amarilla|signos de alarma.*dengue|aedes)\b/],
-  ['Chagas / Leishmaniasis', /\b(chagas|trypanosoma|benznidazol|nifurtimox|leishmania|megaesofago|megacolon chagasico)\b/],
+  ['Cardiopatías congénitas', /\b(cardiopatia.*congenit|tetralogia de fallot|crisis azules|transposicion de grandes|civ\b|cia\b|ductus arterioso|coartacion de aorta|ebstein)\b/],
+  ['Desnutrición infantil y lactancia', /\b(desnutricion|desnutrid|kwashiorkor|marasmo|lactancia materna|alimentacion complementaria|raquitismo)\b/],
+  ['Diarrea aguda y deshidratación pediátrica', /\b(diarrea|deshidratacion|sales de rehidratacion|plan a|plan b|plan c|sro\b|disenteria|shigella|rotavirus)\b/],
+  ['Bronquiolitis', /\b(bronquiolitis|virus sincitial respiratorio|vsr\b)\b/],
+  ['Crup y epiglotitis', /\b(crup|laringotraqueitis|epiglotitis|estridor inspiratorio)\b/],
+  ['Enfermedades exantemáticas infantiles', /\b(sarampion|rubeola|varicela|escarlatina|exantema subito|megaloeritema|parvovirus)\b/],
+  ['Enfermedad de Kawasaki', /\b(kawasaki)\b/],
+  ['Estenosis hipertrófica de píloro', /\b(estenosis hipertrofica de piloro|oliva pilorica)\b/],
+  ['Invaginación intestinal', /\b(invaginacion intestinal|jalea de grosella)\b/],
+  ['Tuberculosis', /\b(tuberculosis|bacilo de koch|isoniazida|rifampicina|pirazinamida|etambutol|antituberculos|pleuritis tuberculosa|ppd\b|gene\s?xpert)\b/],
+  ['Dengue', /\b(dengue|signos de alarma.*dengue|ns1)\b/],
+  ['Chikungunya y Zika', /\b(chikungunya|zika|arbovirosis)\b/],
+  ['Enfermedad de Chagas', /\b(chagas|trypanosoma|benznidazol|nifurtimox|megaesofago|megacolon chagasico)\b/],
+  ['Leishmaniasis', /\b(leishmaniasis|leishmania)\b/],
+  ['Rabia humana y animal', /\b(rabia|suero antirrabico|vacuna antirrabica)\b/],
+  ['Fasciolosis e hidatidosis', /\b(fasciolosis|fasciola|hidatidosis|equinococosis|quiste hidatidico)\b/],
+  ['VIH / SIDA', /\b(vih|sida|antirretroviral|cd4|pneumocystis|criptococ|toxoplasmosis cerebral)\b/],
+  ['PAI y vacunación', /\b(vacuna|pai\b|bcg|pentavalente|srp\b|neumococo|antipolio|inmunizacion|cadena de frio)\b/],
   ['Malaria / Paludismo', /\b(malaria|paludismo|plasmodium|hipnozoit|primaquina|artemisinin|cloroquina)\b/],
-  ['VIH / SIDA / Oportunistas', /\b(vih|sida|antirretroviral|cd4|pneumocystis|criptococ|toxoplasmosis cerebral|sarcoma de kaposi)\b/],
-  ['Diabetes mellitus / Cetoacidosis / EHH', /\b(diabetes|cetoacidosis|estado hiperosmolar|insulina|metformina|hba1c|antidiabeticos|hipoglucemia)\b/],
+  ['Accidente cerebrovascular (ACV)', /\b(acv\b|accidente cerebrovascular|ictus|infarto cerebral|hemorragia subaracnoidea|hemorragia intracerebral|nihss|alteplasa)\b/],
+  ['Meningitis y encefalitis', /\b(meningitis|encefalitis|puncion lumbar|kernig|brudzinski|rigidez de nuca)\b/],
+  ['Epilepsia y status epiléptico', /\b(epilepsia|status epileptico|crisis convulsiva|fenitoina|valproato|carbamazepina|levetiracetam)\b/],
+  ['Enfermedad de Parkinson y trastornos del movimiento', /\b(parkinson|parkinsonismo|levodopa|bradicinesia|corea de huntington)\b/],
+  ['Síndrome de Guillain-Barré y neuropatías', /\b(guillain-barre|polineuropatia|neuropatia periferica)\b/],
+  ['Miastenia gravis', /\b(miastenia gravis|piridostigmina|lambert-eaton)\b/],
+  ['Cefaleas y migraña', /\b(cefalea|migrana|neuralgia del trigemino)\b/],
+  ['Esclerosis múltiple', /\b(esclerosis multiple|bandas oligoclonales)\b/],
   ['Hipertensión arterial', /\b(hipertension arterial|antihipertensiv|emergencia hipertensiva|enalapril|losartan|amlodipino|crisis hipertensiva)\b/],
-  ['Insuficiencia cardíaca', /\b(insuficiencia cardiaca|fraccion de eyeccion|nyha|edema agudo de pulmon|bnp|nt-probnp)\b/],
-  ['Síndrome coronario agudo / IAM', /\b(infarto agudo|sindrome coronario|angina|troponina|elevacion del st|scacest|scasest|aterosclerosis coronaria)\b/],
-  ['Arritmias / Fibrilación auricular / WPW', /\b(fibrilacion auricular|flutter|taquicardia supraventricular|wolff-parkinson-white|wpw|bloqueo av|torsades|qt prolongado|marcapasos|amiodarona)\b/],
-  ['Valvulopatías / Endocarditis / Fiebre reumática', /\b(endocarditis|criterios de duke|fiebre reumatica|estenosis aortica|estenosis mitral|insuficiencia mitral|insuficiencia aortica|soplo)\b/],
-  ['Tromboembolia pulmonar / TVP', /\b(tromboembolia pulmonar|tep\b|trombosis venosa profunda|tvp\b|wells|dimero d|s1q3t3|anticoagulacion)\b/],
-  ['Neumonía / Derrame pleural', /\b(neumonia|derrame pleural|empiema|criterios de light|curb-65|absceso pulmonar)\b/],
-  ['Asma / EPOC', /\b(asma|epoc|broncodilatador|espirometria|fev1|salbutamol|enfisema|bronquitis cronica)\b/],
-  ['Sepsis / Shock', /\b(sepsis|shock septico|shock hipovolemico|shock cardiogenico|shock distributivo|qsofa|noradrenalina|lactato)\b/],
-  ['Cirrosis / Hipertensión portal / Hepatitis', /\b(cirrosis|hipertension portal|ascitis|peritonitis bacteriana espontanea|encefalopatia hepatica|varices esofagicas|hepatitis|child-pugh|meld)\b/],
-  ['Enfermedad inflamatoria intestinal', /\b(crohn|colitis ulcerosa|enfermedad inflamatoria intestinal|eritema nodoso.*colitis)\b/],
-  ['Úlcera péptica / ERGE / H. pylori', /\b(ulcera peptica|helicobacter|erge|esofago de barrett|gastritis|dispepsia|acalasia)\b/],
-  ['Pancreatitis aguda / crónica', /\b(pancreatitis|ranson|bisap|balthazar|amilasa|lipasa)\b/],
-  ['Insuficiencia renal / Glomerulopatías', /\b(insuficiencia renal|lesion renal aguda|enfermedad renal cronica|sindrome nefrotico|sindrome nefritico|glomerulonefritis|filtracion glomerular|hemodialisis)\b/],
-  ['Trastornos hidroelectrolíticos / Ácido-base', /\b(hiponatremia|hipernatremia|hipopotasemia|hiperpotasemia|hipocalcemia|hipercalcemia|acidosis metabolica|alcalosis|anion gap|gasometria)\b/],
-  ['Tiroides (Hipo / Hiper / Cáncer)', /\b(tiroides|hipotiroidismo|hipertiroidismo|graves|hashimoto|tormenta tiroidea|tiroidectomia|carcinoma papilar|nodulo tiroideo)\b/],
-  ['Suprarrenal / Hipófisis / Endocrinología', /\b(addison|insuficiencia suprarrenal|cushing|feocromocitoma|hiperaldosteronismo|prolactinoma|acromegalia|diabetes insipida|siadh|paratiroides|estatinas|dislipidemia)\b/],
-  ['Anemias / Hematología', /\b(anemia|ferropenica|megaloblastica|hemolitica|talasemia|drepanocit|aplasia medular|ferritina|reticulocitos)\b/],
-  ['Leucemias / Linfomas / Mieloma / Coagulación', /\b(leucemia|linfoma|hodgkin|mieloma multiple|amiloidosis|coagulacion intravascular|hemofilia|von willebrand|purpura trombocitopenica|trombocitopenia)\b/],
-  ['ACV / Neurología / Meningitis / Epilepsia', /\b(acv\b|accidente cerebrovascular|ictus|hemorragia subaracnoidea|meningitis|epilepsia|status epileptico|guillain-barre|miastenia gravis|parkinson|esclerosis multiple|cefalea|migrana)\b/],
-  ['Reumatología (Lupus / AR / Vasculitis / Gota)', /\b(lupus|artritis reumatoide|vasculitis|gota|hiperuricemia|espondilitis|esclerodermia|sjogren|artritis septica|osteoartritis)\b/],
+  ['Insuficiencia cardíaca', /\b(insuficiencia cardiaca|fraccion de eyeccion|nyha|edema agudo de pulmon|bnp\b|nt-probnp)\b/],
+  ['Síndrome coronario agudo e IAM', /\b(infarto agudo|sindrome coronario|angina|troponina|elevacion del st|scacest|scasest)\b/],
+  ['Arritmias y fibrilación auricular', /\b(fibrilacion auricular|flutter|taquicardia supraventricular|wolff-parkinson-white|wpw\b|bloqueo av|torsades|qt prolongado|marcapasos|amiodarona)\b/],
+  ['Endocarditis infecciosa', /\b(endocarditis|criterios de duke)\b/],
+  ['Valvulopatías y fiebre reumática', /\b(fiebre reumatica|estenosis aortica|estenosis mitral|insuficiencia mitral|insuficiencia aortica)\b/],
+  ['Tromboembolia pulmonar y TVP', /\b(tromboembolia pulmonar|tep\b|trombosis venosa profunda|tvp\b|wells|dimero d|s1q3t3)\b/],
+  ['Neumonía', /\b(neumonia|curb-65|absceso pulmonar)\b/],
+  ['Derrame pleural', /\b(derrame pleural|empiema|criterios de light)\b/],
+  ['Asma bronquial', /\b(asma|crisis asmatica|salbutamol)\b/],
+  ['EPOC', /\b(epoc\b|enfisema|bronquitis cronica|fev1)\b/],
+  ['Diabetes mellitus', /\b(diabetes mellitus|diabetes tipo|metformina|insulina|hba1c|antidiabeticos|hipoglucemia)\b/],
+  ['Cetoacidosis diabética y estado hiperosmolar', /\b(cetoacidosis|estado hiperosmolar)\b/],
+  ['Hipotiroidismo e hipertiroidismo', /\b(hipotiroidismo|hipertiroidismo|graves|hashimoto|tormenta tiroidea|tiroiditis)\b/],
+  ['Insuficiencia suprarrenal y enfermedad de Addison', /\b(addison|insuficiencia suprarrenal)\b/],
+  ['Síndrome de Cushing y feocromocitoma', /\b(cushing|feocromocitoma|hiperaldosteronismo)\b/],
+  ['Cirrosis e hipertensión portal', /\b(cirrosis|hipertension portal|ascitis|peritonitis bacteriana espontanea|encefalopatia hepatica|varices esofagicas|child-pugh|meld\b)\b/],
+  ['Hepatitis viral y hepatopatías', /\b(hepatitis|hbsag|wilson|hemocromatosis|absceso hepatico)\b/],
+  ['Enfermedad inflamatoria intestinal (Crohn / CUCI)', /\b(crohn|colitis ulcerosa|enfermedad inflamatoria intestinal)\b/],
+  ['Úlcera péptica, H. pylori y ERGE', /\b(ulcera peptica|helicobacter|erge\b|esofago de barrett|gastritis|acalasia|colon irritable)\b/],
+  ['Pancreatitis aguda y crónica', /\b(pancreatitis|ranson|bisap|balthazar|amilasa|lipasa)\b/],
+  ['Lesión renal aguda y ERC', /\b(lesion renal aguda|insuficiencia renal|enfermedad renal cronica|hemodialisis)\b/],
+  ['Síndrome nefrótico y glomerulopatías', /\b(sindrome nefrotico|sindrome nefritico|glomerulonefritis|filtracion glomerular)\b/],
+  ['Trastornos hidroelectrolíticos', /\b(hiponatremia|hipernatremia|hipopotasemia|hiperpotasemia|hipocalcemia|hipercalcemia)\b/],
+  ['Trastornos ácido-base', /\b(acidosis metabolica|alcalosis|anion gap|gasometria)\b/],
+  ['Anemias', /\b(anemias?|ferropenic|megaloblastica|hemolitic|talasemia|drepanocit|ferritina)\b/],
+  ['Leucemias y linfomas', /\b(leucemia|linfoma|hodgkin)\b/],
+  ['Mieloma múltiple y amiloidosis', /\b(mieloma multiple|amiloidosis)\b/],
+  ['Coagulopatías y trombocitopenia', /\b(coagulacion intravascular|hemofilia|von willebrand|purpura trombocitopenica|trombocitopenia)\b/],
+  ['Lupus eritematoso sistémico', /\b(lupus|anti-dsdna|anti-sm)\b/],
+  ['Artritis reumatoide', /\b(artritis reumatoide|factor reumatoide|anti-ccp)\b/],
+  ['Gota y artropatías por cristales', /\b(gota|hiperuricemia|alopurinol|colchicina)\b/],
+  ['Vasculitis', /\b(vasculitis|behcet|granulomatosis|takayasu|anca\b)\b/],
+  ['Sepsis y shock', /\b(sepsis|shock septico|shock hipovolemico|shock cardiogenico|qsofa|noradrenalina|lactato)\b/],
   ['Apendicitis aguda', /\b(apendicitis|alvarado|mcburney|rovsing|apendicectomia)\b/],
-  ['Patología biliar (Colecistitis / Colangitis)', /\b(colecistitis|colelitiasis|coledocolitiasis|colangitis|murphy|charcot|reynolds|vesicula biliar|colecistectomia)\b/],
-  ['Obstrucción intestinal / Isquemia mesentérica', /\b(obstruccion intestinal|volvulo|ileo|isquemia mesenterica|perforacion intestinal|peritonitis)\b/],
-  ['Hernias de pared abdominal', /\b(hernia inguinal|hernia femoral|hernia crural|hernia umbilical|hernia incisional|lichtenstein|bassini|incarcerada|estrangulada)\b/],
-  ['Hemorragia digestiva', /\b(hemorragia digestiva|melena|hematemesis|hematoquecia|forrest|blatchford|rockall)\b/],
-  ['Trauma / ATLS / Tórax / TCE', /\b(atls|politraumatizado|hemotorax|neumotorax|taponamiento cardiaco|transfusion masiva|hematoma epidural|hematoma subdural|traumatismo craneoencefalico|glasgow|fast\b|trauma abdominal)\b/],
+  ['Colecistitis y litiasis biliar', /\b(colecistitis|colelitiasis|coledocolitiasis|murphy|vesicula biliar|colecistectomia)\b/],
+  ['Colangitis aguda e ictericia obstructiva', /\b(colangitis|charcot|reynolds|ictericia obstructiva|cancer de pancreas)\b/],
+  ['Obstrucción intestinal e isquemia mesentérica', /\b(obstruccion intestinal|volvulo|ileo|isquemia mesenterica|perforacion intestinal|diverticulitis)\b/],
+  ['Hernias de pared abdominal', /\b(hernia inguinal|hernia femoral|hernia crural|hernia umbilical|hernia incisional|hernia hiatal|lichtenstein)\b/],
+  ['Hemorragia digestiva', /\b(hemorragia digestiva|melena|hematemesis|hematoquecia|forrest|blatchford)\b/],
+  ['Cáncer de tiroides y nódulo tiroideo', /\b(cancer de tiroides|cancer del tiroides|carcinoma papilar|nodulo tiroideo|tiroidectomia)\b/],
+  ['Trauma torácico y abdominal (ATLS)', /\b(atls\b|politraumatizado|hemotorax|neumotorax|taponamiento cardiaco|transfusion masiva|fast\b|trauma abdominal)\b/],
+  ['Trauma craneoencefálico (TCE)', /\b(hematoma epidural|hematoma subdural|traumatismo craneoencefalico|tce\b|glasgow)\b/],
   ['Quemaduras', /\b(quemadura|parkland|regla de los 9|escarotomia)\b/],
-  ['Cirugía vascular periférica', /\b(insuficiencia venosa|safena|trendelemburg|isquemia arterial|aneurisma de aorta|claudicacion intermitente|pie diabetico)\b/],
-  ['Oncología quirúrgica GI / Anorrectal', /\b(cancer gastrico|cancer colorrectal|cancer de colon|cancer de esofago|hemorroides|fisura anal|fistula perianal|absceso perianal)\b/],
-  ['Urología', /\b(litiasis renal|calculo ureteral|hiperplasia prostatica|cancer de prostata|torsion testicular|azoospermia|infertilidad masculina|infeccion urinaria|pielonefritis)\b/],
-  ['Traumatología / Ortopedia', /\b(fractura|luxacion|sindrome compartimental|osteomielitis|lesion del nervio|esguince|lesion de menisco|cadera)\b/],
-  ['Anestesiología / Preoperatorio / Heridas', /\b(clasificacion asa|anestesia|cicatrizacion|infeccion del sitio quirurgico|nutricion parenteral|dehiscencia)\b/],
-  ['Psiquiatría (Bipolar / Depresión / Psicosis / Sustancias)', /\b(trastorno bipolar|maniaco|hipomaniaco|depresion|suicid|esquizofrenia|psicosis|ansiedad|panico|toc\b|tept|heroina|abstinencia|alcoholismo|delirium|alzheimer|demencia|antipsicotico|litio|isrs|benzodiacepina)\b/],
-  ['Dermatología', /\b(urticaria|psoriasis|melanoma|carcinoma basocelular|penfigo|penfigoide|dermatitis|stevens-johnson|celulitis|erisipela|escabiosis|tina)\b/],
-  ['Oftalmología', /\b(glaucoma|uveitis|desprendimiento de retina|conjuntivitis|catarata|queratitis|retinopatia|neuritis optica)\b/],
-  ['ORL (Otorrinolaringología)', /\b(vertigo|meniere|sinusitis|epistaxis|faringoamigdalitis|absceso periamigdalino|hipoacusia|paralisis facial|colesteatoma)\b/],
-  ['Epidemiología / Bioestadística', /\b(sensibilidad|especificidad|valor predictivo|odds ratio|riesgo relativo|incidencia|prevalencia|ensayo clinico|casos y controles|cohorte|tasa de mortalidad|chi cuadrado|p valor|sesgo)\b/],
-  ['Salud Pública / Gestión / Zoonosis', /\b(safci|sus\b|vigilancia epidemiologica|brote|epidemia|endemia|rabia|leptospirosis|hantavirus|fiebre tifoidea|colera|prevencion primaria|prevencion secundaria)\b/],
-  ['Anatomía / Embriología', /\b(arco faringeo|nervio trigemino|plexo braquial|arteria|musculo|inervacion|embriolog|derivado de|triangulo de|agujero|foramen|ligamento)\b/],
-  ['Farmacología / Toxicología', /\b(mecanismo de accion|farmacocinetica|vida media|antidoto|intoxicacion|organofosforados|paracetamol|betabloqueante|inhibidor|receptor|citocromo)\b/],
-  ['Microbiología / Inmunología / Patología', /\b(bacteria|gram positiv|gram negativ|virus|hongo|parasito|inmunoglobulina|complemento|linfocito|interleucina|hipersensibilidad|necrosis|apoptosis|histologia|biopsia)\b/]
+  ['Cirugía vascular periférica', /\b(insuficiencia venosa|safena|trendelemburg|isquemia arterial|aneurisma de aorta|pie diabetico)\b/],
+  ['Dermatología (Arenas)', /\b(urticaria|psoriasis|melanoma|carcinoma basocelular|penfigo|penfigoide|dermatitis|stevens-johnson|escabiosis)\b/],
+  ['Trastorno bipolar y depresión', /\b(trastorno bipolar|maniaco|hipomaniaco|depresion|suicid|litio)\b/],
+  ['Esquizofrenia y psicosis', /\b(esquizofrenia|psicosis|antipsicotico)\b/],
+  ['Ansiedad, sustancias y demencias', /\b(ansiedad|panico|toc\b|tept\b|heroina|abstinencia|alcoholismo|delirium|alzheimer|demencia)\b/],
+  ['Epidemiología y bioestadística', /\b(sensibilidad|especificidad|valor predictivo|odds ratio|riesgo relativo|incidencia|prevalencia|ensayo clinico|casos y controles|cohorte|cadena epidemiologica)\b/],
+  ['Anatomía (Rouvière)', /\b(arteria|nervio|plexo braquial|musculo|inervacion|triangulo de|foramen|ligamento)\b/],
+  ['Embriología (Langman)', /\b(arco faringeo|embriolog|cresta neural|mesodermo|endodermo|ectodermo)\b/],
+  ['Farmacología (Goodman & Gilman)', /\b(mecanismo de accion|farmacocinetica|vida media|antidoto|intoxicacion|organofosforados|citocromo|anestesi)\b/],
+  ['Microbiología y Parasitología (Murray / Atías)', /\b(bacteria|gram positiv|gram negativ|virus|hongo|parasito|candida|aspergillus)\b/],
+  ['Patología e Inmunología (Robbins / Porth)', /\b(inmunoglobulina|complemento|linfocito|interleucina|hipersensibilidad|necrosis|apoptosis|biopsia)\b/]
 ];
 
-function extractQuestionTopic(q){
-  if(!q) return 'General';
-  const ed = state.questionEdits && state.questionEdits[String(q.id)];
-  if(ed && ed.tema && ed.tema.trim()) return ed.tema.trim();
-  if(q.tema && String(q.tema).trim()) return String(q.tema).trim();
-  if(q.topic && String(q.topic).trim()) return String(q.topic).trim();
-  if(q.subtema && String(q.subtema).trim()) return String(q.subtema).trim();
+function parseAiExplanationTopic(q){
+  const exp = (q && q.explanation) ? String(q.explanation) : '';
+  const m = exp.match(/^\[([^\]]+)\]/);
+  if(!m) return null;
+  const hdr = m[1].trim();
+  const m1 = hdr.match(/^Temario 2027\s*·\s*([^:#]+?)(?:\s*#\d+)?\s*:\s*(.+)$/);
+  if(m1){
+    const tema = m1[2].replace(/\s*\([^)]*(?:Harrison|Farreras|Nelson|Schwartz|Sabiston|Williams|Berek|Arenas|Tintinalli|DSM|ATLS|ACLS|AHA|GOLD|GINA|KDIGO|ESC)[^)]*\)\s*$/i,'').trim();
+    return { tema, ref: 'Temario 2027 · ' + m1[1].trim(), inBiblio: true };
+  }
+  const m2 = hdr.match(/^Salud Pública\s*·\s*(.+)$/);
+  if(m2){
+    const rn = normStr(m2[1]);
+    if(rn.includes('tuberculosis') || rn.includes(' tb')) return { tema:'Tuberculosis', ref:'Manual TB MSyD', inBiblio:true };
+    if(rn.includes('dengue')) return { tema:'Dengue', ref:'Normas Dengue MSyD', inBiblio:true };
+    if(rn.includes('chikungunya')) return { tema:'Chikungunya', ref:'Guía Chikungunya MSyD', inBiblio:true };
+    if(rn.includes('zika')) return { tema:'Zika', ref:'Guía Zika MSyD', inBiblio:true };
+    if(rn.includes('arbovirosis')) return { tema:'EGI-Arbovirosis Bolivia', ref:'EGI-Arbovirosis MSyD', inBiblio:true };
+    if(rn.includes('leishmaniasis')) return { tema:'Leishmaniasis', ref:'Norma Leishmaniasis MSyD', inBiblio:true };
+    if(rn.includes('rabia')) return { tema:'Rabia humana y animal', ref:'Norma Rabia MSyD', inBiblio:true };
+    if(rn.includes('fasciolosis') || rn.includes('hidatidosis')) return { tema:'Fasciolosis e hidatidosis', ref:'Guía MSyD Pub. 270', inBiblio:true };
+    if(rn.includes('chagas')) return { tema:'Enfermedad de Chagas', ref:'Protocolo Chagas MSyD', inBiblio:true };
+    if(rn.includes('influenza') || rn.includes('h1n1')) return { tema:'Influenza A/H1N1', ref:'Norma Influenza MSyD', inBiblio:true };
+    if(rn.includes('vih') || rn.includes('its')) return { tema:'VIH / SIDA e ITS', ref:'Norma ITS/VIH MSyD', inBiblio:true };
+    if(rn.includes('pai') || rn.includes('inmunizacion')) return { tema:'PAI y vacunación', ref:'PAI Bolivia', inBiblio:true };
+    return { tema: m2[1].trim(), ref: 'Salud Pública · MSyD Bolivia', inBiblio: true };
+  }
+  return null;
+}
+
+function extractQuestionTopicInfo(q){
+  if(!q) return { tema:'Fuera de bibliografía oficial 2027', ref:'', inBiblio:false };
+  const qid = String(q.id||'');
+  const ed = state.questionEdits && state.questionEdits[qid];
+  if(ed && ed.tema && ed.tema.trim()) return { tema:ed.tema.trim(), ref:'Editado', inBiblio:true };
+  const mapped = state.topicMap && state.topicMap[qid];
+  if(mapped && mapped.tema) return { tema:mapped.tema, ref:mapped.ref||'', inBiblio:mapped.inBiblio!==false };
+  const aiHdr = parseAiExplanationTopic(q);
+  if(aiHdr) return aiHdr;
+  if(q.tema && String(q.tema).trim()) return { tema:String(q.tema).trim(), ref:'', inBiblio:true };
+  if(q.topic && String(q.topic).trim()) return { tema:String(q.topic).trim(), ref:'', inBiblio:true };
+  if(q.subtema && String(q.subtema).trim()) return { tema:String(q.subtema).trim(), ref:'', inBiblio:true };
   const norm = normStr((q.text||'') + ' ' + (q.explanation||''));
   for(let i=0;i<TOPIC_RULES.length;i++){
-    if(TOPIC_RULES[i][1].test(norm)) return TOPIC_RULES[i][0];
+    if(TOPIC_RULES[i][1].test(norm)) return { tema:TOPIC_RULES[i][0], ref:'Bibliografía 2027', inBiblio:true };
   }
-  const mat = getQuestionMateria(q);
-  return mat + ' · General';
+  return { tema:'Fuera de bibliografía oficial 2027', ref:'Sin coincidencia en Bibliografía 2027', inBiblio:false };
+}
+function extractQuestionTopic(q){
+  return extractQuestionTopicInfo(q).tema;
+}
+function refreshAnswerLogTopicsFromMap(){
+  if(!Array.isArray(state.answerLog) || !state.topicMap) return;
+  let changed = false;
+  state.answerLog.forEach(e=>{
+    if(!e || !e.questionId) return;
+    const qid = String(e.questionId);
+    if(state.questionEdits && state.questionEdits[qid] && state.questionEdits[qid].tema) return;
+    const m = state.topicMap[qid];
+    if(m && m.tema){
+      if(e.tema !== m.tema || e.inBiblio !== (m.inBiblio!==false)){
+        e.tema = m.tema;
+        e.inBiblio = m.inBiblio !== false;
+        e.biblioRef = m.ref || '';
+        changed = true;
+      }
+    }
+  });
+  if(changed) saveLocal(false);
 }
 
 function recordAnswerEntry(qz, q, chosenOptId, customTs, preserveExistingTs){
@@ -321,7 +413,7 @@ function recordAnswerEntry(qz, q, chosenOptId, customTs, preserveExistingTs){
   const entryId = blockId + '_' + qid;
   const cid = Number(q.category!=null ? q.category : 0);
   const materia = getQuestionMateria(q);
-  const tema = extractQuestionTopic(q);
+  const tInfo = extractQuestionTopicInfo(q);
   const source = getQuestionSource(q);
   if(!Array.isArray(state.answerLog)) state.answerLog = [];
   const idx = state.answerLog.findIndex(e=>e && e.id===entryId);
@@ -335,7 +427,9 @@ function recordAnswerEntry(qz, q, chosenOptId, customTs, preserveExistingTs){
     questionId: qid,
     categoryId: cid,
     materia,
-    tema,
+    tema: tInfo.tema,
+    inBiblio: tInfo.inBiblio !== false,
+    biblioRef: tInfo.ref || '',
     correct,
     chosenId: chosenOptId,
     source,
@@ -451,12 +545,13 @@ function getFailedTopicsTwiceOrMore(currentBlockId){
     const key = normalizeTopicKey(e.tema);
     if(!key) return;
     if(!map[key]){
-      map[key] = { key, tema:e.tema, failCount:0, total:0, materias:new Set(), sources:new Set(), lastTs:0, inCurrentBlock:false };
+      map[key] = { key, tema:e.tema, failCount:0, total:0, materias:new Set(), sources:new Set(), lastTs:0, inCurrentBlock:false, inBiblio: e.inBiblio!==false && !/fuera de bibliograf/i.test(e.tema) };
     }
     const g = map[key];
     g.total++;
     if(e.materia) g.materias.add(e.materia);
     if(e.source) g.sources.add(e.source);
+    if(e.inBiblio===false || /fuera de bibliograf/i.test(e.tema)) g.inBiblio = false;
     if(!e.correct){
       g.failCount++;
       if((e.ts||0) > g.lastTs) g.lastTs = e.ts||0;
@@ -474,11 +569,13 @@ function getFailedTopicsTwiceOrMore(currentBlockId){
     .sort((a,b)=>(b.failCount - a.failCount) || (b.lastTs - a.lastTs));
 }
 function renderFailedTopicsSection(currentBlockId, compactTitle){
-  const all = getFailedTopicsTwiceOrMore(currentBlockId);
+  const allRaw = getFailedTopicsTwiceOrMore(currentBlockId);
+  const all = allRaw.filter(x=>x.inBiblio);
+  const outBiblio = allRaw.filter(x=>!x.inBiblio);
   const pending = all.filter(x=>!x.ankiDone);
   const passed = all.filter(x=>x.ankiDone);
-  const title = compactTitle || '🧠 Temas fallados 2+ veces (pasar a Anki)';
-  if(!all.length){
+  const title = compactTitle || '🧠 Temas fallados 2+ veces (Bibliografía 2027 · Anki)';
+  if(!all.length && !outBiblio.length){
     return `<div class="anki-box"><div class="row"><strong>${title}</strong><span class="muted" style="font-size:.76rem">0 temas</span></div><div class="muted" style="font-size:.8rem;margin-top:.35rem">Todavía no tenés temas fallados 2 o más veces. Cuando acumules 2 fallos en un mismo tema (en banco fijo o IA), aparecerá aquí para pasarlo a Anki.</div></div>`;
   }
   const showAll = !!state.showAllAnkiPending;
@@ -498,7 +595,7 @@ function renderFailedTopicsSection(currentBlockId, compactTitle){
       </div>
     </div>`;
   }).join('') + (pending.length > 12 ? `<div style="margin-top:.45rem"><button class="ghost btn-sm" onclick="state.showAllAnkiPending=!state.showAllAnkiPending;render()">${showAll?'Mostrar menos ▴':'Ver todos los '+pending.length+' temas ▾'}</button></div>` : '')
-  : `<div class="muted" style="font-size:.82rem;padding:.35rem 0">¡Excelente! Ya marcaste todos los temas fallados 2+ veces como pasados a Anki ✓</div>`;
+  : `<div class="muted" style="font-size:.82rem;padding:.35rem 0">¡Excelente! Ya marcaste todos los temas oficiales fallados 2+ veces como pasados a Anki ✓</div>`;
 
   let passedHtml = '';
   if(passed.length){
@@ -519,6 +616,24 @@ function renderFailedTopicsSection(currentBlockId, compactTitle){
       }).join('')}</div>`:''}
     </div>`;
   }
+
+  let outBiblioHtml = '';
+  if(outBiblio.length){
+    outBiblioHtml = `<div style="margin-top:.65rem;padding-top:.55rem;border-top:1px dashed #444">
+      <div class="muted" style="font-size:.76rem;margin-bottom:.35rem">⚠️ Preguntas falladas fuera de la Bibliografía Oficial 2027 (no se mezclan con tu lista oficial):</div>
+      ${outBiblio.map(t=>{
+        const safeKey = esc(t.key).replace(/'/g,"&#39;");
+        return `<div class="anki-row" style="border:1px solid #594b34;background:#231e18">
+          <div style="min-width:0;flex:1;cursor:pointer" onclick="openFailedTopicReview('${safeKey}')">
+            <div><strong style="color:var(--amber)">⚠️ ${esc(t.tema)}</strong> <span class="fail-pill">${t.failCount} fallos</span></div>
+            <div class="muted" style="font-size:.74rem">${esc(t.materiasArr.slice(0,3).join(' · '))}</div>
+          </div>
+          <button class="ghost btn-sm" onclick="openFailedTopicReview('${safeKey}')">👁 Ver</button>
+        </div>`;
+      }).join('')}
+    </div>`;
+  }
+
   return `<div class="anki-box">
     <div class="row" style="margin-bottom:.5rem">
       <strong>${title}</strong>
@@ -526,6 +641,7 @@ function renderFailedTopicsSection(currentBlockId, compactTitle){
     </div>
     ${pendingHtml}
     ${passedHtml}
+    ${outBiblioHtml}
   </div>`;
 }
 async function openFailedTopicReview(temaKey){
@@ -780,7 +896,7 @@ async function downloadOfflinePack(silent){
   if(!('caches' in window)){ if(!silent) toast('Este navegador no soporta caché offline.'); return; }
   if(!navigator.onLine){ if(!silent) toast('Necesitás internet la primera vez para descargar el banco.'); return; }
   state.downloadingOffline=true; render();
-  const files=['./','./index.html','./data/meta.json','./data/gemini_sync.json','./data/exams.json','./data/cat_1.json','./data/cat_2.json','./data/cat_3.json','./data/cat_4.json','./data/cat_5.json','./data/cat_6.json','./data/cat_7.json','./data/cat_8.json','./data/cat_9.json'];
+  const files=['./','./index.html','./data/meta.json','./data/gemini_sync.json','./data/topic_map.json','./data/exams.json','./data/cat_1.json','./data/cat_2.json','./data/cat_3.json','./data/cat_4.json','./data/cat_5.json','./data/cat_6.json','./data/cat_7.json','./data/cat_8.json','./data/cat_9.json'];
   try{
     const cache=await caches.open(CACHE_NAME);
     let ok=0;
@@ -810,14 +926,22 @@ async function fetchRemoteUserSync(q){
 
 async function syncAll(showMsg){
   updateStatusBar();
-  if(!navigator.onLine){ if(showMsg) toast('Sin internet: usando datos guardados en tu dispositivo.'); backfillAnswerLogFromHistory(); render(); return; }
+  if(!navigator.onLine){ if(showMsg) toast('Sin internet: usando datos guardados en tu dispositivo.'); refreshAnswerLogTopicsFromMap(); backfillAnswerLogFromHistory(); render(); return; }
   if(state.syncing) return;
   state.syncing=true; updateStatusBar();
   const q='?t='+Date.now();
   try{
-    const [mRes,gRes]=await Promise.all([fetch('data/meta.json'+q).catch(()=>null),fetch('data/gemini_sync.json'+q).catch(()=>null)]);
+    const [mRes,gRes,tRes]=await Promise.all([
+      fetch('data/meta.json'+q).catch(()=>null),
+      fetch('data/gemini_sync.json'+q).catch(()=>null),
+      fetch('data/topic_map.json'+q).catch(()=>null)
+    ]);
     if(mRes && mRes.ok) state.meta = await mRes.json();
     if(gRes && gRes.ok) state.gemini = await gRes.json();
+    if(tRes && tRes.ok){
+      const tm = await tRes.json();
+      if(tm && tm.map && typeof tm.map==='object') state.topicMap = tm.map;
+    }
     const remote = await fetchRemoteUserSync(q);
     if(remote){
       if(Array.isArray(remote.deletedHistoryIds)){
@@ -895,6 +1019,7 @@ async function syncAll(showMsg){
       }
     }
     saveLocal(false);
+    refreshAnswerLogTopicsFromMap();
     backfillAnswerLogFromHistory();
     if(state.pendingSync && state.ghToken) await pushUserSyncToGitHub(true);
     if(!state.offlineReady && !IS_APK) downloadOfflinePack(true);
@@ -1246,7 +1371,11 @@ function renderRunner(root){
     </div>`;
   }
 
-  const qTema = extractQuestionTopic(q);
+  const qTInfo = extractQuestionTopicInfo(q);
+  const qTema = qTInfo.tema;
+  const qTemaTag = qTInfo.inBiblio===false
+    ? `<span class="tag" style="background:#5c3a1e;color:#ffd28a">⚠️ Fuera de bibliografía</span>`
+    : `<span class="tag">🏷 ${esc(qTema)}</span>`;
   root.innerHTML=`${sum}<div class="row" style="margin-bottom:.35rem">
     <div><strong>${esc(qz.title)}</strong><div class="muted" style="font-size:.78rem">Pregunta ${qz.index+1}/${qz.questions.length}${qz.isAnkiTopicReview?'':` · <span id="tVal" style="color:var(--teal)">${fmtTime(qz.elapsed)}</span>`}</div></div>
     ${qz.status==='ongoing'?`<div class="row" style="gap:.35rem"><button class="ghost btn-sm" title="Cambiar modo de corrección" onclick="toggleQuizMode()">${qz.mode==='immediate'?'⚡ Al responder':'📋 Al final'}</button><button class="ghost btn-sm" onclick="saveAndExitQuiz()">⏸ Guardar</button></div>`:''}
@@ -1254,7 +1383,7 @@ function renderRunner(root){
   ${filterHtml}
   <div class="qnav">${nav}</div>
   <div id="swipeArea">
-    <div class="question-box">${esc(q.text)}<div><span class="tag">${esc(q.categoryName||'Residencia')}</span><span class="tag">🏷 ${esc(qTema)}</span><span class="tag">${esc(q.id)}</span>${q.origin?`<span class="tag">✦ ${esc(q.origin)}</span>`:''}${q._edited?`<span class="tag" style="background:#51b9b044;color:#d6faf7">✏️ Editada</span>`:''}</div></div>
+    <div class="question-box">${esc(q.text)}<div><span class="tag">${esc(q.categoryName||'Residencia')}</span>${qTemaTag}<span class="tag">${esc(q.id)}</span>${q.origin?`<span class="tag">✦ ${esc(q.origin)}</span>`:''}${q._edited?`<span class="tag" style="background:#51b9b044;color:#d6faf7">✏️ Editada</span>`:''}</div></div>
     <div class="answers">${ans}</div>
     ${rev&&q.explanation?`<div class="explain"><strong>Explicación:</strong> ${esc(q.explanation)}</div>`:''}
   </div>

@@ -1,9 +1,10 @@
-const CACHE_NAME = 'iresidencia-offline-v15';
+const CACHE_NAME = 'iresidencia-offline-v16';
 const CORE_FILES = [
   './',
   './index.html',
   './data/meta.json',
-  './data/gemini_sync.json'
+  './data/gemini_sync.json',
+  './data/topic_map.json'
 ];
 const BANK_FILES = [
   './data/exams.json',
