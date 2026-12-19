@@ -10106,7 +10106,7 @@
     "options": [
       {
         "id": 63220,
-        "text": "0.5",
+        "text": "50%",
         "correct": false
       },
       {
@@ -10116,12 +10116,12 @@
       },
       {
         "id": 63222,
-        "text": "0.75",
+        "text": "75%",
         "correct": true
       },
       {
         "id": 63223,
-        "text": "0.9",
+        "text": "90%",
         "correct": false
       },
       {
@@ -31356,7 +31356,7 @@
     "options": [
       {
         "id": 66345,
-        "text": "a y c",
+        "text": "Hipoventilación alveolar y desequilibrios en las relaciones ventilación/perfusión",
         "correct": true
       },
       {
@@ -37957,27 +37957,27 @@
     "options": [
       {
         "id": 67316,
-        "text": "0.5",
+        "text": "50%",
         "correct": false
       },
       {
         "id": 67317,
-        "text": "0.2",
+        "text": "20%",
         "correct": false
       },
       {
         "id": 67318,
-        "text": "0.15",
+        "text": "15%",
         "correct": false
       },
       {
         "id": 67319,
-        "text": "0.1",
+        "text": "10%",
         "correct": true
       },
       {
         "id": 67320,
-        "text": "0",
+        "text": "0%",
         "correct": false
       }
     ]
@@ -46730,12 +46730,12 @@
       {
         "id": 68606,
         "text": "En casos leves es suficiente con suspender los antibióticos administrados.",
-        "correct": true
+        "correct": false
       },
       {
         "id": 68607,
         "text": "Si se decide dar drogas se debe iniciar siempre primero vancomicina oral.",
-        "correct": false
+        "correct": true
       },
       {
         "id": 68608,
@@ -80722,7 +80722,7 @@
   },
   {
     "id": "q14721",
-    "text": "Una mujer de 65 años, una semana después de ser intervenida por una fractura de cadera, presenta bruscamente disnea de reposo. En la exploración destaca el aumento del 2.° tono y taquicardia. El eco doppler objetiva una trombosis venosa profunda proxim",
+    "text": "Una mujer de 65 años, una semana después de ser intervenida por una fractura de cadera, presenta bruscamente disnea de reposo. En la exploración destaca el aumento del 2.° tono y taquicardia. El eco doppler objetiva una trombosis venosa profunda proximal. ¿Cuál es la conducta inmediata más adecuada?",
     "category": 5,
     "exam": null,
     "number": 2375,

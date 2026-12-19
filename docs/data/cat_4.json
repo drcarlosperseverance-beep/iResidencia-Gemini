@@ -34757,7 +34757,7 @@
       {
         "id": 45913,
         "text": "Pronunciar palabras.",
-        "correct": true
+        "correct": false
       },
       {
         "id": 45914,
@@ -34777,7 +34777,7 @@
       {
         "id": 45917,
         "text": "Gatear.",
-        "correct": false
+        "correct": true
       }
     ]
   },
@@ -46581,7 +46581,7 @@
   },
   {
     "id": "q9531",
-    "text": "El síndrome más frecuente por Salmonella Typhi es…",
+    "text": "El síndrome más frecuente por Salmonella (no tifoidea) es…",
     "category": 4,
     "exam": null,
     "number": 1371,
@@ -55283,7 +55283,7 @@
       },
       {
         "id": 48933,
-        "text": "Las calcificaciones cerebrales son raras",
+        "text": "Las calcificaciones cerebrales periventriculares son la regla",
         "correct": false
       },
       {

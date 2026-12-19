@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T14:23:54.638928+00:00",
+  "updatedAt": "2026-12-19T15:18:01.684577+00:00",
   "history": [
     {
       "id": 1797690234638,
       "simId": "sim_general_20261219_12_100",
       "fecha": "19/12/2026, 10:23:54",
       "titulo": "Simulacro General Residencia #12 (100 preguntas · Word)",
-      "pct": 48,
-      "ok": 48,
-      "bad": 52,
+      "pct": 51,
+      "ok": 51,
+      "bad": 49,
       "un": 0,
       "elapsed": 0,
       "categories": [
@@ -27,8 +27,8 @@
           "total": 20
         },
         "2": {
-          "ok": 4,
-          "bad": 6,
+          "ok": 5,
+          "bad": 5,
           "un": 0,
           "total": 10
         },
@@ -39,14 +39,14 @@
           "total": 10
         },
         "4": {
-          "ok": 7,
-          "bad": 13,
+          "ok": 8,
+          "bad": 12,
           "un": 0,
           "total": 20
         },
         "5": {
-          "ok": 10,
-          "bad": 10,
+          "ok": 11,
+          "bad": 9,
           "un": 0,
           "total": 20
         },
