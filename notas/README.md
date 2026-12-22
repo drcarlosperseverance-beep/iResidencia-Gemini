@@ -5,6 +5,9 @@ Carpeta personal de apuntes médicos y perlas de alto rendimiento sincronizada e
 ## Estructura
 - [`perlas_fallos.md`](./perlas_fallos.md) — Banco vivo de errores fáciles / perlas rápidas sacadas de los simulacros.
 - [`esquema_13_categorias.md`](./esquema_13_categorias.md) — Plantilla oficial de 13 categorías (sincronizada con la skill `esquema-estudio-patologias`).
+- `referencias/` — Documentos oficiales del proyecto:
+  - [`Bibliografia_Oficial_2027_CNIDAI.pdf`](./referencias/Bibliografia_Oficial_2027_CNIDAI.pdf) — Bibliografía y temario oficial CNIDAI 2027.
+  - [`Esquema_de_Estudio_de_Patologias.pdf`](./referencias/Esquema_de_Estudio_de_Patologias.pdf) — PDF original del esquema de 13 categorías.
 - `patologias/` — Resúmenes individuales por enfermedad siguiendo las 13 categorías (ej. `patologias/cancer_testicular.md`).
 
 ## Cómo usarla en cualquier chat
