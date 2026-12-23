@@ -3690,7 +3690,7 @@
       },
       {
         "id": 62277,
-        "text": "Los alveolos no perfundidos aumentan la capacidad residua l funcional.",
+        "text": "Los alveolos no perfundidos aumentan la capacidad residual funcional.",
         "correct": false
       },
       {
@@ -3700,7 +3700,7 @@
       },
       {
         "id": 62279,
-        "text": "Los alveolos hiperfundidos no contribuyen a la absorción de 02 ni a la eliminación de CO2",
+        "text": "Los alveolos hipoperfundidos no contribuyen a la absorción de O2 ni a la eliminación de CO2.",
         "correct": false
       }
     ]
@@ -13261,7 +13261,7 @@
   },
   {
     "id": "q12737",
-    "text": "En un paciente con glomerulonefritis rápidamente progresiva y depósitosinmunes granulares en la inmunofluorescencIa, se debe pensar en:",
+    "text": "En un paciente con glomerulonefritis rápidamente progresiva y depósitos inmunes granulares en la inmunofluorescencia, se debe pensar en:",
     "category": 5,
     "exam": null,
     "number": 391,
@@ -16185,7 +16185,7 @@
   },
   {
     "id": "q12823",
-    "text": "Al explorar la sensibilidad de un paciente afecto de una esclerosis lateralamiotrófica hallaremos frecuentemente:",
+    "text": "Al explorar la sensibilidad de un paciente afecto de una esclerosis lateral amiotrófica hallaremos frecuentemente:",
     "category": 5,
     "exam": null,
     "number": 477,
@@ -16202,12 +16202,12 @@
       },
       {
         "id": 64117,
-        "text": "Hipoestesia y an algesia de las extremidades inferiores.",
+        "text": "Hipoestesia y analgesia de las extremidades inferiores.",
         "correct": false
       },
       {
         "id": 64118,
-        "text": "Hipo o hiperestesia , hipo o analgesia y/o alteración de la sensibilidad térmica en las cuatro extremidades.",
+        "text": "Hipo o hiperestesia, hipo o analgesia y/o alteración de la sensibilidad térmica en las cuatro extremidades.",
         "correct": false
       },
       {
@@ -26997,7 +26997,7 @@
   },
   {
     "id": "q13141",
-    "text": "¿Cuál debe ser la actitud inicial ante un nódulo tiroideo caliente o frío sinsíntomas indicadores de malignidad?",
+    "text": "¿Cuál debe ser la actitud inicial ante un nódulo tiroideo caliente o frío sin síntomas indicadores de malignidad?",
     "category": 5,
     "exam": null,
     "number": 795,
@@ -27005,7 +27005,7 @@
       {
         "id": 65705,
         "text": "Biopsia con aguja fina para diferenciar si es benigno o maligno.",
-        "correct": false
+        "correct": true
       },
       {
         "id": 65706,
@@ -27014,8 +27014,8 @@
       },
       {
         "id": 65707,
-        "text": "Administ ración de tiroxina observando la variación del tamaño del nódulo.",
-        "correct": true
+        "text": "Administración de tiroxina observando la variación del tamaño del nódulo.",
+        "correct": false
       },
       {
         "id": 65708,
@@ -32221,7 +32221,7 @@
       },
       {
         "id": 66473,
-        "text": "Tomografía axial computariz ada cerebral",
+        "text": "Tomografía axial computarizada cerebral",
         "correct": false
       },
       {
@@ -47182,12 +47182,12 @@
       {
         "id": 68673,
         "text": "Pide urocultivo e inicia tratamiento empírico hasta tener el mismo.",
-        "correct": false
+        "correct": true
       },
       {
         "id": 68674,
         "text": "Pide sedimento urinario y de ser anormal indica antibióticos orales.",
-        "correct": true
+        "correct": false
       },
       {
         "id": 68675,
@@ -69825,7 +69825,7 @@
       },
       {
         "id": 72003,
-        "text": "Esófago de Barret.",
+        "text": "Esófago de Barrett.",
         "correct": true
       },
       {

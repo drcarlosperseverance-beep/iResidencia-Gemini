@@ -1157,14 +1157,14 @@
   },
   {
     "id": "q35",
-    "text": "Ocho horas después de una tiroidectomia subtotal, una mujer de 30 años de edad comienza con agitación y dificultad para respirar. Al examen físico se encuentra taquicardia y con una tumefacción cervical anterior, y las gasas que cubren la herida están secas.El tratamiento apropiado en este momento debera ser inmediato:",
+    "text": "Ocho horas después de una tiroidectomía subtotal, una mujer de 30 años de edad comienza con agitación y dificultad para respirar. Al examen físico se encuentra taquicárdica y con una tumefacción cervical anterior, y las gasas que cubren la herida están secas. El tratamiento apropiado en este momento deberá ser inmediato:",
     "category": 1,
     "exam": null,
     "number": 35,
     "options": [
       {
         "id": 171,
-        "text": "I incubación endotraqueal",
+        "text": "Intubación endotraqueal",
         "correct": false
       },
       {
@@ -1184,7 +1184,7 @@
       },
       {
         "id": 175,
-        "text": "Administración de oxigeno por cánula nasal",
+        "text": "Administración de oxígeno por cánula nasal",
         "correct": false
       }
     ]
@@ -6610,7 +6610,7 @@
       {
         "id": 972,
         "text": "Del IV par.",
-        "correct": true
+        "correct": false
       },
       {
         "id": 973,
@@ -6620,7 +6620,7 @@
       {
         "id": 974,
         "text": "Del VI par.",
-        "correct": false
+        "correct": true
       },
       {
         "id": 975,
@@ -13200,7 +13200,7 @@
     "options": [
       {
         "id": 1941,
-        "text": "Enrrojecimiento.",
+        "text": "Enrojecimiento.",
         "correct": false
       },
       {
@@ -13812,7 +13812,7 @@
     "options": [
       {
         "id": 2031,
-        "text": "El paciente debe conocer las ventajas y desventajas de someterse al tratamiento quirúrgico. tutor legal.",
+        "text": "El paciente debe conocer las ventajas y desventajas de someterse al tratamiento quirúrgico.",
         "correct": false
       },
       {
@@ -13827,7 +13827,7 @@
       },
       {
         "id": 2034,
-        "text": "En caso de minoría de edad el consentimiento será firmado por sus padres o por el",
+        "text": "En caso de minoría de edad el consentimiento será firmado por sus padres o por el tutor legal.",
         "correct": false
       },
       {
@@ -23121,7 +23121,7 @@
   },
   {
     "id": "q681",
-    "text": "Cada uno de los siguientes microorganismos posee una exotoxina que desempeña un papel importante en su patogenicidad , EXCEPTO:",
+    "text": "Cada uno de los siguientes microorganismos posee una exotoxina que desempeña un papel importante en su patogenicidad, EXCEPTO:",
     "category": 1,
     "exam": null,
     "number": 681,
@@ -23138,7 +23138,7 @@
       },
       {
         "id": 3403,
-        "text": "Eschericia coli",
+        "text": "Escherichia coli",
         "correct": true
       },
       {
@@ -44763,12 +44763,12 @@
       {
         "id": 6583,
         "text": "Degeneración maligna.",
-        "correct": false
+        "correct": true
       },
       {
         "id": 6584,
         "text": "Esófago corto",
-        "correct": true
+        "correct": false
       },
       {
         "id": 6585,
@@ -52641,7 +52641,7 @@
       {
         "id": 7741,
         "text": "Negativa.",
-        "correct": false
+        "correct": true
       },
       {
         "id": 7742,
@@ -52651,7 +52651,7 @@
       {
         "id": 7743,
         "text": "Negativa durante la inspiración y positiva durante la espiración.",
-        "correct": true
+        "correct": false
       },
       {
         "id": 7744,
@@ -59875,7 +59875,7 @@
   },
   {
     "id": "q1762",
-    "text": "Un joven de 17 años que es llevado a emergencia con extensas lesiones maxilofaciales presenta súbito y grave estridor respiratorio, las referencias anatómicas en la boca y faringe son indistinguibles a causa de la lesión. En este caso el mejor control de",
+    "text": "Un joven de 17 años que es llevado a emergencia con extensas lesiones maxilofaciales presenta súbito y grave estridor respiratorio; las referencias anatómicas en la boca y faringe son indistinguibles a causa de la lesión. En este caso el mejor control de la vía aérea es:",
     "category": 1,
     "exam": null,
     "number": 1762,
@@ -59887,7 +59887,7 @@
       },
       {
         "id": 8807,
-        "text": "Cricotiroidotomia",
+        "text": "Cricotiroidotomía",
         "correct": true
       },
       {

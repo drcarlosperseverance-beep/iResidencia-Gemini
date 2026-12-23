@@ -8195,7 +8195,7 @@
   },
   {
     "id": "q7426",
-    "text": "Señale e instrumento clave para el monitoreo y la promoción del crecimiento infantil:",
+    "text": "Señale el instrumento clave para el monitoreo y la promoción del crecimiento infantil:",
     "category": 3,
     "exam": null,
     "number": 242,
@@ -19127,12 +19127,12 @@
       {
         "id": 38735,
         "text": "Tomar decisiones",
-        "correct": true
+        "correct": false
       },
       {
         "id": 38736,
         "text": "Todas",
-        "correct": false
+        "correct": true
       },
       {
         "id": 38737,
@@ -21965,7 +21965,7 @@
   },
   {
     "id": "q7831",
-    "text": "La antropología biológica es importante para la compresión del comportamiento riesgoso en ciencias de la salud porque:",
+    "text": "La antropología biológica es importante para la comprensión del comportamiento riesgoso en ciencias de la salud porque:",
     "category": 3,
     "exam": null,
     "number": 647,
@@ -23347,7 +23347,7 @@
       },
       {
         "id": 39356,
-        "text": "La distancia entre el punto de inflexión de la curva y el eje de simetríaes de una varianza.",
+        "text": "La distancia entre el punto de inflexión de la curva y el eje de simetría es de una varianza.",
         "correct": true
       },
       {
@@ -25474,7 +25474,7 @@
     "options": [
       {
         "id": 39668,
-        "text": "Salmonella paratiphy.",
+        "text": "Salmonella paratyphi.",
         "correct": false
       },
       {
@@ -25494,7 +25494,7 @@
       },
       {
         "id": 39672,
-        "text": "Taenia soleum.",
+        "text": "Taenia solium.",
         "correct": false
       }
     ]

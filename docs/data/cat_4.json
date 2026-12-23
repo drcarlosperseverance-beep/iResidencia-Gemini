@@ -3979,7 +3979,7 @@
   },
   {
     "id": "q8278",
-    "text": "Uno de los principales problemas que se enfrenta al recibira un niño recién nacido de más de 42 semanas de gestación es:",
+    "text": "Uno de los principales problemas que se enfrenta al recibir a un niño recién nacido de más de 42 semanas de gestación es:",
     "category": 4,
     "exam": null,
     "number": 118,
@@ -49913,7 +49913,7 @@
   },
   {
     "id": "q9629",
-    "text": "Aquellos niños quepresnta neumonía asociada al ventilador, deben recibir tratamiento empírico basado en:",
+    "text": "Aquellos niños que presentan neumonía asociada al ventilador deben recibir tratamiento empírico basado en:",
     "category": 4,
     "exam": null,
     "number": 1469,
@@ -49925,7 +49925,7 @@
       },
       {
         "id": 48144,
-        "text": "Clindamicina ceftriaxone.",
+        "text": "Clindamicina y ceftriaxona.",
         "correct": false
       },
       {
@@ -52565,7 +52565,7 @@
   },
   {
     "id": "q9707",
-    "text": "Cual es el tratamiento más indicado de acuerdo al diagnóstico del recién nacido con dicha complicación:",
+    "text": "Un recién nacido de 32 semanas de gestación (1800 g) internado en UCIN por enfermedad de membrana hialina fue intubado y requirió asistencia ventilatoria mecánica. A las 12 horas presenta empeoramiento súbito de la dificultad respiratoria, latido cardíaco desplazado a la derecha e hipoventilación izquierda (neumotórax). ¿Cuál es el tratamiento más indicado para dicha complicación?",
     "category": 4,
     "exam": null,
     "number": 1547,
@@ -56458,7 +56458,7 @@
     "options": [
       {
         "id": 49105,
-        "text": "La afetación del lado derecho es la más frecuente.",
+        "text": "La afectación del lado derecho es la más frecuente.",
         "correct": false
       },
       {
@@ -80982,7 +80982,7 @@
       },
       {
         "id": 52712,
-        "text": "La glucoronil transferasa está disminuida.",
+        "text": "La glucuronil transferasa está disminuida.",
         "correct": true
       },
       {
@@ -119067,7 +119067,7 @@
       },
       {
         "id": 58313,
-        "text": "Comunicación interventricular,",
+        "text": "Comunicación interventricular.",
         "correct": true
       },
       {
@@ -125886,17 +125886,17 @@
     "options": [
       {
         "id": 59315,
-        "text": "Compromiso hepátíco frecuente con dilatación de los conductos portales.",
+        "text": "Compromiso hepático frecuente con dilatación de los conductos portales.",
         "correct": false
       },
       {
         "id": 59316,
-        "text": "La enferrnedad renal en el adolescente o más tarde es relativamente más benigna que en el infante.",
+        "text": "La enfermedad renal en el adolescente o más tarde es relativamente más benigna que en el infante.",
         "correct": false
       },
       {
         "id": 59317,
-        "text": "Es un trastomo autosómico recesivo.",
+        "text": "Es un trastorno autosómico recesivo.",
         "correct": false
       },
       {
@@ -140907,7 +140907,7 @@
   },
   {
     "id": "q12305",
-    "text": "Dentro de los siguientes conceptos de esofagitis no es cierto:",
+    "text": "Dentro de los siguientes conceptos de esofagitis infecciosa no es cierto:",
     "category": 4,
     "exam": null,
     "number": 4145,
@@ -140929,13 +140929,13 @@
       },
       {
         "id": 61528,
-        "text": "El agente principal es el helicobacter pilory",
-        "correct": false
+        "text": "El agente principal es el Helicobacter pylori",
+        "correct": true
       },
       {
         "id": 61529,
-        "text": "El agente principal es la candida sp.",
-        "correct": true
+        "text": "El agente principal es la Candida sp.",
+        "correct": false
       }
     ]
   },
@@ -141111,7 +141111,7 @@
   },
   {
     "id": "q12311",
-    "text": "En relación a la criptorquidia:",
+    "text": "En relación a la criptorquidia, señale lo INCORRECTO:",
     "category": 4,
     "exam": null,
     "number": 4151,
