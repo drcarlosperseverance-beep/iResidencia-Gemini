@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T20:30:28.591422+00:00",
+  "updatedAt": "2026-12-23T21:00:34.106823+00:00",
   "history": [
     {
-      "id": 1798053159598,
+      "id": 1798059634106,
       "simId": "sim_general_20261222_14_100",
       "fecha": "23/12/2026, 15:12:39",
       "titulo": "Simulacro General Residencia #14 (100 preguntas · Word)",
@@ -5097,7 +5097,9 @@
   "planDone": {
     "plan_001": true
   },
-  "deletedHistoryIds": [],
+  "deletedHistoryIds": [
+    1798053159598
+  ],
   "deletedSimIds": [
     "sim_cb_20261123_10"
   ],
@@ -6216,6 +6218,1184 @@
           "correct": false
         }
       ]
+    },
+    "q16469": {
+      "text": "Las contraindicaciones en el tratamiento del embarazo ectópico con metotrexato son, EXCEPTO:",
+      "options": [
+        {
+          "id": 82346,
+          "text": "Discrasias sanguíneas",
+          "correct": false
+        },
+        {
+          "id": 82347,
+          "text": "Plaquetopenia",
+          "correct": false
+        },
+        {
+          "id": 82348,
+          "text": "Disfunción hepática y renal",
+          "correct": false
+        },
+        {
+          "id": 82349,
+          "text": "Inestabilidad hemodinámica",
+          "correct": false
+        },
+        {
+          "id": 82350,
+          "text": "Ninguno",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q1549": {
+      "text": "La presión en el espacio pleural es, en condiciones normales...",
+      "options": [
+        {
+          "id": 7741,
+          "text": "Negativa.",
+          "correct": true
+        },
+        {
+          "id": 7742,
+          "text": "Positiva.",
+          "correct": false
+        },
+        {
+          "id": 7743,
+          "text": "Negativa durante la inspiración y positiva durante la espiración.",
+          "correct": false
+        },
+        {
+          "id": 7744,
+          "text": "Positiva durante la inspiración y negativa durante la espiración.",
+          "correct": false
+        },
+        {
+          "id": 7745,
+          "text": "Ninguna es correcta.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q195": {
+      "text": "La parálisis oculomotora más frecuente es:",
+      "options": [
+        {
+          "id": 971,
+          "text": "Del III par.",
+          "correct": false
+        },
+        {
+          "id": 972,
+          "text": "Del IV par.",
+          "correct": false
+        },
+        {
+          "id": 973,
+          "text": "De la rama inferior del III par.",
+          "correct": false
+        },
+        {
+          "id": 974,
+          "text": "Del VI par.",
+          "correct": true
+        },
+        {
+          "id": 975,
+          "text": "De la rama superior del III par.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q7747": {
+      "text": "El sistema de información de un servicio de salud sirve para:",
+      "options": [
+        {
+          "id": 38733,
+          "text": "Cuantificar los resultados",
+          "correct": false
+        },
+        {
+          "id": 38734,
+          "text": "Elaborar indicadores",
+          "correct": false
+        },
+        {
+          "id": 38735,
+          "text": "Tomar decisiones",
+          "correct": false
+        },
+        {
+          "id": 38736,
+          "text": "Todas",
+          "correct": true
+        },
+        {
+          "id": 38737,
+          "text": "Ninguna",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q12305": {
+      "text": "Dentro de los siguientes conceptos de esofagitis infecciosa no es cierto:",
+      "options": [
+        {
+          "id": 61525,
+          "text": "Inflamación del esófago",
+          "correct": false
+        },
+        {
+          "id": 61526,
+          "text": "Es propia de inmunocomprometidos",
+          "correct": false
+        },
+        {
+          "id": 61527,
+          "text": "Es propia de infectados con VIH",
+          "correct": false
+        },
+        {
+          "id": 61528,
+          "text": "El agente principal es el Helicobacter pylori",
+          "correct": true
+        },
+        {
+          "id": 61529,
+          "text": "El agente principal es la Candida sp.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q13734": {
+      "text": "Una mujer de 29 años con síntomas urinarios bajos de 12 horas de evolución y antecedentes de cuadros similares en tres oportunidades consulta en una sala periférica. Su conducta sería:",
+      "options": [
+        {
+          "id": 68671,
+          "text": "Iniciar tratamiento con antibióticos parenterales.",
+          "correct": false
+        },
+        {
+          "id": 68672,
+          "text": "Solicita urocultivo y espera el resultado.",
+          "correct": false
+        },
+        {
+          "id": 68673,
+          "text": "Pide urocultivo e inicia tratamiento empírico hasta tener el mismo.",
+          "correct": true
+        },
+        {
+          "id": 68674,
+          "text": "Pide sedimento urinario y de ser anormal indica antibióticos orales.",
+          "correct": false
+        },
+        {
+          "id": 68675,
+          "text": "Solicita ecografía renal para decidir conducta.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q13141": {
+      "text": "¿Cuál debe ser la actitud inicial ante un nódulo tiroideo caliente o frío sin síntomas indicadores de malignidad?",
+      "options": [
+        {
+          "id": 65705,
+          "text": "Biopsia con aguja fina para diferenciar si es benigno o maligno.",
+          "correct": true
+        },
+        {
+          "id": 65706,
+          "text": "Hemitiroidectomía y análisis histológico de la pieza.",
+          "correct": false
+        },
+        {
+          "id": 65707,
+          "text": "Administración de tiroxina observando la variación del tamaño del nódulo.",
+          "correct": false
+        },
+        {
+          "id": 65708,
+          "text": "Actitud expectante si no existen adenopatías o afectación de estructuras vecinas.",
+          "correct": false
+        },
+        {
+          "id": 65709,
+          "text": "Administración de antitiroideos.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q15084": {
+      "text": "¿Qué caracteriza a la vellosidad de la placenta percreta?",
+      "options": [
+        {
+          "id": 75421,
+          "text": "Se introduce en el músculo, pero sin atravesarlo",
+          "correct": false
+        },
+        {
+          "id": 75422,
+          "text": "Está firmemente adherida al miometrio, pero sin penetrar en él",
+          "correct": false
+        },
+        {
+          "id": 75423,
+          "text": "Atraviesa el miometrio y llega a la serosa",
+          "correct": false
+        },
+        {
+          "id": 75424,
+          "text": "Atraviesa la serosa y compromete los órganos vecinos",
+          "correct": true
+        },
+        {
+          "id": 75425,
+          "text": "Ninguna de las anteriores",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q1317": {
+      "text": "La displasia en la mucosa de Barrett constituye un signo de:",
+      "options": [
+        {
+          "id": 6581,
+          "text": "Obstrucción esofágica",
+          "correct": false
+        },
+        {
+          "id": 6582,
+          "text": "Degeneración benigna.",
+          "correct": false
+        },
+        {
+          "id": 6583,
+          "text": "Degeneración maligna.",
+          "correct": true
+        },
+        {
+          "id": 6584,
+          "text": "Esófago corto",
+          "correct": false
+        },
+        {
+          "id": 6585,
+          "text": "Todos los anteriores",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q15899": {
+      "text": "La endometriosis puede cursar con los siguientes síntomas, excepto:",
+      "options": [
+        {
+          "id": 79496,
+          "text": "Ninguno de los siguientes (todos pueden presentarse en la endometriosis).",
+          "correct": true
+        },
+        {
+          "id": 79497,
+          "text": "Dismenorrea y Dispareuria.",
+          "correct": false
+        },
+        {
+          "id": 79498,
+          "text": "Síndrome adherencial intestinal.",
+          "correct": false
+        },
+        {
+          "id": 79499,
+          "text": "Hematurias cíclicas.",
+          "correct": false
+        },
+        {
+          "id": 79500,
+          "text": "Neumotórax catamenial.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q9707": {
+      "text": "Un recién nacido de 32 semanas de gestación (1800 g) internado en UCIN por enfermedad de membrana hialina fue intubado y requirió asistencia ventilatoria mecánica. A las 12 horas presenta empeoramiento súbito de la dificultad respiratoria, latido cardíaco desplazado a la derecha e hipoventilación izquierda (neumotórax). ¿Cuál es el tratamiento más indicado para dicha complicación?",
+      "options": [
+        {
+          "id": 48533,
+          "text": "Aspiración endotraqueal",
+          "correct": false
+        },
+        {
+          "id": 48534,
+          "text": "Sello de Tórax",
+          "correct": true
+        },
+        {
+          "id": 48535,
+          "text": "Cirugía de emergencia",
+          "correct": false
+        },
+        {
+          "id": 48536,
+          "text": "Valoración urgente por cardiología",
+          "correct": false
+        },
+        {
+          "id": 48537,
+          "text": "Administración de oxido nítrico",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q15257": {
+      "text": "Gestante con 37 semanas de gestación, que acude a consulta por presentar 1 contracción uterina 3 veces al día de poca intensidad, manifiesta que notó que el abdomen descendió en este último mes y refiere eliminación de secreción tipo mucosa sanguinolenta (tapón mucoso). ¿Cuál es el diagnóstico?",
+      "options": [
+        {
+          "id": 76286,
+          "text": "Ninguno",
+          "correct": false
+        },
+        {
+          "id": 76287,
+          "text": "Inicio de trabajo de parto",
+          "correct": false
+        },
+        {
+          "id": 76288,
+          "text": "Pre parto",
+          "correct": true
+        },
+        {
+          "id": 76289,
+          "text": "Periodo expulsivo",
+          "correct": false
+        },
+        {
+          "id": 76290,
+          "text": "Trabajo de parto verdadero",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q1762": {
+      "text": "Un joven de 17 años que es llevado a emergencia con extensas lesiones maxilofaciales presenta súbito y grave estridor respiratorio; las referencias anatómicas en la boca y faringe son indistinguibles a causa de la lesión. En este caso el mejor control de la vía aérea es:",
+      "options": [
+        {
+          "id": 8806,
+          "text": "Traqueotomía",
+          "correct": false
+        },
+        {
+          "id": 8807,
+          "text": "Cricotiroidotomía",
+          "correct": true
+        },
+        {
+          "id": 8808,
+          "text": "Intubación orotraqueal",
+          "correct": false
+        },
+        {
+          "id": 8809,
+          "text": "Intubación nasotraqueal",
+          "correct": false
+        },
+        {
+          "id": 8810,
+          "text": "Intubación nasotraqueal con guía de fibra óptica",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q12311": {
+      "text": "En relación a la criptorquidia, señale lo INCORRECTO:",
+      "options": [
+        {
+          "id": 61555,
+          "text": "Es el factor de riesgo más importante de cáncer testicular",
+          "correct": false
+        },
+        {
+          "id": 61556,
+          "text": "Existe una alta asociación con hernia inguinal",
+          "correct": false
+        },
+        {
+          "id": 61557,
+          "text": "Los prematuros tienen menores probabilidades de presentarla",
+          "correct": true
+        },
+        {
+          "id": 61558,
+          "text": "La ecografía testicular ayuda a determinar la localización",
+          "correct": false
+        },
+        {
+          "id": 61559,
+          "text": "Si es bilateral se debe realizar un estudio endocrinológico",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q35": {
+      "text": "Ocho horas después de una tiroidectomía subtotal, una mujer de 30 años de edad comienza con agitación y dificultad para respirar. Al examen físico se encuentra taquicárdica y con una tumefacción cervical anterior, y las gasas que cubren la herida están secas. El tratamiento apropiado en este momento deberá ser inmediato:",
+      "options": [
+        {
+          "id": 171,
+          "text": "Intubación endotraqueal",
+          "correct": false
+        },
+        {
+          "id": 172,
+          "text": "Exploración de la herida quirúrgica",
+          "correct": true
+        },
+        {
+          "id": 173,
+          "text": "Calcemia",
+          "correct": false
+        },
+        {
+          "id": 174,
+          "text": "Administración de morfina",
+          "correct": false
+        },
+        {
+          "id": 175,
+          "text": "Administración de oxígeno por cánula nasal",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q7934": {
+      "text": "¿Cuál de los agentes siguientes no se transmiten habitualmente por vía hidroalimentaria?:",
+      "options": [
+        {
+          "id": 39668,
+          "text": "Salmonella paratyphi.",
+          "correct": false
+        },
+        {
+          "id": 39669,
+          "text": "Poliovirus tipo 1.",
+          "correct": false
+        },
+        {
+          "id": 39670,
+          "text": "Cryptosporidium sp.",
+          "correct": false
+        },
+        {
+          "id": 39671,
+          "text": "Schistosoma haematobium.",
+          "correct": true
+        },
+        {
+          "id": 39672,
+          "text": "Taenia solium.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q9629": {
+      "text": "Aquellos niños que presentan neumonía asociada al ventilador deben recibir tratamiento empírico basado en:",
+      "options": [
+        {
+          "id": 48143,
+          "text": "Vancomicina y ceftazidima.",
+          "correct": true
+        },
+        {
+          "id": 48144,
+          "text": "Clindamicina y ceftriaxona.",
+          "correct": false
+        },
+        {
+          "id": 48145,
+          "text": "Ampicilina y cefotaxima.",
+          "correct": false
+        },
+        {
+          "id": 48146,
+          "text": "Amoxicilina + ácido clavulánico y amikacina.",
+          "correct": false
+        },
+        {
+          "id": 48147,
+          "text": "Ninguno.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q8278": {
+      "text": "Uno de los principales problemas que se enfrenta al recibir a un niño recién nacido de más de 42 semanas de gestación es:",
+      "options": [
+        {
+          "id": 41388,
+          "text": "Lesiones por trauma obstétrico",
+          "correct": false
+        },
+        {
+          "id": 41389,
+          "text": "Problemas pulmonares por aspiración de LA meconiado",
+          "correct": true
+        },
+        {
+          "id": 41390,
+          "text": "Infección sistémica.",
+          "correct": false
+        },
+        {
+          "id": 41391,
+          "text": "Sobre peso",
+          "correct": false
+        },
+        {
+          "id": 41392,
+          "text": "Malformaciones neurológicas",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q407": {
+      "text": "Respecto al consentimiento informado para una intervención quirúrgica, es CORRECTO:",
+      "options": [
+        {
+          "id": 2031,
+          "text": "El paciente debe conocer las ventajas y desventajas de someterse al tratamiento quirúrgico.",
+          "correct": false
+        },
+        {
+          "id": 2032,
+          "text": "Es una protección legal para el equipo quirúrgico.",
+          "correct": false
+        },
+        {
+          "id": 2033,
+          "text": "Para el paciente constituye una protección contra procedimientos no autorizados.",
+          "correct": false
+        },
+        {
+          "id": 2034,
+          "text": "En caso de minoría de edad el consentimiento será firmado por sus padres o por el tutor legal.",
+          "correct": false
+        },
+        {
+          "id": 2035,
+          "text": "Todos son verdaderos.",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q12455": {
+      "text": "Señale la afirmación verdadera:",
+      "options": [
+        {
+          "id": 62275,
+          "text": "El pulmón se vacía completamente de gas al final de la espiración.",
+          "correct": false
+        },
+        {
+          "id": 62276,
+          "text": "El gas que queda en el pulmón al final de la inspiración se denomina espacio muerto.",
+          "correct": false
+        },
+        {
+          "id": 62277,
+          "text": "Los alveolos no perfundidos aumentan la capacidad residual funcional.",
+          "correct": false
+        },
+        {
+          "id": 62278,
+          "text": "La capacidad residual funcional impide las oscilaciones amplias de los gases arteriales",
+          "correct": true
+        },
+        {
+          "id": 62279,
+          "text": "Los alveolos hipoperfundidos no contribuyen a la absorción de O2 ni a la eliminación de CO2.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q12737": {
+      "text": "En un paciente con glomerulonefritis rápidamente progresiva y depósitos inmunes granulares en la inmunofluorescencia, se debe pensar en:",
+      "options": [
+        {
+          "id": 63685,
+          "text": "Etiología postinfecciosa.",
+          "correct": false
+        },
+        {
+          "id": 63686,
+          "text": "Vasculitis.",
+          "correct": false
+        },
+        {
+          "id": 63687,
+          "text": "Lupus eritematoso sistémico.",
+          "correct": false
+        },
+        {
+          "id": 63688,
+          "text": "Enfermedad de Berger.",
+          "correct": false
+        },
+        {
+          "id": 63689,
+          "text": "Todos los procesos anteriores pueden dar el cuadro clínico.",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q15443": {
+      "text": "En las presentaciones de nalgas, la variedad que tiene mayor posibilidad para un parto vaginal es:",
+      "options": [
+        {
+          "id": 77216,
+          "text": "Rodilla pie",
+          "correct": false
+        },
+        {
+          "id": 77217,
+          "text": "Doble pie",
+          "correct": false
+        },
+        {
+          "id": 77218,
+          "text": "Doble rodilla",
+          "correct": false
+        },
+        {
+          "id": 77219,
+          "text": "Nalga incompleta pura",
+          "correct": true
+        },
+        {
+          "id": 77220,
+          "text": "Cualquiera de los mencionados",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q17080": {
+      "text": "Con relación a la pelvis materna podemos mencionar que lo que se expresa a continuación es verdadero excepto:",
+      "options": [
+        {
+          "id": 85401,
+          "text": "El diámetro transverso anatómico del estrecho superior mide 13.5 cm pero no es equidistante entre el pubis y el promontorio.",
+          "correct": false
+        },
+        {
+          "id": 85402,
+          "text": "El diámetro promontosubpubiano es de 10 cm.",
+          "correct": true
+        },
+        {
+          "id": 85403,
+          "text": "El diámetro oblicuo izquierdo mide 12.5 cm.",
+          "correct": false
+        },
+        {
+          "id": 85404,
+          "text": "El diámetro promontosuprapubico o conjugado anatómico mide 11 cm.",
+          "correct": false
+        },
+        {
+          "id": 85405,
+          "text": "El diámetro promontopubiano mínimo o conjugado obstétrico es de 10.5 cm.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q13294": {
+      "text": "Una de las siguientes exploraciones NO es básica en el estudio de un paciente que ha sufrido un accidente cerebrovascular.",
+      "options": [
+        {
+          "id": 66470,
+          "text": "Medida de la tensión arterial",
+          "correct": false
+        },
+        {
+          "id": 66471,
+          "text": "Auscultación de las arterias carótidas",
+          "correct": false
+        },
+        {
+          "id": 66472,
+          "text": "Electrocardiograma",
+          "correct": false
+        },
+        {
+          "id": 66473,
+          "text": "Tomografía axial computarizada cerebral",
+          "correct": false
+        },
+        {
+          "id": 66474,
+          "text": "Angiografía cerebral",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q7426": {
+      "text": "Señale el instrumento clave para el monitoreo y la promoción del crecimiento infantil:",
+      "options": [
+        {
+          "id": 37128,
+          "text": "El carnet de vacunación",
+          "correct": false
+        },
+        {
+          "id": 37129,
+          "text": "El carnet de salud infantil",
+          "correct": true
+        },
+        {
+          "id": 37130,
+          "text": "Historia clínica pediátrica",
+          "correct": false
+        },
+        {
+          "id": 37131,
+          "text": "Ficha clínica",
+          "correct": false
+        },
+        {
+          "id": 37132,
+          "text": "Ninguno",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q11662": {
+      "text": "La anomalía de Ebstein se asocia a todo lo siguiente, excepto:",
+      "options": [
+        {
+          "id": 58310,
+          "text": "Arritmias.",
+          "correct": false
+        },
+        {
+          "id": 58311,
+          "text": "Dependencia del RN de la permeabilidad del conducto arterioso.",
+          "correct": false
+        },
+        {
+          "id": 58312,
+          "text": "Silueta cardíaca masiva en la radiografía.",
+          "correct": false
+        },
+        {
+          "id": 58313,
+          "text": "Comunicación interventricular.",
+          "correct": true
+        },
+        {
+          "id": 58314,
+          "text": "Ondas P altas y anchas.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q9821": {
+      "text": "La hernia diafragmática congénita:",
+      "options": [
+        {
+          "id": 49105,
+          "text": "La afectación del lado derecho es la más frecuente.",
+          "correct": false
+        },
+        {
+          "id": 49106,
+          "text": "La presencia de la cámara gástrica en el abdomen es un signo ecográfico prenatal.",
+          "correct": false
+        },
+        {
+          "id": 49107,
+          "text": "Tiene escasa mortalidad debido a las técnicas quirúrgicas de tratamiento.",
+          "correct": false
+        },
+        {
+          "id": 49108,
+          "text": "Esta indicada la reanimación inmediata con bolsa y mascarilla.",
+          "correct": false
+        },
+        {
+          "id": 49109,
+          "text": "Se debe sospechar en caso de polihidramnios.",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q10542": {
+      "text": "La ictericia fisiológica se diagnostica cuando:",
+      "options": [
+        {
+          "id": 52710,
+          "text": "La bilirrubina indirecta baja.",
+          "correct": false
+        },
+        {
+          "id": 52711,
+          "text": "La bilirrubina directa aumenta.",
+          "correct": false
+        },
+        {
+          "id": 52712,
+          "text": "La glucuronil transferasa está disminuida.",
+          "correct": true
+        },
+        {
+          "id": 52713,
+          "text": "Las dos bilirrubinas están elevadas.",
+          "correct": false
+        },
+        {
+          "id": 52714,
+          "text": "Aparece coluria.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q7831": {
+      "text": "La antropología biológica es importante para la comprensión del comportamiento riesgoso en ciencias de la salud porque:",
+      "options": [
+        {
+          "id": 39153,
+          "text": "Permite calcular el riesgo de la enfermedad",
+          "correct": false
+        },
+        {
+          "id": 39154,
+          "text": "El peso del cerebro se relaciona con la rapidez de resolución de problemas",
+          "correct": false
+        },
+        {
+          "id": 39155,
+          "text": "Permite correlaciones bioestadísticas",
+          "correct": false
+        },
+        {
+          "id": 39156,
+          "text": "Permite determinaciones filogenéticas",
+          "correct": false
+        },
+        {
+          "id": 39157,
+          "text": "En realidad no es importante",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q14400": {
+      "text": "Todos los procesos siguientes, excepto uno, se acompañan de un aumento del riesgo para el carcinoma epidermoide de esófago:",
+      "options": [
+        {
+          "id": 72001,
+          "text": "Acalasia.",
+          "correct": false
+        },
+        {
+          "id": 72002,
+          "text": "Hábito de fumar.",
+          "correct": false
+        },
+        {
+          "id": 72003,
+          "text": "Esófago de Barrett.",
+          "correct": true
+        },
+        {
+          "id": 72004,
+          "text": "Tilosis.",
+          "correct": false
+        },
+        {
+          "id": 72005,
+          "text": "Enfermedad celíaca.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q389": {
+      "text": "Las siguientes características se observan en una cicatriz hipertrófica, excepto:",
+      "options": [
+        {
+          "id": 1941,
+          "text": "Enrojecimiento.",
+          "correct": false
+        },
+        {
+          "id": 1942,
+          "text": "Mayor anchura.",
+          "correct": false
+        },
+        {
+          "id": 1943,
+          "text": "Sobrepasa los límites de la herida.",
+          "correct": true
+        },
+        {
+          "id": 1944,
+          "text": "Sobreelevación.",
+          "correct": false
+        },
+        {
+          "id": 1945,
+          "text": "Rigidez.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q12823": {
+      "text": "Al explorar la sensibilidad de un paciente afecto de una esclerosis lateral amiotrófica hallaremos frecuentemente:",
+      "options": [
+        {
+          "id": 64115,
+          "text": "Hipoestesia y analgesia de las extremidades superiores.",
+          "correct": false
+        },
+        {
+          "id": 64116,
+          "text": "Hipoestesia e hipoalgesia en todas las extremidades.",
+          "correct": false
+        },
+        {
+          "id": 64117,
+          "text": "Hipoestesia y analgesia de las extremidades inferiores.",
+          "correct": false
+        },
+        {
+          "id": 64118,
+          "text": "Hipo o hiperestesia, hipo o analgesia y/o alteración de la sensibilidad térmica en las cuatro extremidades.",
+          "correct": false
+        },
+        {
+          "id": 64119,
+          "text": "Ninguna de las anteriores.",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q11863": {
+      "text": "El riñón poliquístico en el niño se caracteriza por lo siguiente, excepto:",
+      "options": [
+        {
+          "id": 59315,
+          "text": "Compromiso hepático frecuente con dilatación de los conductos portales.",
+          "correct": false
+        },
+        {
+          "id": 59316,
+          "text": "La enfermedad renal en el adolescente o más tarde es relativamente más benigna que en el infante.",
+          "correct": false
+        },
+        {
+          "id": 59317,
+          "text": "Es un trastorno autosómico recesivo.",
+          "correct": false
+        },
+        {
+          "id": 59318,
+          "text": "Son frecuentes las anomalías del sistema urinario inferior.",
+          "correct": true
+        },
+        {
+          "id": 59319,
+          "text": "Puede haber hematuria.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q7871": {
+      "text": "¿Cuál de las siguientes características no corresponde a la distribución normal?:",
+      "options": [
+        {
+          "id": 39353,
+          "text": "Es simétrica.",
+          "correct": false
+        },
+        {
+          "id": 39354,
+          "text": "Su media coincide con su mediana.",
+          "correct": false
+        },
+        {
+          "id": 39355,
+          "text": "Su mediana coincide con su moda.",
+          "correct": false
+        },
+        {
+          "id": 39356,
+          "text": "La distancia entre el punto de inflexión de la curva y el eje de simetría es de una varianza.",
+          "correct": true
+        },
+        {
+          "id": 39357,
+          "text": "Sus colas son asíntotas al eje horizontal.",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q16742": {
+      "text": "La vaginosis es una infección de transmisión sexual producida por:",
+      "options": [
+        {
+          "id": 83711,
+          "text": "Trichomonas vaginalis",
+          "correct": false
+        },
+        {
+          "id": 83712,
+          "text": "Chlamydia trachomatis",
+          "correct": false
+        },
+        {
+          "id": 83713,
+          "text": "Neisseria gonorrhoeae",
+          "correct": false
+        },
+        {
+          "id": 83714,
+          "text": "Gardnerella vaginalis",
+          "correct": true
+        },
+        {
+          "id": 83715,
+          "text": "Haemophilus ducreyi",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q16756": {
+      "text": "Una posología estrogénica moderada (la mitad de la posología habitualmente preconizada) puede ser indicada en los siguientes casos:",
+      "options": [
+        {
+          "id": 83781,
+          "text": "Instauración de la TRH para juzgar tolerancia y eficacia",
+          "correct": false
+        },
+        {
+          "id": 83782,
+          "text": "TRH iniciada temprana en la peri menopausia",
+          "correct": false
+        },
+        {
+          "id": 83783,
+          "text": "TRH tardía en la menopausia",
+          "correct": false
+        },
+        {
+          "id": 83784,
+          "text": "TRH en pacientes con diabetes tipo 2",
+          "correct": true
+        },
+        {
+          "id": 83785,
+          "text": "Intolerancia a las posologías habituales",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q2164": {
+      "text": "¿Cuál de los siguientes aminoácidos se elimina de manera exagerada por la orina en la cistinuria?:",
+      "options": [
+        {
+          "id": 10816,
+          "text": "Cistina",
+          "correct": false
+        },
+        {
+          "id": 10817,
+          "text": "Ornitina",
+          "correct": false
+        },
+        {
+          "id": 10818,
+          "text": "Lisina",
+          "correct": false
+        },
+        {
+          "id": 10819,
+          "text": "Arginina",
+          "correct": false
+        },
+        {
+          "id": 10820,
+          "text": "Todos ellos",
+          "correct": true
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
+    },
+    "q681": {
+      "text": "Cada uno de los siguientes microorganismos posee una exotoxina que desempeña un papel importante en su patogenicidad, EXCEPTO:",
+      "options": [
+        {
+          "id": 3401,
+          "text": "Clostridium botulinum",
+          "correct": false
+        },
+        {
+          "id": 3402,
+          "text": "Clostridium tetani",
+          "correct": false
+        },
+        {
+          "id": 3403,
+          "text": "Escherichia coli",
+          "correct": true
+        },
+        {
+          "id": 3404,
+          "text": "Staphylococcus aureus",
+          "correct": false
+        },
+        {
+          "id": 3405,
+          "text": "Streptococcus pyogenes",
+          "correct": false
+        }
+      ],
+      "updatedAt": "2026-12-23T21:00:34.106823+00:00"
     }
   },
   "savedQuizzes": [
